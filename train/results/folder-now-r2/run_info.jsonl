@@ -1,0 +1,1 @@
+{"job": "folder_questions", "gguf": "Qwen_Qwen3.5-9B-Q4_K_M.gguf", "adapter": "sft-loogle-a-epoch-3-lora-f16.gguf", "answer_at_limit": true, "sub_call_size": "real", "turns": 0, "minutes": 0.0, "cases": "adapter,plain", "exit_code": 0, "gpu": "NVIDIA A10", "total_s": 562}

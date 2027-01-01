@@ -1,0 +1,57 @@
+{
+  "_note": "Hand-written smoke-test items for one-token decisions. 40 items: 20 yes/no relevance checks (10 questions, each with one note that answers it and one same-topic note that does not) and 20 four-way message labels (5 per label). This checks that the mechanics work; it is far too small to be an accuracy benchmark.",
+  "relevance": {
+    "system": "You check whether a note helps answer a question. Reply with a single word: yes or no.",
+    "template": "QUESTION: {question}\nNOTE: {note}\n\nDoes the NOTE contain the information needed to answer the QUESTION? Answer yes or no.",
+    "options": ["yes", "no"],
+    "items": [
+      {"question": "Which port did I say the staging server listens on?", "note": "The staging box listens on 8443 behind nginx; I changed it from 8080 last week.", "gold": "yes"},
+      {"question": "Which port did I say the staging server listens on?", "note": "The production database runs Postgres 16 on the default port.", "gold": "no"},
+      {"question": "What is my sister's dog called?", "note": "My sister Leyla adopted a beagle named Biscuit in March.", "gold": "yes"},
+      {"question": "What is my sister's dog called?", "note": "My sister is moving to Izmir next month and needs help packing.", "gold": "no"},
+      {"question": "When is my dentist appointment?", "note": "Dentist is booked for Thursday the 14th at 9:30.", "gold": "yes"},
+      {"question": "When is my dentist appointment?", "note": "I need to find a new dentist closer to the office.", "gold": "no"},
+      {"question": "Which Python version does the billing service require?", "note": "Billing service is pinned to Python 3.11 because of the old pandas build.", "gold": "yes"},
+      {"question": "Which Python version does the billing service require?", "note": "The billing service times out when invoices have more than 500 lines.", "gold": "no"},
+      {"question": "What did I decide to name the project?", "note": "Let's call the project Lanternfish; I checked and the domain is free.", "gold": "yes"},
+      {"question": "What did I decide to name the project?", "note": "I still have not picked a logo for the project.", "gold": "no"},
+      {"question": "How much did I say the monthly server bill was?", "note": "The server bill came to 84 dollars this month, up from 61.", "gold": "yes"},
+      {"question": "How much did I say the monthly server bill was?", "note": "I should move the server to a cheaper region at some point.", "gold": "no"},
+      {"question": "What allergy did I mention my flatmate has?", "note": "Heads up, my flatmate Deniz is allergic to peanuts, so no satay.", "gold": "yes"},
+      {"question": "What allergy did I mention my flatmate has?", "note": "My flatmate Deniz is cooking dinner for six on Friday.", "gold": "no"},
+      {"question": "Which branch has the half-finished login refactor?", "note": "The login refactor is parked on the branch auth-cleanup-2; tests are red.", "gold": "yes"},
+      {"question": "Which branch has the half-finished login refactor?", "note": "The login page needs a dark mode toggle eventually.", "gold": "no"},
+      {"question": "What time zone is the client in?", "note": "The client team sits in Lisbon, so they are on Western European Time.", "gold": "yes"},
+      {"question": "What time zone is the client in?", "note": "The client wants weekly status emails instead of calls.", "gold": "no"},
+      {"question": "What was the tracking number for my keyboard order?", "note": "Keyboard order shipped, tracking number is TR48211907.", "gold": "yes"},
+      {"question": "What was the tracking number for my keyboard order?", "note": "The keyboard I ordered has brown switches and a plate mount.", "gold": "no"}
+    ]
+  },
+  "label": {
+    "system": "You label chat messages. Reply with exactly one letter: A, B, C or D.",
+    "template": "Labels:\nA = asks about something said earlier in this conversation or a previous one\nB = asks a general knowledge question that needs no earlier context\nC = asks to write, fix or change code\nD = small talk or a reaction, with no request\n\nMessage: \"{message}\"\n\nWhich label fits? Answer with one letter.",
+    "options": ["a", "b", "c", "d"],
+    "items": [
+      {"message": "What was the name of the library you recommended yesterday?", "gold": "a"},
+      {"message": "Remind me what we decided about the database migration.", "gold": "a"},
+      {"message": "Which of the three options did I say I preferred?", "gold": "a"},
+      {"message": "Can you repeat the command you gave me earlier for clearing the cache?", "gold": "a"},
+      {"message": "What did I tell you my budget was for the trip?", "gold": "a"},
+      {"message": "What is the boiling point of water at sea level in Fahrenheit?", "gold": "b"},
+      {"message": "Who wrote the novel Crime and Punishment?", "gold": "b"},
+      {"message": "How many bytes are in a kibibyte?", "gold": "b"},
+      {"message": "What causes the seasons on Earth?", "gold": "b"},
+      {"message": "What is the capital of Australia?", "gold": "b"},
+      {"message": "Add a retry with exponential backoff to this fetch function.", "gold": "c"},
+      {"message": "Write a Python function that removes duplicate lines from a file.", "gold": "c"},
+      {"message": "This loop throws an index error on the last element, can you fix it?", "gold": "c"},
+      {"message": "Rename the variable tmp to buffer everywhere in this module.", "gold": "c"},
+      {"message": "Convert this callback-based code to async and await.", "gold": "c"},
+      {"message": "haha thanks, that made my day", "gold": "d"},
+      {"message": "ok cool", "gold": "d"},
+      {"message": "wow, I did not expect that", "gold": "d"},
+      {"message": "good morning!", "gold": "d"},
+      {"message": "that's hilarious", "gold": "d"}
+    ]
+  }
+}

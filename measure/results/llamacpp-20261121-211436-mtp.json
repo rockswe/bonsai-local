@@ -1,0 +1,320 @@
+{
+ "when": "2026-11-21T21:13:05",
+ "label": "mtp",
+ "runtime": {
+  "runtime": "llama.cpp",
+  "model_path": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+  "n_ctx": 8192,
+  "build": "b12359-b1b770d90",
+  "total_slots": 1
+ },
+ "power_sampler": true,
+ "warmup": {
+  "load_ms": null,
+  "wall_ms": 605.3,
+  "text": "OK.",
+  "thinking_chars": 0
+ },
+ "loaded": null,
+ "speed": {
+  "chat": [
+   {
+    "text": "We covered three distinct areas: data safety, terminal efficiency, and team workflow. For backups, the core strategy is the 3-2-1 rule: keep three copies of your data on two different media types, with one copy off-site. This involves local external drives for speed and cloud storage or encrypted archives for disaster recovery. Crucially, you must test restores monthly; a backup you haven't verified is just a hope.\n\nRegarding shell history, the issue of fragmented history across tabs is solved by enabling shared, incrementally appended history. This ensures every command typed in any tab is recorded globally. You should also increase the history size limit, ignore duplicate commands, and use a fuzzy finder to search through the log efficiently.\n\nFor code reviews, the bottleneck of unreviewed pull requests is best addressed by keeping changes small, as review time scales non-linearly with size. Establish a strict response window (e.g., one day) and rotate reviewer duties to prevent burnout. Using draft statuses for early feedback and tracking the age of open requests in standups adds necessary accountability.\n\n**What to do first:**\n1.  **Backups:** Immediately configure your system to back up to an external drive and set up a cloud sync for off-site protection.",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 973,
+    "prompt_eval_tokens": 973,
+    "prompt_ms": 3985.7,
+    "gen_tokens": 256,
+    "gen_ms": 9062.5,
+    "load_ms": null,
+    "tokens_cached": 1228,
+    "ttft_ms": 3996.0,
+    "wall_ms": 13059.5,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 26,
+     "seconds": 13.06,
+     "sys_w": 39.205,
+     "soc_w": 21.298,
+     "cpu_w": 0.333,
+     "gpu_w": 15.789,
+     "energy_j": 512.2,
+     "cpu_temp_c": {
+      "start": 48.3,
+      "end": 59.3,
+      "max": 59.3
+     },
+     "gpu_temp_c": {
+      "start": 42.0,
+      "end": 61.9,
+      "max": 61.9
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 16.29,
+      "end": 16.25,
+      "max": 16.29
+     },
+     "swap_used_gb": {
+      "start": 3.53,
+      "end": 3.53,
+      "max": 3.53
+     },
+     "mem_pressure_pct": {
+      "start": 53.0,
+      "end": 53.0,
+      "max": 54.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.16,
+      "end": 7.15,
+      "max": 7.16
+     }
+    }
+   },
+   {
+    "text": "We covered three distinct areas: data safety, terminal efficiency, and team workflow. For backups, the core principle is the 3-2-1 rule: keep three copies of your data on two different media types, with one copy off-site. A practical routine involves hourly local backups to an external drive and a separate cloud or off-site archive. Crucially, you must test restores monthly; a backup you haven't verified is just a hope. Keep the external drive unplugged during travel to prevent single-point theft.\n\nRegarding shell history, the issue of messy, fragmented logs across tabs is solved by enabling shared, incrementally appended history. This ensures every command typed in any tab is recorded globally. You should increase the history size limit, ignore duplicates, and use a fuzzy finder to search through the massive log efficiently.\n\nFor code reviews, the bottleneck of days-long wait times is addressed by enforcing small pull requests, as review time scales exponentially with size. Establish a strict response window (e.g., one day) and rotate reviewer duties to distribute the load. Using draft statuses for early feedback and tracking the age of open requests in standups keeps the process transparent.\n\n**What to do first:**\n1.  **Backups:** Immediately configure your system to back",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 975,
+    "prompt_eval_tokens": 975,
+    "prompt_ms": 3956.5,
+    "gen_tokens": 256,
+    "gen_ms": 9166.2,
+    "load_ms": null,
+    "tokens_cached": 1230,
+    "ttft_ms": 3981.6,
+    "wall_ms": 13148.8,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 26,
+     "seconds": 13.17,
+     "sys_w": 41.971,
+     "soc_w": 21.449,
+     "cpu_w": 0.388,
+     "gpu_w": 15.869,
+     "energy_j": 552.8,
+     "cpu_temp_c": {
+      "start": 59.3,
+      "end": 66.6,
+      "max": 66.6
+     },
+     "gpu_temp_c": {
+      "start": 61.9,
+      "end": 69.3,
+      "max": 69.3
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 16.33,
+      "end": 16.18,
+      "max": 16.33
+     },
+     "swap_used_gb": {
+      "start": 3.53,
+      "end": 3.53,
+      "max": 3.53
+     },
+     "mem_pressure_pct": {
+      "start": 54.0,
+      "end": 54.0,
+      "max": 55.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.16,
+      "end": 7.15,
+      "max": 7.28
+     }
+    }
+   },
+   {
+    "text": "We covered three distinct areas: data safety, terminal efficiency, and team workflow. For backups, the core strategy is the 3-2-1 rule: keep three copies of your data on two different media types, with one copy off-site. This involves local external drives for speed and cloud storage or encrypted archives for disaster recovery. Crucially, you must test restores monthly; a backup you haven't verified is just a hope.\n\nRegarding shell history, the issue of fragmented history across tabs is solved by enabling shared, incrementally appended history. This ensures every command typed in any tab is recorded globally. You should also increase the history size limit, ignore duplicate commands, and use a fuzzy finder to search through the log efficiently.\n\nFor code reviews, the bottleneck of unreviewed pull requests is best addressed by keeping changes small and rotating the responsibility of reviewing among team members. Establishing a strict response window and using draft statuses for early feedback prevents work from stalling.\n\n**What to do first:**\nYour immediate priority should be securing your data. Set up the automated backup routine to an external drive and cloud service today, then schedule a test restore for next month. Once that is stable, configure your shell's shared history settings to regain control over your terminal workflow",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 975,
+    "prompt_eval_tokens": 975,
+    "prompt_ms": 3981.5,
+    "gen_tokens": 256,
+    "gen_ms": 9696.0,
+    "load_ms": null,
+    "tokens_cached": 1230,
+    "ttft_ms": 4005.0,
+    "wall_ms": 13702.5,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 28,
+     "seconds": 13.72,
+     "sys_w": 42.505,
+     "soc_w": 21.91,
+     "cpu_w": 0.459,
+     "gpu_w": 16.16,
+     "energy_j": 583.2,
+     "cpu_temp_c": {
+      "start": 66.6,
+      "end": 73.0,
+      "max": 73.0
+     },
+     "gpu_temp_c": {
+      "start": 69.3,
+      "end": 75.7,
+      "max": 75.7
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 16.18,
+      "end": 16.28,
+      "max": 16.32
+     },
+     "swap_used_gb": {
+      "start": 3.53,
+      "end": 3.52,
+      "max": 3.53
+     },
+     "mem_pressure_pct": {
+      "start": 54.0,
+      "end": 55.0,
+      "max": 55.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.15,
+      "end": 7.33,
+      "max": 7.33
+     }
+    }
+   }
+  ],
+  "long": [
+   {
+    "text": "Check your saddle height first, ensuring your knee is slightly bent at the bottom of the pedal stroke rather than locked or deeply folded. If the pain persists beyond two weeks despite adjusting your gear and cadence, consult a physiotherapist.",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 5804,
+    "prompt_eval_tokens": 5804,
+    "prompt_ms": 23668.7,
+    "gen_tokens": 49,
+    "gen_ms": 1465.7,
+    "load_ms": null,
+    "tokens_cached": 5852,
+    "ttft_ms": 23698.1,
+    "wall_ms": 25166.3,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 50,
+     "seconds": 25.21,
+     "sys_w": 47.319,
+     "soc_w": 23.122,
+     "cpu_w": 0.484,
+     "gpu_w": 20.09,
+     "energy_j": 1193.0,
+     "cpu_temp_c": {
+      "start": 73.0,
+      "end": 84.2,
+      "max": 84.3
+     },
+     "gpu_temp_c": {
+      "start": 75.7,
+      "end": 87.9,
+      "max": 90.4
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 16.29,
+      "end": 16.05,
+      "max": 16.29
+     },
+     "swap_used_gb": {
+      "start": 3.52,
+      "end": 3.52,
+      "max": 3.52
+     },
+     "mem_pressure_pct": {
+      "start": 56.0,
+      "end": 55.0,
+      "max": 58.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.32,
+      "end": 7.23,
+      "max": 7.75
+     }
+    }
+   },
+   {
+    "text": "Check your saddle height first, ensuring your knee is slightly bent at the bottom of the pedal stroke rather than locked or deeply folded. If the pain persists beyond two weeks despite adjusting your gear and cadence, consult a physiotherapist.",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 5804,
+    "prompt_eval_tokens": 5804,
+    "prompt_ms": 23918.5,
+    "gen_tokens": 49,
+    "gen_ms": 1425.1,
+    "load_ms": null,
+    "tokens_cached": 5852,
+    "ttft_ms": 23992.4,
+    "wall_ms": 25419.3,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 51,
+     "seconds": 25.47,
+     "sys_w": 50.682,
+     "soc_w": 25.211,
+     "cpu_w": 1.675,
+     "gpu_w": 20.727,
+     "energy_j": 1290.8,
+     "cpu_temp_c": {
+      "start": 84.2,
+      "end": 90.5,
+      "max": 93.5
+     },
+     "gpu_temp_c": {
+      "start": 87.9,
+      "end": 95.3,
+      "max": 95.5
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 2503.0,
+      "max": 2523.0
+     },
+     "ram_used_gb": {
+      "start": 16.19,
+      "end": 16.45,
+      "max": 16.69
+     },
+     "swap_used_gb": {
+      "start": 3.52,
+      "end": 3.5,
+      "max": 3.52
+     },
+     "mem_pressure_pct": {
+      "start": 56.0,
+      "end": 69.0,
+      "max": 74.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.22,
+      "end": 7.62,
+      "max": 8.48
+     }
+    }
+   }
+  ]
+ }
+}

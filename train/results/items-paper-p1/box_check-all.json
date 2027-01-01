@@ -1,0 +1,753 @@
+{
+ "adapter": "sft-loogle-a-epoch-3-lora-f16.gguf",
+ "model": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+ "context": 49152,
+ "max_turns": 12,
+ "minutes": 20.0,
+ "paced": false,
+ "answer_at_limit": false,
+ "sub_call_size": "paper",
+ "cooling": null,
+ "docker": "no Docker: the box is a process in a rented container",
+ "image": "bonsai-box:4b44d5ec836c",
+ "rows": [
+  {
+   "idx": 555,
+   "source": "Finance",
+   "task": "Trend Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is 2023-2024",
+   "at_limit": false,
+   "gold": "2023-2024",
+   "stop": "answered",
+   "error": null,
+   "turns": 9,
+   "sub_calls": 5,
+   "blocks_run": 9,
+   "seconds": 63.7,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 29450,
+    "root_out": 4029,
+    "sub_in": 19231,
+    "sub_out": 513,
+    "read": 25821,
+    "largest_prompt": 6558
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-zfqggyj6",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 6,
+    "sub_calls": 0,
+    "seconds": 44.312534797,
+    "answer": "The correct answer is 2023-2024"
+   }
+  },
+  {
+   "idx": 583,
+   "source": "Finance",
+   "task": "Trend Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is 2021-2022",
+   "at_limit": false,
+   "gold": "2021-2022",
+   "stop": "answered",
+   "error": null,
+   "turns": 11,
+   "sub_calls": 4,
+   "blocks_run": 11,
+   "seconds": 57.1,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 74134,
+    "root_out": 3176,
+    "sub_in": 16458,
+    "sub_out": 153,
+    "read": 35896,
+    "largest_prompt": 19715
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-3r56pwj7",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 12,
+    "sub_calls": 1,
+    "seconds": 65.453771968,
+    "answer": null
+   }
+  },
+  {
+   "idx": 623,
+   "source": "Finance",
+   "task": "Trend Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is 2021-2022",
+   "at_limit": false,
+   "gold": "2021-2022",
+   "stop": "answered",
+   "error": null,
+   "turns": 6,
+   "sub_calls": 4,
+   "blocks_run": 6,
+   "seconds": 24.0,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 13416,
+    "root_out": 1365,
+    "sub_in": 7944,
+    "sub_out": 272,
+    "read": 11298,
+    "largest_prompt": 3651
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-hntm3y43",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 4,
+    "sub_calls": 5,
+    "seconds": 91.6779175,
+    "answer": "The correct answer is 2021-2022"
+   }
+  },
+  {
+   "idx": 663,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 1.0,
+   "answer": "The correct answer is 2",
+   "at_limit": false,
+   "gold": "2",
+   "stop": "answered",
+   "error": null,
+   "turns": 9,
+   "sub_calls": 1,
+   "blocks_run": 9,
+   "seconds": 56.5,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 55592,
+    "root_out": 3917,
+    "sub_in": 1001,
+    "sub_out": 126,
+    "read": 15146,
+    "largest_prompt": 14430
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-y2j2cin0",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 9,
+    "sub_calls": 6,
+    "seconds": 139.09724741500003,
+    "answer": "The correct answer is 2"
+   }
+  },
+  {
+   "idx": 698,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 0.0,
+   "answer": "The correct answer is 142230.55M",
+   "at_limit": false,
+   "gold": "$141116.20M",
+   "stop": "answered",
+   "error": null,
+   "turns": 8,
+   "sub_calls": 6,
+   "blocks_run": 8,
+   "seconds": 57.1,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 28602,
+    "root_out": 3122,
+    "sub_in": 26899,
+    "sub_out": 416,
+    "read": 32387,
+    "largest_prompt": 5777
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-msy83t5m",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 5,
+    "sub_calls": 6,
+    "seconds": 124.24428223800001,
+    "answer": "The correct answer is 142230.55M"
+   }
+  },
+  {
+   "idx": 747,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 1.0,
+   "answer": "The correct answer is 5",
+   "at_limit": false,
+   "gold": "5",
+   "stop": "answered",
+   "error": null,
+   "turns": 9,
+   "sub_calls": 6,
+   "blocks_run": 9,
+   "seconds": 62.9,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 39090,
+    "root_out": 3671,
+    "sub_in": 31584,
+    "sub_out": 506,
+    "read": 38473,
+    "largest_prompt": 7528
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-yvl1ftvp",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 6,
+    "sub_calls": 6,
+    "seconds": 153.05607277599998,
+    "answer": "The correct answer is 5"
+   }
+  },
+  {
+   "idx": 780,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 0.0,
+   "answer": "The correct answer is 2",
+   "at_limit": false,
+   "gold": "1",
+   "stop": "answered",
+   "error": null,
+   "turns": 9,
+   "sub_calls": 7,
+   "blocks_run": 9,
+   "seconds": 78.6,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 73719,
+    "root_out": 4605,
+    "sub_in": 16234,
+    "sub_out": 722,
+    "read": 34790,
+    "largest_prompt": 18841
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-ytwrnt2z",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 4,
+    "sub_calls": 7,
+    "seconds": 302.945503615,
+    "answer": "The correct answer is 3"
+   }
+  },
+  {
+   "idx": 797,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 1.0,
+   "answer": "The correct answer is 2",
+   "at_limit": false,
+   "gold": "2",
+   "stop": "answered",
+   "error": null,
+   "turns": 6,
+   "sub_calls": 7,
+   "blocks_run": 6,
+   "seconds": 59.4,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 18124,
+    "root_out": 3287,
+    "sub_in": 25205,
+    "sub_out": 558,
+    "read": 30788,
+    "largest_prompt": 5880
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-bxi7aif4",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 9,
+    "sub_calls": 6,
+    "seconds": 183.38203239299997,
+    "answer": "The correct answer is 2"
+   }
+  },
+  {
+   "idx": 806,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 0.0,
+   "answer": null,
+   "at_limit": false,
+   "gold": "1",
+   "stop": "turn limit",
+   "error": null,
+   "turns": 12,
+   "sub_calls": 0,
+   "blocks_run": 12,
+   "seconds": 39.4,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 43746,
+    "root_out": 4056,
+    "sub_in": 0,
+    "sub_out": 0,
+    "read": 6147,
+    "largest_prompt": 6420
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-8ry8he3r",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 12,
+    "sub_calls": 6,
+    "seconds": 433.662674506,
+    "answer": "The correct answer is 5"
+   }
+  },
+  {
+   "idx": 965,
+   "source": "Game",
+   "task": "User Behavior Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is B.",
+   "at_limit": false,
+   "gold": "B",
+   "stop": "answered",
+   "error": null,
+   "turns": 5,
+   "sub_calls": 1,
+   "blocks_run": 5,
+   "seconds": 17.3,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 11451,
+    "root_out": 898,
+    "sub_in": 1842,
+    "sub_out": 255,
+    "read": 4726,
+    "largest_prompt": 3185
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-spb7_du7",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 23.32414303600001,
+    "answer": "The correct answer is B."
+   }
+  },
+  {
+   "idx": 1058,
+   "source": "Game",
+   "task": "Environment Understanding",
+   "reward": 1.0,
+   "answer": "The correct answer is A.",
+   "at_limit": false,
+   "gold": "A",
+   "stop": "answered",
+   "error": null,
+   "turns": 4,
+   "sub_calls": 1,
+   "blocks_run": 4,
+   "seconds": 10.3,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 7641,
+    "root_out": 625,
+    "sub_in": 552,
+    "sub_out": 89,
+    "read": 2707,
+    "largest_prompt": 2460
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-2t95s_p0",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 4,
+    "sub_calls": 1,
+    "seconds": 45.92297558500002,
+    "answer": "The correct answer is A."
+   }
+  },
+  {
+   "idx": 1107,
+   "source": "Game",
+   "task": "Environment Understanding",
+   "reward": 0.0,
+   "answer": "The correct answer is (A).",
+   "at_limit": false,
+   "gold": "D",
+   "stop": "answered",
+   "error": null,
+   "turns": 10,
+   "sub_calls": 1,
+   "blocks_run": 10,
+   "seconds": 40.4,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 44370,
+    "root_out": 2365,
+    "sub_in": 2099,
+    "sub_out": 366,
+    "read": 16275,
+    "largest_prompt": 14596
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-jbdjqdvd",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 10,
+    "sub_calls": 1,
+    "seconds": 193.89307710900005,
+    "answer": "The correct answer is D."
+   }
+  },
+  {
+   "idx": 1261,
+   "source": "Game",
+   "task": "Rule Understanding",
+   "reward": 0.0,
+   "answer": "The correct answer is A.",
+   "at_limit": false,
+   "gold": "C",
+   "stop": "answered",
+   "error": null,
+   "turns": 2,
+   "sub_calls": 1,
+   "blocks_run": 2,
+   "seconds": 9.5,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 2569,
+    "root_out": 563,
+    "sub_in": 681,
+    "sub_out": 88,
+    "read": 1893,
+    "largest_prompt": 1525
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-p5ebtrfs",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 68.62753971999996,
+    "answer": "The correct answer is C."
+   }
+  },
+  {
+   "idx": 1467,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 0.0,
+   "answer": null,
+   "at_limit": false,
+   "gold": "A",
+   "stop": "turn limit",
+   "error": null,
+   "turns": 12,
+   "sub_calls": 2,
+   "blocks_run": 11,
+   "seconds": 207.5,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 121337,
+    "root_out": 18636,
+    "sub_in": 1624,
+    "sub_out": 362,
+    "read": 23366,
+    "largest_prompt": 23034
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-oe2m4u1e",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 5,
+    "sub_calls": 2,
+    "seconds": 249.49640458500005,
+    "answer": "The correct answer is A"
+   }
+  },
+  {
+   "idx": 1546,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 0.0,
+   "answer": "The correct answer is A",
+   "at_limit": false,
+   "gold": "D",
+   "stop": "answered",
+   "error": null,
+   "turns": 3,
+   "sub_calls": 1,
+   "blocks_run": 3,
+   "seconds": 39.3,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 6869,
+    "root_out": 3091,
+    "sub_in": 771,
+    "sub_out": 274,
+    "read": 4751,
+    "largest_prompt": 4289
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-dledowv8",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 216.63549991599996,
+    "answer": "The correct answer is A"
+   }
+  },
+  {
+   "idx": 1593,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is C",
+   "at_limit": false,
+   "gold": "C",
+   "stop": "answered",
+   "error": null,
+   "turns": 3,
+   "sub_calls": 1,
+   "blocks_run": 3,
+   "seconds": 41.2,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 7011,
+    "root_out": 3105,
+    "sub_in": 843,
+    "sub_out": 242,
+    "read": 4904,
+    "largest_prompt": 4517
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-zn4y4vuh",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 5,
+    "sub_calls": 1,
+    "seconds": 214.32100946200012,
+    "answer": "The correct answer is C"
+   }
+  },
+  {
+   "idx": 1673,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is B",
+   "at_limit": false,
+   "gold": "B",
+   "stop": "answered",
+   "error": null,
+   "turns": 3,
+   "sub_calls": 1,
+   "blocks_run": 3,
+   "seconds": 41.0,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 7621,
+    "root_out": 3184,
+    "sub_in": 919,
+    "sub_out": 316,
+    "read": 5011,
+    "largest_prompt": 4548
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-8ky_ns97",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 9,
+    "sub_calls": 4,
+    "seconds": 369.52935231499987,
+    "answer": "The correct answer is B"
+   }
+  },
+  {
+   "idx": 1724,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 0.0,
+   "answer": "The correct answer is B",
+   "at_limit": false,
+   "gold": "C",
+   "stop": "answered",
+   "error": null,
+   "turns": 3,
+   "sub_calls": 1,
+   "blocks_run": 3,
+   "seconds": 42.4,
+   "rested_seconds": 0.0,
+   "heat_holds": 0,
+   "hottest_c": null,
+   "tokens": {
+    "root_in": 7371,
+    "root_out": 3182,
+    "sub_in": 927,
+    "sub_out": 237,
+    "read": 5004,
+    "largest_prompt": 4663
+   },
+   "power": null,
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/tmp/bonsai-box-fy163p3s",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.15"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 205.94628971500015,
+    "answer": "The correct answer is B"
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[package]
+name = "bonsai-cli"
+version = "0.1.0"
+edition = "2021"
+description = "bonsai's coding agent at a prompt in the terminal. The loop, the box and the checks are bonsai's own (bonsai/engine.py); this is the terminal."
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "bonsai"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+opt-level = 2
+codegen-units = 1
+panic = "abort"
+strip = true

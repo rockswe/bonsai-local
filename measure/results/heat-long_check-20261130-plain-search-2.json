@@ -1,0 +1,36 @@
+{
+ "command": [
+  "python3",
+  "measure/long_check.py",
+  "--cases",
+  "plain+search",
+  "--out",
+  "measure/results/long_check-20261130.json"
+ ],
+ "ended_by_watchdog": null,
+ "exit_code": 1,
+ "limits": {
+  "max_temp": 80.0,
+  "max_fan": 4500.0,
+  "for_s": 45.0,
+  "max_swap_gb": 4.0,
+  "interval": 5.0,
+  "log": "measure/results/heat-long_check-20261130-plain-search-2.csv",
+  "out": null
+ },
+ "minutes": 1.2,
+ "cpu_c_max": 70.7,
+ "gpu_c_max": 67.7,
+ "cpu_c_mean": 63.2,
+ "fan_rpm_max": 0,
+ "minutes_fans_on": 0.0,
+ "minutes_above_75c": 0.0,
+ "watts_mean": 24.2,
+ "watt_hours": 0.5,
+ "memory_pressure_max": 89,
+ "memory_level_worst": "warning",
+ "swap_growth_gb": 2.41,
+ "servers_ended": 0,
+ "meters_ended": 0,
+ "boxes_removed": 0
+}

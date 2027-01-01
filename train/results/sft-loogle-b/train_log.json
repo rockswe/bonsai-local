@@ -1,0 +1,701 @@
+{
+ "run": "sft-loogle-b",
+ "model": "Qwen3.5-9B",
+ "gpu": "NVIDIA H100 80GB HBM3",
+ "family": "loogle",
+ "data": {
+  "history": "keep-think",
+  "trace_rows": 397,
+  "kept_rows": 281,
+  "train_rows": 268,
+  "held_rows": 13,
+  "train_samples": 1040,
+  "held_samples": 48,
+  "dropped_too_long": 0,
+  "train_tokens": 2960457,
+  "train_target_tokens": 550359,
+  "longest_sample": 7694,
+  "longest_target": 3345
+ },
+ "settings": {
+  "epochs": 3,
+  "lr": 0.0001,
+  "rank": 32,
+  "alpha": 64,
+  "group": 4,
+  "max_tokens": 12000,
+  "seed": 0,
+  "warmup": 10,
+  "limit": 0,
+  "history": "keep-think",
+  "handover": 0
+ },
+ "held_out": {
+  "0": {
+   "loss_per_token": 1.0597,
+   "token_accuracy": 0.762,
+   "turns_reproduced_exactly": 0,
+   "turns": 48,
+   "by_kind": {
+    "code/cg-cannot": 0.9205,
+    "code/cg-pair": 0.7611,
+    "finance/count": 0.9518,
+    "finance/hilo": 1.2758,
+    "finance/maxmin": 1.0862,
+    "finance/rank": 1.1338,
+    "finance/stable": 1.1871,
+    "game/defuse": 1.567,
+    "game/map": 0.9108,
+    "game/plant": 1.0498,
+    "game/rule": 1.6655,
+    "game/site": 1.1916,
+    "versions/version-control": 0.7787
+   }
+  },
+  "1": {
+   "loss_per_token": 0.1843,
+   "token_accuracy": 0.945,
+   "turns_reproduced_exactly": 0,
+   "turns": 48,
+   "by_kind": {
+    "code/cg-cannot": 0.0596,
+    "code/cg-pair": 0.0262,
+    "finance/count": 0.2962,
+    "finance/hilo": 0.0988,
+    "finance/maxmin": 0.3012,
+    "finance/rank": 0.322,
+    "finance/stable": 0.0729,
+    "game/defuse": 0.2791,
+    "game/map": 0.442,
+    "game/plant": 0.3565,
+    "game/rule": 0.0835,
+    "game/site": 0.5476,
+    "versions/version-control": 0.3074
+   }
+  },
+  "2": {
+   "loss_per_token": 0.164,
+   "token_accuracy": 0.9501,
+   "turns_reproduced_exactly": 0,
+   "turns": 48,
+   "by_kind": {
+    "code/cg-cannot": 0.055,
+    "code/cg-pair": 0.0238,
+    "finance/count": 0.2685,
+    "finance/hilo": 0.0785,
+    "finance/maxmin": 0.2709,
+    "finance/rank": 0.2755,
+    "finance/stable": 0.0406,
+    "game/defuse": 0.2447,
+    "game/map": 0.4274,
+    "game/plant": 0.3348,
+    "game/rule": 0.0801,
+    "game/site": 0.5587,
+    "versions/version-control": 0.2649
+   }
+  },
+  "3": {
+   "loss_per_token": 0.1689,
+   "token_accuracy": 0.9509,
+   "turns_reproduced_exactly": 0,
+   "turns": 48,
+   "by_kind": {
+    "code/cg-cannot": 0.0527,
+    "code/cg-pair": 0.0264,
+    "finance/count": 0.279,
+    "finance/hilo": 0.0818,
+    "finance/maxmin": 0.2678,
+    "finance/rank": 0.284,
+    "finance/stable": 0.0392,
+    "game/defuse": 0.242,
+    "game/map": 0.4479,
+    "game/plant": 0.3487,
+    "game/rule": 0.0773,
+    "game/site": 0.5814,
+    "versions/version-control": 0.2937
+   }
+  }
+ },
+ "steps": [
+  {
+   "step": 3,
+   "epoch": 1,
+   "loss": 1.1965,
+   "tokens_per_s": 378,
+   "minutes_left": 389.9
+  },
+  {
+   "step": 10,
+   "epoch": 1,
+   "loss": 0.7683,
+   "tokens_per_s": 3890,
+   "minutes_left": 37.5
+  },
+  {
+   "step": 20,
+   "epoch": 1,
+   "loss": 0.7539,
+   "tokens_per_s": 3506,
+   "minutes_left": 41.2
+  },
+  {
+   "step": 30,
+   "epoch": 1,
+   "loss": 0.5294,
+   "tokens_per_s": 3669,
+   "minutes_left": 38.8
+  },
+  {
+   "step": 40,
+   "epoch": 1,
+   "loss": 0.3156,
+   "tokens_per_s": 3920,
+   "minutes_left": 35.9
+  },
+  {
+   "step": 50,
+   "epoch": 1,
+   "loss": 0.3902,
+   "tokens_per_s": 3727,
+   "minutes_left": 37.3
+  },
+  {
+   "step": 60,
+   "epoch": 1,
+   "loss": 0.2243,
+   "tokens_per_s": 4217,
+   "minutes_left": 32.4
+  },
+  {
+   "step": 70,
+   "epoch": 1,
+   "loss": 0.1531,
+   "tokens_per_s": 3749,
+   "minutes_left": 36.0
+  },
+  {
+   "step": 80,
+   "epoch": 1,
+   "loss": 0.1929,
+   "tokens_per_s": 3829,
+   "minutes_left": 34.8
+  },
+  {
+   "step": 90,
+   "epoch": 1,
+   "loss": 0.267,
+   "tokens_per_s": 4117,
+   "minutes_left": 31.8
+  },
+  {
+   "step": 100,
+   "epoch": 1,
+   "loss": 0.1646,
+   "tokens_per_s": 4141,
+   "minutes_left": 31.1
+  },
+  {
+   "step": 110,
+   "epoch": 1,
+   "loss": 0.1243,
+   "tokens_per_s": 3883,
+   "minutes_left": 32.7
+  },
+  {
+   "step": 120,
+   "epoch": 1,
+   "loss": 0.1792,
+   "tokens_per_s": 3693,
+   "minutes_left": 33.9
+  },
+  {
+   "step": 130,
+   "epoch": 1,
+   "loss": 0.1976,
+   "tokens_per_s": 3750,
+   "minutes_left": 32.9
+  },
+  {
+   "step": 140,
+   "epoch": 1,
+   "loss": 0.1529,
+   "tokens_per_s": 3862,
+   "minutes_left": 31.5
+  },
+  {
+   "step": 150,
+   "epoch": 1,
+   "loss": 0.1748,
+   "tokens_per_s": 3607,
+   "minutes_left": 33.2
+  },
+  {
+   "step": 160,
+   "epoch": 1,
+   "loss": 0.1741,
+   "tokens_per_s": 4035,
+   "minutes_left": 29.2
+  },
+  {
+   "step": 170,
+   "epoch": 1,
+   "loss": 0.1709,
+   "tokens_per_s": 3808,
+   "minutes_left": 30.4
+  },
+  {
+   "step": 180,
+   "epoch": 1,
+   "loss": 0.1109,
+   "tokens_per_s": 3925,
+   "minutes_left": 29.0
+  },
+  {
+   "step": 190,
+   "epoch": 1,
+   "loss": 0.1769,
+   "tokens_per_s": 3667,
+   "minutes_left": 30.6
+  },
+  {
+   "step": 200,
+   "epoch": 1,
+   "loss": 0.1013,
+   "tokens_per_s": 4190,
+   "minutes_left": 26.3
+  },
+  {
+   "step": 210,
+   "epoch": 1,
+   "loss": 0.1899,
+   "tokens_per_s": 3764,
+   "minutes_left": 28.8
+  },
+  {
+   "step": 220,
+   "epoch": 1,
+   "loss": 0.1964,
+   "tokens_per_s": 4043,
+   "minutes_left": 26.3
+  },
+  {
+   "step": 230,
+   "epoch": 1,
+   "loss": 0.1801,
+   "tokens_per_s": 3935,
+   "minutes_left": 26.5
+  },
+  {
+   "step": 240,
+   "epoch": 1,
+   "loss": 0.1958,
+   "tokens_per_s": 4234,
+   "minutes_left": 24.1
+  },
+  {
+   "step": 250,
+   "epoch": 1,
+   "loss": 0.1908,
+   "tokens_per_s": 3911,
+   "minutes_left": 25.7
+  },
+  {
+   "step": 260,
+   "epoch": 1,
+   "loss": 0.1807,
+   "tokens_per_s": 3891,
+   "minutes_left": 25.4
+  },
+  {
+   "step": 270,
+   "epoch": 2,
+   "loss": 0.1151,
+   "tokens_per_s": 2695,
+   "minutes_left": 35.9
+  },
+  {
+   "step": 280,
+   "epoch": 2,
+   "loss": 0.1073,
+   "tokens_per_s": 4953,
+   "minutes_left": 19.1
+  },
+  {
+   "step": 290,
+   "epoch": 2,
+   "loss": 0.0795,
+   "tokens_per_s": 4844,
+   "minutes_left": 19.2
+  },
+  {
+   "step": 300,
+   "epoch": 2,
+   "loss": 0.1294,
+   "tokens_per_s": 5086,
+   "minutes_left": 17.9
+  },
+  {
+   "step": 310,
+   "epoch": 2,
+   "loss": 0.097,
+   "tokens_per_s": 4984,
+   "minutes_left": 17.8
+  },
+  {
+   "step": 320,
+   "epoch": 2,
+   "loss": 0.123,
+   "tokens_per_s": 4858,
+   "minutes_left": 17.9
+  },
+  {
+   "step": 330,
+   "epoch": 2,
+   "loss": 0.1282,
+   "tokens_per_s": 4566,
+   "minutes_left": 18.8
+  },
+  {
+   "step": 340,
+   "epoch": 2,
+   "loss": 0.1437,
+   "tokens_per_s": 4915,
+   "minutes_left": 17.0
+  },
+  {
+   "step": 350,
+   "epoch": 2,
+   "loss": 0.1176,
+   "tokens_per_s": 5035,
+   "minutes_left": 16.2
+  },
+  {
+   "step": 360,
+   "epoch": 2,
+   "loss": 0.0923,
+   "tokens_per_s": 5111,
+   "minutes_left": 15.6
+  },
+  {
+   "step": 370,
+   "epoch": 2,
+   "loss": 0.119,
+   "tokens_per_s": 4990,
+   "minutes_left": 15.6
+  },
+  {
+   "step": 380,
+   "epoch": 2,
+   "loss": 0.0703,
+   "tokens_per_s": 4840,
+   "minutes_left": 15.7
+  },
+  {
+   "step": 390,
+   "epoch": 2,
+   "loss": 0.0893,
+   "tokens_per_s": 4990,
+   "minutes_left": 14.9
+  },
+  {
+   "step": 400,
+   "epoch": 2,
+   "loss": 0.1023,
+   "tokens_per_s": 5180,
+   "minutes_left": 13.9
+  },
+  {
+   "step": 410,
+   "epoch": 2,
+   "loss": 0.0844,
+   "tokens_per_s": 5095,
+   "minutes_left": 13.8
+  },
+  {
+   "step": 420,
+   "epoch": 2,
+   "loss": 0.0486,
+   "tokens_per_s": 5226,
+   "minutes_left": 13.0
+  },
+  {
+   "step": 430,
+   "epoch": 2,
+   "loss": 0.1109,
+   "tokens_per_s": 4935,
+   "minutes_left": 13.4
+  },
+  {
+   "step": 440,
+   "epoch": 2,
+   "loss": 0.1034,
+   "tokens_per_s": 4785,
+   "minutes_left": 13.4
+  },
+  {
+   "step": 450,
+   "epoch": 2,
+   "loss": 0.1798,
+   "tokens_per_s": 4858,
+   "minutes_left": 12.9
+  },
+  {
+   "step": 460,
+   "epoch": 2,
+   "loss": 0.0965,
+   "tokens_per_s": 5046,
+   "minutes_left": 12.0
+  },
+  {
+   "step": 470,
+   "epoch": 2,
+   "loss": 0.1233,
+   "tokens_per_s": 4874,
+   "minutes_left": 12.0
+  },
+  {
+   "step": 480,
+   "epoch": 2,
+   "loss": 0.0623,
+   "tokens_per_s": 5033,
+   "minutes_left": 11.2
+  },
+  {
+   "step": 490,
+   "epoch": 2,
+   "loss": 0.1206,
+   "tokens_per_s": 5060,
+   "minutes_left": 10.8
+  },
+  {
+   "step": 500,
+   "epoch": 2,
+   "loss": 0.1313,
+   "tokens_per_s": 4631,
+   "minutes_left": 11.4
+  },
+  {
+   "step": 510,
+   "epoch": 2,
+   "loss": 0.1135,
+   "tokens_per_s": 4737,
+   "minutes_left": 10.9
+  },
+  {
+   "step": 520,
+   "epoch": 2,
+   "loss": 0.1023,
+   "tokens_per_s": 5082,
+   "minutes_left": 9.7
+  },
+  {
+   "step": 530,
+   "epoch": 3,
+   "loss": 0.0607,
+   "tokens_per_s": 3213,
+   "minutes_left": 14.8
+  },
+  {
+   "step": 540,
+   "epoch": 3,
+   "loss": 0.0756,
+   "tokens_per_s": 4917,
+   "minutes_left": 9.3
+  },
+  {
+   "step": 550,
+   "epoch": 3,
+   "loss": 0.0437,
+   "tokens_per_s": 4963,
+   "minutes_left": 8.8
+  },
+  {
+   "step": 560,
+   "epoch": 3,
+   "loss": 0.0604,
+   "tokens_per_s": 4995,
+   "minutes_left": 8.3
+  },
+  {
+   "step": 570,
+   "epoch": 3,
+   "loss": 0.0682,
+   "tokens_per_s": 4971,
+   "minutes_left": 8.0
+  },
+  {
+   "step": 580,
+   "epoch": 3,
+   "loss": 0.0375,
+   "tokens_per_s": 4967,
+   "minutes_left": 7.6
+  },
+  {
+   "step": 590,
+   "epoch": 3,
+   "loss": 0.0562,
+   "tokens_per_s": 4870,
+   "minutes_left": 7.4
+  },
+  {
+   "step": 600,
+   "epoch": 3,
+   "loss": 0.0499,
+   "tokens_per_s": 4942,
+   "minutes_left": 6.9
+  },
+  {
+   "step": 610,
+   "epoch": 3,
+   "loss": 0.0689,
+   "tokens_per_s": 4872,
+   "minutes_left": 6.7
+  },
+  {
+   "step": 620,
+   "epoch": 3,
+   "loss": 0.0572,
+   "tokens_per_s": 4678,
+   "minutes_left": 6.6
+  },
+  {
+   "step": 630,
+   "epoch": 3,
+   "loss": 0.0717,
+   "tokens_per_s": 5083,
+   "minutes_left": 5.7
+  },
+  {
+   "step": 640,
+   "epoch": 3,
+   "loss": 0.0481,
+   "tokens_per_s": 4861,
+   "minutes_left": 5.6
+  },
+  {
+   "step": 650,
+   "epoch": 3,
+   "loss": 0.0712,
+   "tokens_per_s": 4856,
+   "minutes_left": 5.2
+  },
+  {
+   "step": 660,
+   "epoch": 3,
+   "loss": 0.0762,
+   "tokens_per_s": 4863,
+   "minutes_left": 4.8
+  },
+  {
+   "step": 670,
+   "epoch": 3,
+   "loss": 0.0441,
+   "tokens_per_s": 4794,
+   "minutes_left": 4.5
+  },
+  {
+   "step": 680,
+   "epoch": 3,
+   "loss": 0.0585,
+   "tokens_per_s": 4806,
+   "minutes_left": 4.0
+  },
+  {
+   "step": 690,
+   "epoch": 3,
+   "loss": 0.0434,
+   "tokens_per_s": 4677,
+   "minutes_left": 3.8
+  },
+  {
+   "step": 700,
+   "epoch": 3,
+   "loss": 0.078,
+   "tokens_per_s": 5026,
+   "minutes_left": 3.1
+  },
+  {
+   "step": 710,
+   "epoch": 3,
+   "loss": 0.0732,
+   "tokens_per_s": 4801,
+   "minutes_left": 2.9
+  },
+  {
+   "step": 720,
+   "epoch": 3,
+   "loss": 0.0738,
+   "tokens_per_s": 5200,
+   "minutes_left": 2.3
+  },
+  {
+   "step": 730,
+   "epoch": 3,
+   "loss": 0.1005,
+   "tokens_per_s": 5153,
+   "minutes_left": 1.9
+  },
+  {
+   "step": 740,
+   "epoch": 3,
+   "loss": 0.064,
+   "tokens_per_s": 4932,
+   "minutes_left": 1.6
+  },
+  {
+   "step": 750,
+   "epoch": 3,
+   "loss": 0.0953,
+   "tokens_per_s": 4949,
+   "minutes_left": 1.2
+  },
+  {
+   "step": 760,
+   "epoch": 3,
+   "loss": 0.0506,
+   "tokens_per_s": 4995,
+   "minutes_left": 0.8
+  },
+  {
+   "step": 770,
+   "epoch": 3,
+   "loss": 0.0531,
+   "tokens_per_s": 5002,
+   "minutes_left": 0.4
+  },
+  {
+   "step": 780,
+   "epoch": 3,
+   "loss": 0.0758,
+   "tokens_per_s": 4959,
+   "minutes_left": 0.0
+  }
+ ],
+ "seconds": 2258,
+ "train_minutes": 34.9,
+ "merged": {
+  "name": "sft-loogle-b-e3",
+  "matrices": 200,
+  "held_out": {
+   "loss_per_token": 0.1689,
+   "token_accuracy": 0.9509,
+   "turns_reproduced_exactly": 0,
+   "turns": 48,
+   "by_kind": {
+    "code/cg-cannot": 0.053,
+    "code/cg-pair": 0.0262,
+    "finance/count": 0.2806,
+    "finance/hilo": 0.0815,
+    "finance/maxmin": 0.2681,
+    "finance/rank": 0.2838,
+    "finance/stable": 0.0388,
+    "game/defuse": 0.2421,
+    "game/map": 0.4478,
+    "game/plant": 0.3474,
+    "game/rule": 0.0777,
+    "game/site": 0.5806,
+    "versions/version-control": 0.2936
+   }
+  }
+ }
+}

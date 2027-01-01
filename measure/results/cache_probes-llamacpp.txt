@@ -1,0 +1,16 @@
+== shared instructions, short (about 95 shared tokens) ==
+label 1                                    prompt   110 tok | re-read   110 | read   564.8 ms | first token   591.4 ms | 'B'
+label 2                                    prompt   115 tok | re-read   115 | read   558.2 ms | first token   564.8 ms | 'C'
+label 3                                    prompt   106 tok | re-read   106 | read   551.2 ms | first token   555.5 ms | 'D'
+label 4                                    prompt   114 tok | re-read   114 | read   564.5 ms | first token   567.3 ms | 'A'
+label 5                                    prompt   110 tok | re-read   110 | read   564.1 ms | first token   569.1 ms | 'B'
+== shared instructions, long (about 600 shared tokens) ==
+file 1                                     prompt   641 tok | re-read   641 | read  2581.0 ms | first token  2591.9 ms | 'yes'
+file 2                                     prompt   638 tok | re-read   513 | read  1982.6 ms | first token  1985.4 ms | 'no'
+file 3                                     prompt   638 tok | re-read   513 | read  1966.6 ms | first token  1969.1 ms | 'yes'
+file 4                                     prompt   641 tok | re-read   516 | read  1964.8 ms | first token  1966.6 ms | 'no'
+== decisions between chat turns ==
+turn 1                                     prompt   958 tok | re-read   958 | read  3653.1 ms | first token  3663.7 ms | 'Keep three copies of your data: the working file, a local external drive, and an off-site backup, and test'
+turn 2                                     prompt  1002 tok | re-read    48 | read   345.4 ms | first token   351.6 ms | 'Your sourdough is not dead but hungry, so discard most of it, feed it fresh flour and water, and'
+turn 3 (3 decisions just before)           prompt  1045 tok | re-read    47 | read   326.2 ms | first token   343.8 ms | 'Start by learning the natural notes on the two lowest strings, then use octave shapes to find those same notes elsewhere on the'
+turn 4 (3 decisions just before)           prompt  1088 tok | re-read    47 | read   325.9 ms | first token   352.9 ms | 'Check your saddle height first, ensuring your knee is slightly bent at the bottom of the pedal stroke to rule out improper fit'

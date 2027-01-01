@@ -1,0 +1,154 @@
+{
+  "all": {
+    "n": 54,
+    "reward": 0.6111111111111112,
+    "errors": 1,
+    "median_iterations": 5.0,
+    "median_sub_calls": 1.0,
+    "median_root_observation_chars": 5524.5,
+    "median_sub_input_chars": 3374.5,
+    "median_seconds": 209.36272824499997
+  },
+  "by_kind": {
+    "code-cg-cannot": {
+      "n": 8,
+      "reward": 0.875,
+      "errors": 0,
+      "median_iterations": 3.0,
+      "median_sub_calls": 1.0,
+      "median_root_observation_chars": 4747.5,
+      "median_sub_input_chars": 2831.5,
+      "median_seconds": 224.93769464450008
+    },
+    "code-cg-pair": {
+      "n": 8,
+      "reward": 0.75,
+      "errors": 0,
+      "median_iterations": 4.0,
+      "median_sub_calls": 1.0,
+      "median_root_observation_chars": 5218.0,
+      "median_sub_input_chars": 3311.5,
+      "median_seconds": 229.05833512850012
+    },
+    "code-vc": {
+      "n": 1,
+      "reward": 1.0,
+      "errors": 0,
+      "median_iterations": 12,
+      "median_sub_calls": 1,
+      "median_root_observation_chars": 13031,
+      "median_sub_input_chars": 1862,
+      "median_seconds": 140.20120301299994
+    },
+    "fin-count": {
+      "n": 3,
+      "reward": 0.0,
+      "errors": 0,
+      "median_iterations": 12,
+      "median_sub_calls": 1,
+      "median_root_observation_chars": 36761,
+      "median_sub_input_chars": 3783,
+      "median_seconds": 219.92927835300003
+    },
+    "fin-hilo": {
+      "n": 2,
+      "reward": 0.5,
+      "errors": 0,
+      "median_iterations": 11.0,
+      "median_sub_calls": 3.0,
+      "median_root_observation_chars": 18256.5,
+      "median_sub_input_chars": 17208.5,
+      "median_seconds": 489.37854008
+    },
+    "fin-maxmin": {
+      "n": 3,
+      "reward": 0.3333333333333333,
+      "errors": 0,
+      "median_iterations": 5,
+      "median_sub_calls": 5,
+      "median_root_observation_chars": 3351,
+      "median_sub_input_chars": 55953,
+      "median_seconds": 64.171973967
+    },
+    "fin-rank": {
+      "n": 3,
+      "reward": 0.6666666666666666,
+      "errors": 0,
+      "median_iterations": 5,
+      "median_sub_calls": 5,
+      "median_root_observation_chars": 4386,
+      "median_sub_input_chars": 56130,
+      "median_seconds": 123.972238482
+    },
+    "fin-stable": {
+      "n": 7,
+      "reward": 0.5714285714285714,
+      "errors": 0,
+      "median_iterations": 8,
+      "median_sub_calls": 7,
+      "median_root_observation_chars": 9281,
+      "median_sub_input_chars": 71169,
+      "median_seconds": 254.18453517500004
+    },
+    "fin-trend": {
+      "n": 9,
+      "reward": 0.2222222222222222,
+      "errors": 1,
+      "median_iterations": 6,
+      "median_sub_calls": 4,
+      "median_root_observation_chars": 10283,
+      "median_sub_input_chars": 5800,
+      "median_seconds": 112.103418358
+    },
+    "game-defuse": {
+      "n": 1,
+      "reward": 1.0,
+      "errors": 0,
+      "median_iterations": 3,
+      "median_sub_calls": 1,
+      "median_root_observation_chars": 3100,
+      "median_sub_input_chars": 2001,
+      "median_seconds": 34.50850634799997
+    },
+    "game-map": {
+      "n": 5,
+      "reward": 0.8,
+      "errors": 0,
+      "median_iterations": 4,
+      "median_sub_calls": 1,
+      "median_root_observation_chars": 4457,
+      "median_sub_input_chars": 1984,
+      "median_seconds": 57.406882251999946
+    },
+    "game-plant": {
+      "n": 2,
+      "reward": 1.0,
+      "errors": 0,
+      "median_iterations": 3.5,
+      "median_sub_calls": 1.0,
+      "median_root_observation_chars": 4259.0,
+      "median_sub_input_chars": 4337.5,
+      "median_seconds": 42.94322133050002
+    },
+    "game-rule": {
+      "n": 1,
+      "reward": 1.0,
+      "errors": 0,
+      "median_iterations": 4,
+      "median_sub_calls": 1,
+      "median_root_observation_chars": 6117,
+      "median_sub_input_chars": 1968,
+      "median_seconds": 65.39809985499994
+    },
+    "game-site": {
+      "n": 1,
+      "reward": 1.0,
+      "errors": 0,
+      "median_iterations": 3,
+      "median_sub_calls": 0,
+      "median_root_observation_chars": 3981,
+      "median_sub_input_chars": 0,
+      "median_seconds": 16.800338312000008
+    }
+  }
+}

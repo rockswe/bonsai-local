@@ -1,0 +1,1 @@
+The tests in test_invoice.py fail: the invoice shows wrong amounts. Find the cause and fix it.

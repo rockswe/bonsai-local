@@ -1,0 +1,52 @@
+{
+ "adapter": "sft-loogle-a-epoch-3-lora-f16.gguf",
+ "model": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+ "context": 49152,
+ "max_turns": 12,
+ "docker": "engine 29.9.3, kernel 7.0.14-linuxkit, Docker Desktop",
+ "image": "pocket-box:ffdcbcb1b831",
+ "rows": [
+  {
+   "idx": 965,
+   "source": "Game",
+   "task": "User Behavior Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is B.",
+   "gold": "B",
+   "stop": "answered",
+   "error": null,
+   "turns": 4,
+   "sub_calls": 0,
+   "blocks_run": 4,
+   "seconds": 25.7,
+   "tokens": {
+    "root_in": 8237,
+    "root_out": 299,
+    "sub_in": 0,
+    "sub_out": 0,
+    "read": 2791,
+    "largest_prompt": 2779
+   },
+   "power": {
+    "system_watts": 40.43,
+    "energy_j": 1064.0,
+    "fan_rpm_max": 0,
+    "cpu_temp_max": 75.6
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 23.32414303600001,
+    "answer": "The correct answer is B."
+   }
+  }
+ ]
+}

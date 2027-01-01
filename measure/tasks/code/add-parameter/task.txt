@@ -1,0 +1,1 @@
+Give greet in greeting.py an optional second argument `greeting` (default "Hello"), and let cli.py pass on a second command line argument as that greeting. test_cli.py shows what is expected.

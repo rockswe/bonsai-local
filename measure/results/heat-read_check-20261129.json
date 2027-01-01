@@ -1,0 +1,40 @@
+{
+ "command": [
+  "python3",
+  "measure/read_check.py",
+  "--out",
+  "measure/results/read_check-20261129.json",
+  "--rest",
+  "3",
+  "--pause",
+  "6",
+  "--max-temp",
+  "68"
+ ],
+ "ended_by_watchdog": null,
+ "exit_code": 0,
+ "limits": {
+  "max_temp": 80.0,
+  "max_fan": 4500.0,
+  "for_s": 45.0,
+  "max_swap_gb": 2.0,
+  "interval": 5.0,
+  "log": "measure/results/heat-read_check-20261129.csv",
+  "out": null
+ },
+ "minutes": 46.5,
+ "cpu_c_max": 73.9,
+ "gpu_c_max": 75.1,
+ "cpu_c_mean": 63.3,
+ "fan_rpm_max": 2529,
+ "minutes_fans_on": 18.8,
+ "minutes_above_75c": 0.1,
+ "watts_mean": 18.0,
+ "watt_hours": 14.0,
+ "memory_pressure_max": 78,
+ "memory_level_worst": "warning",
+ "swap_growth_gb": 0.42,
+ "servers_ended": 0,
+ "meters_ended": 0,
+ "boxes_removed": 0
+}

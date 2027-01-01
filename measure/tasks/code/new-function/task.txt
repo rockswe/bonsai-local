@@ -1,0 +1,1 @@
+Write the function slugify in text.py. Its docstring and test_text.py say what it must do.

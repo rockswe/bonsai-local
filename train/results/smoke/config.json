@@ -1,0 +1,47 @@
+{
+  "arm": "root",
+  "family": "all",
+  "pool": "eval",
+  "indices": "1470,715",
+  "exclude_indices": "",
+  "per_kind": 0,
+  "seed": 20261019,
+  "model": "qwen3.5-0.8b",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "request_timeout": 3600.0,
+  "note": null,
+  "max_turns": 4,
+  "max_sub_calls": 80,
+  "max_tokens": 700,
+  "temperature": 0.2,
+  "timeout": 600.0,
+  "concurrency": 2,
+  "out": "/results/smoke",
+  "note_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cohort": [
+    {
+      "idx": 715,
+      "id": "5b23e77bcb",
+      "source": "Finance",
+      "task": "Cross-Company Comparison",
+      "type": "QA",
+      "kind": "fin-maxmin",
+      "chars": 2002854,
+      "doc_group": "92f048c6fa86",
+      "overlap_with_eval": -1,
+      "pool": "eval"
+    },
+    {
+      "idx": 1470,
+      "id": "6c658ee83f",
+      "source": "Code",
+      "task": "Call Graph Analysis",
+      "type": "MC",
+      "kind": "code-cg-cannot",
+      "chars": 2047085,
+      "doc_group": "a5b7712c8e61",
+      "overlap_with_eval": -1,
+      "pool": "eval"
+    }
+  ]
+}

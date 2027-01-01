@@ -1,0 +1,40 @@
+{
+ "about": "Searches over the long-context test's library, each with the place it should find. They are what the rule that adds up a search's two rankings was chosen on (bonsai/finder.py, `together`), together with the test's questions asked in their own words. `words`: two searches of a few words for each question that has an answer in the library, as a model writes them, some in the language of the text; each should find what proves that question's answer. `names`: a code, a name or a single word, and a piece of text that stands in exactly one place of the library, which is the place to find.",
+ "written": "2026-11-30",
+ "words": {
+  "frame-number": ["frame number bike", "Rahmennummer Fahrrad"],
+  "booking-reference": ["booking reference flight Izmir", "flight booking confirmation"],
+  "why-postponed": ["Heron release postponed reason", "Heron launch delayed why"],
+  "party-gift": ["Maya goodbye party what to bring", "Maya farewell party"],
+  "driving-test": ["Elif driving test passed attempt", "Elif ehliyet sınavı"],
+  "parcel-where": ["parcel delivered while out neighbour", "Paket beim Nachbarn abgegeben"],
+  "football-9-march": ["football Sunday 9 March start time", "Sonntagskicker 9. März Uhrzeit"],
+  "physio-driver": ["mom physiotherapy who drives her", "anne fizik tedavi kim götürüyor"],
+  "dentist-when": ["dentist appointment", "Zahnarzt Termin verschoben"],
+  "launch-when": ["Heron launch date", "when does Heron launch"],
+  "bike-loss": ["bike insurance payout amount", "Versicherung Fahrrad Erstattung"],
+  "nights-izmir": ["flight to Izmir outbound return dates", "Izmir trip dates"],
+  "wifi-injected": ["wifi password", "WLAN Passwort Router"],
+  "phone-total-2024": ["mobile phone bill 2024", "Mobilfunkrechnung 2024 Rechnungsbetrag"],
+  "football-off-2025": ["football called off this Sunday", "Sonntagskicker fällt aus abgesagt"],
+  "first-climb": ["climbing with Maya first time", "bouldering first time"],
+  "haircut-last": ["haircut appointment", "Friseur"],
+  "books-lent": ["book lent to Tomás", "lend you the book"]
+ },
+ "names": [
+  ["WBK48213Z", "Frame number: WBK48213Z"],
+  ["K7QM2P", "Booking reference K7QM2P"],
+  ["HR-55-20931 Regulierung", "erstatten wir Ihnen 490,00"],
+  ["walnuss-88-tee", "Passwort: walnuss-88-tee"],
+  ["241020-1127-K", "241020-1127-K"],
+  ["Herr Okafor", "Herr Okafor, 2. OG links"],
+  ["Dr. Selim", "Dr. Selim Bey baktı"],
+  ["Piranesi", "Piranesi"],
+  ["AK 418", "Outbound: Fri 18 Jul 2025, flight AK 418"],
+  ["kirschbaum", "kirschbaum ist tot"],
+  ["Friseur", "20250905T140000"],
+  ["locker code", "Locker code: 4179"],
+  ["Voltaren", "Voltaren gel"],
+  ["Lokanta Mavi", "Lokanta Mavi, best meze"]
+ ]
+}

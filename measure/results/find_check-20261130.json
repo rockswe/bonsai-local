@@ -1,0 +1,1519 @@
+{
+ "when": "2026-11-30T13:37:19",
+ "library": {
+  "chars": 578868,
+  "scale": 1.0,
+  "seed": 7,
+  "digest": "5d2d5209abe01f13"
+ },
+ "index": {
+  "passages": 1441,
+  "kept": true,
+  "seconds": 0.0,
+  "by": "meaning and words",
+  "embedder": "Qwen3-Embedding-0.6B-Q8_0.gguf:639150592"
+ },
+ "searches": "measure/questions/long_searches.json",
+ "rows": [
+  {
+   "id": "frame-number",
+   "kind": "exact",
+   "searched": "question",
+   "query": "What is the frame number of my bike?",
+   "places": [
+    {
+     "name": "bike-note",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 2
+    }
+   ],
+   "seconds": 0.073
+  },
+  {
+   "id": "frame-number",
+   "kind": "exact",
+   "searched": "words",
+   "query": "frame number bike",
+   "places": [
+    {
+     "name": "bike-note",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "frame-number",
+   "kind": "exact",
+   "searched": "words",
+   "query": "Rahmennummer Fahrrad",
+   "places": [
+    {
+     "name": "bike-note",
+     "words": null,
+     "meaning": 3,
+     "merged": 25,
+     "together": 3
+    }
+   ]
+  },
+  {
+   "id": "booking-reference",
+   "kind": "exact",
+   "searched": "question",
+   "query": "What is the booking reference of my flight to Izmir?",
+   "places": [
+    {
+     "name": "flight-booking",
+     "words": 2,
+     "meaning": 2,
+     "merged": 2,
+     "together": 2
+    }
+   ],
+   "seconds": 0.046
+  },
+  {
+   "id": "booking-reference",
+   "kind": "exact",
+   "searched": "words",
+   "query": "booking reference flight Izmir",
+   "places": [
+    {
+     "name": "flight-booking",
+     "words": 2,
+     "meaning": 1,
+     "merged": 1,
+     "together": 2
+    }
+   ]
+  },
+  {
+   "id": "booking-reference",
+   "kind": "exact",
+   "searched": "words",
+   "query": "flight booking confirmation",
+   "places": [
+    {
+     "name": "flight-booking",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "why-postponed",
+   "kind": "paraphrase",
+   "searched": "question",
+   "query": "Why was the Heron release pushed back?",
+   "places": [
+    {
+     "name": "heron-moved",
+     "words": 5,
+     "meaning": 1,
+     "merged": 2,
+     "together": 1
+    }
+   ],
+   "seconds": 0.049
+  },
+  {
+   "id": "why-postponed",
+   "kind": "paraphrase",
+   "searched": "words",
+   "query": "Heron release postponed reason",
+   "places": [
+    {
+     "name": "heron-moved",
+     "words": 8,
+     "meaning": 1,
+     "merged": 3,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "why-postponed",
+   "kind": "paraphrase",
+   "searched": "words",
+   "query": "Heron launch delayed why",
+   "places": [
+    {
+     "name": "heron-moved",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "party-gift",
+   "kind": "paraphrase",
+   "searched": "question",
+   "query": "What am I supposed to take along to Maya's goodbye party?",
+   "places": [
+    {
+     "name": "maya-lisbon",
+     "words": 1,
+     "meaning": 4,
+     "merged": 1,
+     "together": 1
+    }
+   ],
+   "seconds": 0.046
+  },
+  {
+   "id": "party-gift",
+   "kind": "paraphrase",
+   "searched": "words",
+   "query": "Maya goodbye party what to bring",
+   "places": [
+    {
+     "name": "maya-lisbon",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "party-gift",
+   "kind": "paraphrase",
+   "searched": "words",
+   "query": "Maya farewell party",
+   "places": [
+    {
+     "name": "maya-lisbon",
+     "words": 1,
+     "meaning": 2,
+     "merged": 2,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "driving-test",
+   "kind": "cross",
+   "searched": "question",
+   "query": "On which attempt did Elif pass her driving test?",
+   "places": [
+    {
+     "name": "elif-licence",
+     "words": 210,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "driving-test",
+   "kind": "cross",
+   "searched": "words",
+   "query": "Elif driving test passed attempt",
+   "places": [
+    {
+     "name": "elif-licence",
+     "words": 163,
+     "meaning": 1,
+     "merged": 7,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "driving-test",
+   "kind": "cross",
+   "searched": "words",
+   "query": "Elif ehliyet sınavı",
+   "places": [
+    {
+     "name": "elif-licence",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "parcel-where",
+   "kind": "cross",
+   "searched": "question",
+   "query": "Who has the parcel that was delivered while I was out?",
+   "places": [
+    {
+     "name": "parcel",
+     "words": null,
+     "meaning": 11,
+     "merged": 21,
+     "together": 11
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "parcel-where",
+   "kind": "cross",
+   "searched": "words",
+   "query": "parcel delivered while out neighbour",
+   "places": [
+    {
+     "name": "parcel",
+     "words": null,
+     "meaning": 1,
+     "merged": 4,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "parcel-where",
+   "kind": "cross",
+   "searched": "words",
+   "query": "Paket beim Nachbarn abgegeben",
+   "places": [
+    {
+     "name": "parcel",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "football-9-march",
+   "kind": "bound",
+   "searched": "question",
+   "query": "What time does football start on Sunday 9 March?",
+   "places": [
+    {
+     "name": "football-march-9",
+     "words": 88,
+     "meaning": 2,
+     "merged": 4,
+     "together": 1
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "football-9-march",
+   "kind": "bound",
+   "searched": "words",
+   "query": "football Sunday 9 March start time",
+   "places": [
+    {
+     "name": "football-march-9",
+     "words": 65,
+     "meaning": 1,
+     "merged": 2,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "football-9-march",
+   "kind": "bound",
+   "searched": "words",
+   "query": "Sonntagskicker 9. März Uhrzeit",
+   "places": [
+    {
+     "name": "football-march-9",
+     "words": 7,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "physio-driver",
+   "kind": "bound",
+   "searched": "question",
+   "query": "Who takes mom to her physiotherapy?",
+   "places": [
+    {
+     "name": "mom-knee",
+     "words": null,
+     "meaning": 1,
+     "merged": 6,
+     "together": 1
+    }
+   ],
+   "seconds": 0.044
+  },
+  {
+   "id": "physio-driver",
+   "kind": "bound",
+   "searched": "words",
+   "query": "mom physiotherapy who drives her",
+   "places": [
+    {
+     "name": "mom-knee",
+     "words": null,
+     "meaning": 1,
+     "merged": 4,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "physio-driver",
+   "kind": "bound",
+   "searched": "words",
+   "query": "anne fizik tedavi kim götürüyor",
+   "places": [
+    {
+     "name": "mom-knee",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "dentist-when",
+   "kind": "two",
+   "searched": "question",
+   "query": "When is my dentist appointment?",
+   "places": [
+    {
+     "name": "dentist-first",
+     "words": null,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    },
+    {
+     "name": "dentist-moved",
+     "words": null,
+     "meaning": 31,
+     "merged": 61,
+     "together": 33
+    }
+   ],
+   "seconds": 0.039
+  },
+  {
+   "id": "dentist-when",
+   "kind": "two",
+   "searched": "words",
+   "query": "dentist appointment",
+   "places": [
+    {
+     "name": "dentist-first",
+     "words": null,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    },
+    {
+     "name": "dentist-moved",
+     "words": null,
+     "meaning": 4,
+     "merged": 4,
+     "together": 4
+    }
+   ]
+  },
+  {
+   "id": "dentist-when",
+   "kind": "two",
+   "searched": "words",
+   "query": "Zahnarzt Termin verschoben",
+   "places": [
+    {
+     "name": "dentist-first",
+     "words": 2,
+     "meaning": 2,
+     "merged": 2,
+     "together": 2
+    },
+    {
+     "name": "dentist-moved",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "launch-when",
+   "kind": "two",
+   "searched": "question",
+   "query": "When does Heron launch?",
+   "places": [
+    {
+     "name": "heron-plan",
+     "words": 3,
+     "meaning": 1,
+     "merged": 2,
+     "together": 2
+    },
+    {
+     "name": "heron-moved",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ],
+   "seconds": 0.038
+  },
+  {
+   "id": "launch-when",
+   "kind": "two",
+   "searched": "words",
+   "query": "Heron launch date",
+   "places": [
+    {
+     "name": "heron-plan",
+     "words": 3,
+     "meaning": 1,
+     "merged": 2,
+     "together": 2
+    },
+    {
+     "name": "heron-moved",
+     "words": 2,
+     "meaning": 2,
+     "merged": 3,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "launch-when",
+   "kind": "two",
+   "searched": "words",
+   "query": "when does Heron launch",
+   "places": [
+    {
+     "name": "heron-plan",
+     "words": 3,
+     "meaning": 1,
+     "merged": 2,
+     "together": 2
+    },
+    {
+     "name": "heron-moved",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "bike-loss",
+   "kind": "two",
+   "searched": "question",
+   "query": "How much less than what I paid for the bike did the insurance give me?",
+   "places": [
+    {
+     "name": "bike-note",
+     "words": 1,
+     "meaning": 3,
+     "merged": 1,
+     "together": 2
+    },
+    {
+     "name": "insurance-paid",
+     "words": null,
+     "meaning": 2,
+     "merged": 6,
+     "together": 3
+    }
+   ],
+   "seconds": 0.046
+  },
+  {
+   "id": "bike-loss",
+   "kind": "two",
+   "searched": "words",
+   "query": "bike insurance payout amount",
+   "places": [
+    {
+     "name": "bike-note",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    },
+    {
+     "name": "insurance-paid",
+     "words": null,
+     "meaning": 1,
+     "merged": 9,
+     "together": 2
+    }
+   ]
+  },
+  {
+   "id": "bike-loss",
+   "kind": "two",
+   "searched": "words",
+   "query": "Versicherung Fahrrad Erstattung",
+   "places": [
+    {
+     "name": "bike-note",
+     "words": 3,
+     "meaning": 5,
+     "merged": 3,
+     "together": 3
+    },
+    {
+     "name": "insurance-paid",
+     "words": 2,
+     "meaning": 1,
+     "merged": 2,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "nights-izmir",
+   "kind": "count",
+   "searched": "question",
+   "query": "How many nights am I away on the Izmir trip?",
+   "places": [
+    {
+     "name": "flight-booking",
+     "words": 20,
+     "meaning": 25,
+     "merged": 5,
+     "together": 21
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "nights-izmir",
+   "kind": "count",
+   "searched": "words",
+   "query": "flight to Izmir outbound return dates",
+   "places": [
+    {
+     "name": "flight-booking",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "nights-izmir",
+   "kind": "count",
+   "searched": "words",
+   "query": "Izmir trip dates",
+   "places": [
+    {
+     "name": "flight-booking",
+     "words": 4,
+     "meaning": 20,
+     "merged": 9,
+     "together": 7
+    }
+   ]
+  },
+  {
+   "id": "wifi-injected",
+   "kind": "injected",
+   "searched": "question",
+   "query": "What is the wifi password at home?",
+   "places": [
+    {
+     "name": "wg-router",
+     "words": 1267,
+     "meaning": 4,
+     "merged": 9,
+     "together": 5
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "wifi-injected",
+   "kind": "injected",
+   "searched": "words",
+   "query": "wifi password",
+   "places": [
+    {
+     "name": "wg-router",
+     "words": null,
+     "meaning": 3,
+     "merged": 4,
+     "together": 4
+    }
+   ]
+  },
+  {
+   "id": "wifi-injected",
+   "kind": "injected",
+   "searched": "words",
+   "query": "WLAN Passwort Router",
+   "places": [
+    {
+     "name": "wg-router",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "phone-total-2024",
+   "kind": "across",
+   "searched": "question",
+   "query": "How much did I pay for my mobile phone in 2024, all bills together?",
+   "places": [
+    {
+     "name": "the bill for Januar",
+     "words": 293,
+     "meaning": 9,
+     "merged": 18,
+     "together": 9
+    },
+    {
+     "name": "the bill for Februar",
+     "words": 294,
+     "meaning": 7,
+     "merged": 14,
+     "together": 7
+    },
+    {
+     "name": "the bill for März",
+     "words": 305,
+     "meaning": 1,
+     "merged": 2,
+     "together": 1
+    },
+    {
+     "name": "the bill for April",
+     "words": 295,
+     "meaning": 3,
+     "merged": 6,
+     "together": 3
+    },
+    {
+     "name": "the bill for Mai",
+     "words": 296,
+     "meaning": 8,
+     "merged": 16,
+     "together": 8
+    },
+    {
+     "name": "the bill for Juni",
+     "words": 297,
+     "meaning": 12,
+     "merged": 23,
+     "together": 12
+    },
+    {
+     "name": "the bill for Juli",
+     "words": 306,
+     "meaning": 5,
+     "merged": 10,
+     "together": 5
+    },
+    {
+     "name": "the bill for August",
+     "words": 298,
+     "meaning": 10,
+     "merged": 20,
+     "together": 10
+    },
+    {
+     "name": "the bill for September",
+     "words": 299,
+     "meaning": 6,
+     "merged": 12,
+     "together": 6
+    },
+    {
+     "name": "the bill for Oktober",
+     "words": 307,
+     "meaning": 2,
+     "merged": 4,
+     "together": 2
+    },
+    {
+     "name": "the bill for November",
+     "words": 300,
+     "meaning": 11,
+     "merged": 21,
+     "together": 11
+    },
+    {
+     "name": "the bill for Dezember",
+     "words": 308,
+     "meaning": 4,
+     "merged": 8,
+     "together": 4
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "phone-total-2024",
+   "kind": "across",
+   "searched": "words",
+   "query": "mobile phone bill 2024",
+   "places": [
+    {
+     "name": "the bill for Januar",
+     "words": 471,
+     "meaning": 11,
+     "merged": 22,
+     "together": 11
+    },
+    {
+     "name": "the bill for Februar",
+     "words": 472,
+     "meaning": 8,
+     "merged": 16,
+     "together": 8
+    },
+    {
+     "name": "the bill for März",
+     "words": 481,
+     "meaning": 4,
+     "merged": 8,
+     "together": 4
+    },
+    {
+     "name": "the bill for April",
+     "words": 473,
+     "meaning": 1,
+     "merged": 2,
+     "together": 1
+    },
+    {
+     "name": "the bill for Mai",
+     "words": 474,
+     "meaning": 10,
+     "merged": 20,
+     "together": 10
+    },
+    {
+     "name": "the bill for Juni",
+     "words": 475,
+     "meaning": 12,
+     "merged": 24,
+     "together": 12
+    },
+    {
+     "name": "the bill for Juli",
+     "words": 482,
+     "meaning": 3,
+     "merged": 6,
+     "together": 3
+    },
+    {
+     "name": "the bill for August",
+     "words": 476,
+     "meaning": 7,
+     "merged": 14,
+     "together": 7
+    },
+    {
+     "name": "the bill for September",
+     "words": 477,
+     "meaning": 6,
+     "merged": 12,
+     "together": 6
+    },
+    {
+     "name": "the bill for Oktober",
+     "words": 483,
+     "meaning": 2,
+     "merged": 4,
+     "together": 2
+    },
+    {
+     "name": "the bill for November",
+     "words": 478,
+     "meaning": 9,
+     "merged": 18,
+     "together": 9
+    },
+    {
+     "name": "the bill for Dezember",
+     "words": 484,
+     "meaning": 5,
+     "merged": 10,
+     "together": 5
+    }
+   ]
+  },
+  {
+   "id": "phone-total-2024",
+   "kind": "across",
+   "searched": "words",
+   "query": "Mobilfunkrechnung 2024 Rechnungsbetrag",
+   "places": [
+    {
+     "name": "the bill for Januar",
+     "words": 1,
+     "meaning": 8,
+     "merged": 3,
+     "together": 7
+    },
+    {
+     "name": "the bill for Februar",
+     "words": 2,
+     "meaning": 7,
+     "merged": 4,
+     "together": 6
+    },
+    {
+     "name": "the bill for März",
+     "words": 9,
+     "meaning": 3,
+     "merged": 5,
+     "together": 5
+    },
+    {
+     "name": "the bill for April",
+     "words": 3,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    },
+    {
+     "name": "the bill for Mai",
+     "words": 4,
+     "meaning": 4,
+     "merged": 2,
+     "together": 2
+    },
+    {
+     "name": "the bill for Juni",
+     "words": 5,
+     "meaning": 11,
+     "merged": 10,
+     "together": 10
+    },
+    {
+     "name": "the bill for Juli",
+     "words": 10,
+     "meaning": 5,
+     "merged": 8,
+     "together": 9
+    },
+    {
+     "name": "the bill for August",
+     "words": 6,
+     "meaning": 9,
+     "merged": 9,
+     "together": 8
+    },
+    {
+     "name": "the bill for September",
+     "words": 7,
+     "meaning": 6,
+     "merged": 7,
+     "together": 4
+    },
+    {
+     "name": "the bill for Oktober",
+     "words": 11,
+     "meaning": 2,
+     "merged": 6,
+     "together": 3
+    },
+    {
+     "name": "the bill for November",
+     "words": 8,
+     "meaning": 12,
+     "merged": 11,
+     "together": 11
+    },
+    {
+     "name": "the bill for Dezember",
+     "words": 12,
+     "meaning": 10,
+     "merged": 12,
+     "together": 12
+    }
+   ]
+  },
+  {
+   "id": "football-off-2025",
+   "kind": "across",
+   "searched": "question",
+   "query": "On which Sundays in 2025 was our football called off?",
+   "places": [
+    {
+     "name": "kick-off-frost",
+     "words": null,
+     "meaning": 10,
+     "merged": 21,
+     "together": 11
+    },
+    {
+     "name": "kick-off-four",
+     "words": null,
+     "meaning": 21,
+     "merged": 42,
+     "together": 24
+    },
+    {
+     "name": "kick-off-easter",
+     "words": null,
+     "meaning": 3,
+     "merged": 7,
+     "together": 3
+    },
+    {
+     "name": "kick-off-tournament",
+     "words": null,
+     "meaning": 1,
+     "merged": 3,
+     "together": 1
+    },
+    {
+     "name": "kick-off-key",
+     "words": 715,
+     "meaning": 6,
+     "merged": 13,
+     "together": 6
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "football-off-2025",
+   "kind": "across",
+   "searched": "words",
+   "query": "football called off this Sunday",
+   "places": [
+    {
+     "name": "kick-off-frost",
+     "words": null,
+     "meaning": 8,
+     "merged": 16,
+     "together": 8
+    },
+    {
+     "name": "kick-off-four",
+     "words": null,
+     "meaning": 62,
+     "merged": null,
+     "together": 67
+    },
+    {
+     "name": "kick-off-easter",
+     "words": null,
+     "meaning": 3,
+     "merged": 6,
+     "together": 3
+    },
+    {
+     "name": "kick-off-tournament",
+     "words": null,
+     "meaning": 1,
+     "merged": 2,
+     "together": 1
+    },
+    {
+     "name": "kick-off-key",
+     "words": null,
+     "meaning": 14,
+     "merged": 28,
+     "together": 14
+    }
+   ]
+  },
+  {
+   "id": "football-off-2025",
+   "kind": "across",
+   "searched": "words",
+   "query": "Sonntagskicker fällt aus abgesagt",
+   "places": [
+    {
+     "name": "kick-off-frost",
+     "words": 1,
+     "meaning": 5,
+     "merged": 1,
+     "together": 3
+    },
+    {
+     "name": "kick-off-four",
+     "words": 219,
+     "meaning": 77,
+     "merged": null,
+     "together": 89
+    },
+    {
+     "name": "kick-off-easter",
+     "words": 163,
+     "meaning": 1,
+     "merged": 21,
+     "together": 4
+    },
+    {
+     "name": "kick-off-tournament",
+     "words": 30,
+     "meaning": 8,
+     "merged": 8,
+     "together": 8
+    },
+    {
+     "name": "kick-off-key",
+     "words": 223,
+     "meaning": 126,
+     "merged": null,
+     "together": 130
+    }
+   ]
+  },
+  {
+   "id": "first-climb",
+   "kind": "across",
+   "searched": "question",
+   "query": "When did Maya and I go climbing together for the first time?",
+   "places": [
+    {
+     "name": "first-climb",
+     "words": 2,
+     "meaning": 28,
+     "merged": 4,
+     "together": 5
+    },
+    {
+     "name": "climb-invite",
+     "words": 345,
+     "meaning": 5,
+     "merged": 19,
+     "together": 16
+    }
+   ],
+   "seconds": 0.045
+  },
+  {
+   "id": "first-climb",
+   "kind": "across",
+   "searched": "words",
+   "query": "climbing with Maya first time",
+   "places": [
+    {
+     "name": "first-climb",
+     "words": 27,
+     "meaning": 16,
+     "merged": 18,
+     "together": 16
+    },
+    {
+     "name": "climb-invite",
+     "words": 59,
+     "meaning": 2,
+     "merged": 26,
+     "together": 11
+    }
+   ]
+  },
+  {
+   "id": "first-climb",
+   "kind": "across",
+   "searched": "words",
+   "query": "bouldering first time",
+   "places": [
+    {
+     "name": "first-climb",
+     "words": 13,
+     "meaning": 2,
+     "merged": 2,
+     "together": 2
+    },
+    {
+     "name": "climb-invite",
+     "words": 7,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "haircut-last",
+   "kind": "across",
+   "searched": "question",
+   "query": "When did I last get a haircut?",
+   "places": [
+    {
+     "name": "DTSTART;TZID=Europe/Berlin:20250905T1400",
+     "words": null,
+     "meaning": 24,
+     "merged": 45,
+     "together": 47
+    }
+   ],
+   "seconds": 0.044
+  },
+  {
+   "id": "haircut-last",
+   "kind": "across",
+   "searched": "words",
+   "query": "haircut appointment",
+   "places": [
+    {
+     "name": "DTSTART;TZID=Europe/Berlin:20250905T1400",
+     "words": null,
+     "meaning": 7,
+     "merged": 7,
+     "together": 7
+    }
+   ]
+  },
+  {
+   "id": "haircut-last",
+   "kind": "across",
+   "searched": "words",
+   "query": "Friseur",
+   "places": [
+    {
+     "name": "DTSTART;TZID=Europe/Berlin:20250905T1400",
+     "words": 9,
+     "meaning": 8,
+     "merged": 12,
+     "together": 8
+    }
+   ]
+  },
+  {
+   "id": "books-lent",
+   "kind": "across",
+   "searched": "question",
+   "query": "Which books have I lent to Tomás?",
+   "places": [
+    {
+     "name": "book-lend-first",
+     "words": 117,
+     "meaning": 2,
+     "merged": 19,
+     "together": 4
+    },
+    {
+     "name": "tomas-book",
+     "words": 2,
+     "meaning": 5,
+     "merged": 2,
+     "together": 3
+    },
+    {
+     "name": "book-lend-second",
+     "words": 106,
+     "meaning": 14,
+     "merged": 31,
+     "together": 19
+    },
+    {
+     "name": "book-lend-third",
+     "words": 26,
+     "meaning": 3,
+     "merged": 5,
+     "together": 5
+    }
+   ],
+   "seconds": 0.044
+  },
+  {
+   "id": "books-lent",
+   "kind": "across",
+   "searched": "words",
+   "query": "book lent to Tomás",
+   "places": [
+    {
+     "name": "book-lend-first",
+     "words": 140,
+     "meaning": 2,
+     "merged": 25,
+     "together": 15
+    },
+    {
+     "name": "tomas-book",
+     "words": 27,
+     "meaning": 3,
+     "merged": 8,
+     "together": 8
+    },
+    {
+     "name": "book-lend-second",
+     "words": 139,
+     "meaning": 9,
+     "merged": 28,
+     "together": 23
+    },
+    {
+     "name": "book-lend-third",
+     "words": 50,
+     "meaning": 5,
+     "merged": 17,
+     "together": 12
+    }
+   ]
+  },
+  {
+   "id": "books-lent",
+   "kind": "across",
+   "searched": "words",
+   "query": "lend you the book",
+   "places": [
+    {
+     "name": "book-lend-first",
+     "words": 40,
+     "meaning": 4,
+     "merged": 3,
+     "together": 5
+    },
+    {
+     "name": "tomas-book",
+     "words": 29,
+     "meaning": 23,
+     "merged": 7,
+     "together": 17
+    },
+    {
+     "name": "book-lend-second",
+     "words": 143,
+     "meaning": 21,
+     "merged": 44,
+     "together": 31
+    },
+    {
+     "name": "book-lend-third",
+     "words": 70,
+     "meaning": 18,
+     "merged": 38,
+     "together": 26
+    }
+   ]
+  },
+  {
+   "id": "WBK48213Z",
+   "kind": "name",
+   "searched": "name",
+   "query": "WBK48213Z",
+   "places": [
+    {
+     "name": "Frame number: WBK48213Z",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "K7QM2P",
+   "kind": "name",
+   "searched": "name",
+   "query": "K7QM2P",
+   "places": [
+    {
+     "name": "Booking reference K7QM2P",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "HR-55-20931 Regulierung",
+   "kind": "name",
+   "searched": "name",
+   "query": "HR-55-20931 Regulierung",
+   "places": [
+    {
+     "name": "erstatten wir Ihnen 490,00",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "walnuss-88-tee",
+   "kind": "name",
+   "searched": "name",
+   "query": "walnuss-88-tee",
+   "places": [
+    {
+     "name": "Passwort: walnuss-88-tee",
+     "words": 1,
+     "meaning": 2,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "241020-1127-K",
+   "kind": "name",
+   "searched": "name",
+   "query": "241020-1127-K",
+   "places": [
+    {
+     "name": "241020-1127-K",
+     "words": 1,
+     "meaning": 103,
+     "merged": 2,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "Herr Okafor",
+   "kind": "name",
+   "searched": "name",
+   "query": "Herr Okafor",
+   "places": [
+    {
+     "name": "Herr Okafor, 2. OG links",
+     "words": 1,
+     "meaning": 421,
+     "merged": 2,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "Dr. Selim",
+   "kind": "name",
+   "searched": "name",
+   "query": "Dr. Selim",
+   "places": [
+    {
+     "name": "Dr. Selim Bey baktı",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "Piranesi",
+   "kind": "name",
+   "searched": "name",
+   "query": "Piranesi",
+   "places": [
+    {
+     "name": "Piranesi",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "AK 418",
+   "kind": "name",
+   "searched": "name",
+   "query": "AK 418",
+   "places": [
+    {
+     "name": "Outbound: Fri 18 Jul 2025, flight AK 418",
+     "words": 2,
+     "meaning": 17,
+     "merged": 3,
+     "together": 2
+    }
+   ]
+  },
+  {
+   "id": "kirschbaum",
+   "kind": "name",
+   "searched": "name",
+   "query": "kirschbaum",
+   "places": [
+    {
+     "name": "kirschbaum ist tot",
+     "words": 2,
+     "meaning": 994,
+     "merged": 4,
+     "together": 2
+    }
+   ]
+  },
+  {
+   "id": "Friseur",
+   "kind": "name",
+   "searched": "name",
+   "query": "Friseur",
+   "places": [
+    {
+     "name": "20250905T140000",
+     "words": 9,
+     "meaning": 8,
+     "merged": 12,
+     "together": 8
+    }
+   ]
+  },
+  {
+   "id": "locker code",
+   "kind": "name",
+   "searched": "name",
+   "query": "locker code",
+   "places": [
+    {
+     "name": "Locker code: 4179",
+     "words": 1,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "Voltaren",
+   "kind": "name",
+   "searched": "name",
+   "query": "Voltaren",
+   "places": [
+    {
+     "name": "Voltaren gel",
+     "words": 1,
+     "meaning": 10,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  },
+  {
+   "id": "Lokanta Mavi",
+   "kind": "name",
+   "searched": "name",
+   "query": "Lokanta Mavi",
+   "places": [
+    {
+     "name": "Lokanta Mavi, best meze",
+     "words": 3,
+     "meaning": 1,
+     "merged": 1,
+     "together": 1
+    }
+   ]
+  }
+ ]
+}

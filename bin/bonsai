@@ -1,0 +1,4 @@
+#!/bin/bash
+# Launcher: runs the chat from any directory.
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m bonsai "$@"

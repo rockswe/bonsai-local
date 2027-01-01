@@ -1,0 +1,1 @@
+mean and spread in stats.py fail on an empty list. Make both return 0.0 for an empty list. test_stats.py shows what is expected.

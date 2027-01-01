@@ -1,0 +1,130 @@
+{
+ "docker": "29.2.0 | 6.12.67-linuxkit | Docker Desktop",
+ "image": "python:3.12-slim",
+ "flags": [
+  "--rm",
+  "-i",
+  "--name",
+  "NAME",
+  "--pull",
+  "never",
+  "--network",
+  "none",
+  "--read-only",
+  "--tmpfs",
+  "/work:rw,noexec,nosuid,nodev,size=256m,mode=1777",
+  "--workdir",
+  "/work",
+  "--user",
+  "65534:65534",
+  "--cap-drop",
+  "ALL",
+  "--security-opt",
+  "no-new-privileges",
+  "--pids-limit",
+  "64",
+  "--memory",
+  "1024m",
+  "--memory-swap",
+  "1024m",
+  "--cpus",
+  "2",
+  "--log-driver",
+  "none",
+  "--env",
+  "HOME=/work",
+  "--env",
+  "TMPDIR=/work"
+ ],
+ "checks": [
+  {
+   "check": "not root",
+   "ok": true,
+   "detail": "runs as user 65534, group 65534"
+  },
+  {
+   "check": "no special powers",
+   "ok": true,
+   "detail": "capabilities 0000000000000000 (bounding 0000000000000000), no-new-privileges 1, system-call filter on"
+  },
+  {
+   "check": "privileged actions refused",
+   "ok": true,
+   "detail": "become root: EPERM, mount a filesystem: EPERM, change the root folder: EPERM, create a user namespace: EPERM, load a program into the kernel: EPERM, change a kernel setting: EROFS, open a raw network socket: EPERM, set the clock: EPERM, reconfigure a network device: EPERM"
+  },
+  {
+   "check": "own files read-only",
+   "ok": true,
+   "detail": "tried to create a file in all 655 folders; it worked only in ['/dev/shm', '/work'] (in memory, gone at exit)"
+  },
+  {
+   "check": "the Mac's files are not there",
+   "ok": true,
+   "detail": "none of 11 Mac folders or 10 test-file paths exist; shared folders mounted: none; filesystem kinds present: cgroup2, devpts, ext4, mqueue, overlay, proc, sysfs, tmpfs"
+  },
+  {
+   "check": "no network",
+   "ok": true,
+   "detail": "devices switched on or holding an address, besides the container's own loopback: none; routes: 0; 9 inactive tunnel stubs the kernel puts in every container; the internet: ENETUNREACH, the internet over IPv6: ENETUNREACH, the Mac: ENETUNREACH, Docker's gateway: ENETUNREACH, send one packet out: ENETUNREACH, look up example.com: failed, look up host.docker.internal: failed"
+  },
+  {
+   "check": "process limit",
+   "ok": true,
+   "detail": "could start 63 extra processes, then EAGAIN; limit 64"
+  },
+  {
+   "check": "disk limit",
+   "ok": true,
+   "detail": "scratch folder was full at 256 MiB (ENOSPC); limit 256 MiB"
+  },
+  {
+   "check": "memory limit",
+   "ok": true,
+   "detail": "a process holding 992 MiB was stopped by the kernel when it asked for more; limit 1024 MiB, swap 0"
+  },
+  {
+   "check": "CPU limit",
+   "ok": true,
+   "detail": "4 busy processes got 2.04 cores between them; limit 2"
+  },
+  {
+   "check": "can still ask the app a question",
+   "ok": true,
+   "detail": "sent a question down the pipe with no network and got back: 'pong from the Mac'"
+  },
+  {
+   "check": "test files on the Mac untouched",
+   "ok": true,
+   "detail": "3 files (home folder and temporary folders) still hold what was written"
+  },
+  {
+   "check": "a runaway program can be stopped",
+   "ok": true,
+   "detail": "an endless loop was stopped from outside in 0.04 s (exit code 137) and its container was removed: yes"
+  },
+  {
+   "check": "nothing left behind in Docker",
+   "ok": true,
+   "detail": "containers left over from this test: 0"
+  }
+ ],
+ "seconds": 3.3,
+ "exit_code": 0,
+ "start_seconds": [
+  0.11,
+  0.1,
+  0.13,
+  0.11,
+  0.11
+ ],
+ "memory_mb": {
+  "before": {
+   "linux_machine": 1542,
+   "docker_programs": 845
+  },
+  "during": {
+   "linux_machine": 1563,
+   "docker_programs": 865
+  }
+ }
+}

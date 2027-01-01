@@ -1,0 +1,1 @@
+{"model": "Qwen3.5-9B", "gpu": "NVIDIA H100 80GB HBM3", "max_model_len": 262144, "concurrency": 32, "RLM_TRAIN_EXEC_TIMEOUT_S": "180", "RLM_TRAIN_REPL_REQUEST_TIMEOUT_S": "360", "startup_s": 114, "evaluation_s": 1715, "total_s": 1829}

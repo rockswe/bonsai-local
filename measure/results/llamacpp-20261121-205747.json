@@ -1,0 +1,1293 @@
+{
+ "when": "2026-11-21T20:52:34",
+ "label": "",
+ "runtime": {
+  "runtime": "llama.cpp",
+  "model_path": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+  "n_ctx": 8192,
+  "build": "b12359-b1b770d90",
+  "total_slots": 1
+ },
+ "power_sampler": true,
+ "warmup": {
+  "load_ms": null,
+  "wall_ms": 477.0,
+  "text": "OK.",
+  "thinking_chars": 0
+ },
+ "loaded": null,
+ "speed": {
+  "chat": [
+   {
+    "text": "We covered three distinct areas: data safety, terminal efficiency, and team workflow. For backups, the core strategy is the 3-2-1 rule: keep three copies of your data on two different media types, with one copy off-site. This involves local external drives for speed and cloud storage or encrypted archives for disaster recovery. Crucially, you must test restores monthly; a backup you haven't verified is just a hope.\n\nRegarding shell history, the issue of fragmented history across tabs is solved by enabling shared, incrementally appended history. This ensures every command typed in any tab is recorded globally. You should also increase the history size limit, ignore duplicate commands, and use a fuzzy finder to search through the log efficiently.\n\nFor code reviews, the bottleneck of unreviewed pull requests is best addressed by keeping changes small and rotating the responsibility of reviewing among team members. Establishing a strict response window and using draft statuses for early feedback prevents work from stalling.\n\n**What to do first:**\nYour immediate priority is the backup routine. Unlike the other topics which are about optimization, losing work is a critical failure. Set up your external drive and cloud sync today, then run a test restore to ensure it works. Once that safety net is confirmed, you",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 975,
+    "prompt_eval_tokens": 975,
+    "prompt_ms": 4003.5,
+    "gen_tokens": 256,
+    "gen_ms": 11933.2,
+    "load_ms": null,
+    "tokens_cached": 1230,
+    "ttft_ms": 4014.4,
+    "wall_ms": 15947.9,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 32,
+     "seconds": 15.95,
+     "sys_w": 38.685,
+     "soc_w": 22.039,
+     "cpu_w": 1.761,
+     "gpu_w": 13.964,
+     "energy_j": 617.2,
+     "cpu_temp_c": {
+      "start": 53.8,
+      "end": 64.5,
+      "max": 64.5
+     },
+     "gpu_temp_c": {
+      "start": 51.1,
+      "end": 63.5,
+      "max": 63.5
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 15.83,
+      "end": 15.68,
+      "max": 15.92
+     },
+     "swap_used_gb": {
+      "start": 2.84,
+      "end": 2.83,
+      "max": 2.84
+     },
+     "mem_pressure_pct": {
+      "start": 54.0,
+      "end": 54.0,
+      "max": 56.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.23,
+      "end": 6.98,
+      "max": 7.41
+     }
+    }
+   },
+   {
+    "text": "We covered three distinct areas: data safety, terminal efficiency, and team workflow. For backups, the core strategy is the 3-2-1 rule: keep three copies of your data on two different media types, with one copy off-site. This involves local external drives for speed and cloud storage or encrypted archives for disaster recovery. Crucially, you must test restores monthly; a backup you haven't verified is just a hope.\n\nRegarding shell history, the issue of fragmented history across tabs is solved by enabling shared, incrementally appended history. This ensures every command typed in any tab is recorded globally. You should also increase the history size limit, ignore duplicate commands, and use a fuzzy finder to search through the log efficiently.\n\nFor code reviews, the bottleneck of unreviewed pull requests is best fixed by keeping changes small and rotating the responsibility of reviewing among team members. Establishing a strict response window and using draft statuses for early feedback prevents work from stalling.\n\n**What to do first:**\nYour immediate priority is the backup routine. Unlike the other topics which are about optimization, losing work is a critical failure. Set up your external drive and cloud sync today, then run a test restore to ensure it works. Once that safety net is confirmed, you",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 974,
+    "prompt_eval_tokens": 974,
+    "prompt_ms": 3737.1,
+    "gen_tokens": 256,
+    "gen_ms": 11724.0,
+    "load_ms": null,
+    "tokens_cached": 1229,
+    "ttft_ms": 3753.6,
+    "wall_ms": 15477.8,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 31,
+     "seconds": 15.48,
+     "sys_w": 41.437,
+     "soc_w": 23.078,
+     "cpu_w": 1.959,
+     "gpu_w": 14.738,
+     "energy_j": 641.6,
+     "cpu_temp_c": {
+      "start": 64.9,
+      "end": 74.1,
+      "max": 74.1
+     },
+     "gpu_temp_c": {
+      "start": 64.2,
+      "end": 71.7,
+      "max": 71.7
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 15.71,
+      "end": 15.91,
+      "max": 15.91
+     },
+     "swap_used_gb": {
+      "start": 2.83,
+      "end": 2.83,
+      "max": 2.83
+     },
+     "mem_pressure_pct": {
+      "start": 54.0,
+      "end": 55.0,
+      "max": 55.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 6.94,
+      "end": 7.19,
+      "max": 7.19
+     }
+    }
+   },
+   {
+    "text": "We covered three distinct areas: data safety, terminal efficiency, and team workflow. For backups, the core strategy is the 3-2-1 rule: keep three copies of your data on two different media types, with one copy off-site. This involves local external drives for frequent snapshots and cloud storage or encrypted archives for disaster recovery. Crucially, you must test restores monthly; a backup you haven't verified is just a hope.\n\nRegarding shell history, the issue of fragmented data across tabs is solved by enabling shared, incrementally appended history. This ensures every command typed in any tab is recorded globally. You should configure a large history size, ignore duplicates, and use fuzzy finders to search effectively.\n\nFor code reviews, the bottleneck of delayed feedback is addressed by keeping pull requests small and rotating daily reviewers to ensure accountability. Establishing clear response windows and using draft statuses for early feedback prevents PRs from stagnating.\n\n**What to do first:**\n1.  **Backups:** Immediately set up an automated script to copy your critical work to an external drive and verify it works.\n2.  **Shell:** Add the shared history configuration to your shell startup file.\n3.  **Team:** Propose a \"small PRs only\"",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 973,
+    "prompt_eval_tokens": 973,
+    "prompt_ms": 3733.9,
+    "gen_tokens": 256,
+    "gen_ms": 11979.4,
+    "load_ms": null,
+    "tokens_cached": 1228,
+    "ttft_ms": 3752.4,
+    "wall_ms": 15732.9,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 31,
+     "seconds": 15.74,
+     "sys_w": 44.26,
+     "soc_w": 24.584,
+     "cpu_w": 3.133,
+     "gpu_w": 15.058,
+     "energy_j": 696.6,
+     "cpu_temp_c": {
+      "start": 74.1,
+      "end": 78.3,
+      "max": 78.8
+     },
+     "gpu_temp_c": {
+      "start": 71.7,
+      "end": 77.8,
+      "max": 80.1
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 0.0,
+      "max": 0.0
+     },
+     "ram_used_gb": {
+      "start": 15.78,
+      "end": 15.43,
+      "max": 15.87
+     },
+     "swap_used_gb": {
+      "start": 2.83,
+      "end": 2.83,
+      "max": 2.83
+     },
+     "mem_pressure_pct": {
+      "start": 55.0,
+      "end": 60.0,
+      "max": 63.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.02,
+      "end": 7.0,
+      "max": 7.72
+     }
+    }
+   }
+  ],
+  "long": [
+   {
+    "text": "Check your saddle height first, ensuring your knee is slightly bent at the bottom of the pedal stroke rather than locked or deeply folded. If the pain persists beyond two weeks despite adjusting your gear and cadence, consult a physiotherapist.",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 5805,
+    "prompt_eval_tokens": 5805,
+    "prompt_ms": 22483.4,
+    "gen_tokens": 49,
+    "gen_ms": 2300.8,
+    "load_ms": null,
+    "tokens_cached": 5853,
+    "ttft_ms": 22536.3,
+    "wall_ms": 24837.7,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 50,
+     "seconds": 24.88,
+     "sys_w": 48.888,
+     "soc_w": 24.263,
+     "cpu_w": 1.215,
+     "gpu_w": 20.141,
+     "energy_j": 1216.2,
+     "cpu_temp_c": {
+      "start": 78.6,
+      "end": 86.0,
+      "max": 89.9
+     },
+     "gpu_temp_c": {
+      "start": 78.2,
+      "end": 87.1,
+      "max": 92.7
+     },
+     "fan_rpm": {
+      "start": 0.0,
+      "end": 2489.0,
+      "max": 2514.0
+     },
+     "ram_used_gb": {
+      "start": 15.68,
+      "end": 15.72,
+      "max": 15.92
+     },
+     "swap_used_gb": {
+      "start": 2.83,
+      "end": 2.83,
+      "max": 2.83
+     },
+     "mem_pressure_pct": {
+      "start": 61.0,
+      "end": 60.0,
+      "max": 63.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 7.16,
+      "end": 6.86,
+      "max": 7.51
+     }
+    }
+   },
+   {
+    "text": "Check your saddle height first, ensuring your knee is slightly bent at the bottom of the pedal stroke rather than locked or deeply folded. If the pain persists beyond two weeks despite adjusting your gear and cadence, consult a physiotherapist.",
+    "thinking_chars": 0,
+    "prompt_tokens_reported": 5804,
+    "prompt_eval_tokens": 5804,
+    "prompt_ms": 22215.7,
+    "gen_tokens": 49,
+    "gen_ms": 2247.6,
+    "load_ms": null,
+    "tokens_cached": 5852,
+    "ttft_ms": 22281.3,
+    "wall_ms": 24529.4,
+    "first_token": null,
+    "first_token_top": null,
+    "power": {
+     "samples": 49,
+     "seconds": 24.56,
+     "sys_w": 50.586,
+     "soc_w": 25.222,
+     "cpu_w": 1.79,
+     "gpu_w": 20.586,
+     "energy_j": 1242.4,
+     "cpu_temp_c": {
+      "start": 86.3,
+      "end": 89.1,
+      "max": 91.3
+     },
+     "gpu_temp_c": {
+      "start": 86.7,
+      "end": 90.8,
+      "max": 96.6
+     },
+     "fan_rpm": {
+      "start": 2489.0,
+      "end": 2513.0,
+      "max": 2527.0
+     },
+     "ram_used_gb": {
+      "start": 15.86,
+      "end": 15.72,
+      "max": 15.9
+     },
+     "swap_used_gb": {
+      "start": 2.83,
+      "end": 2.83,
+      "max": 2.83
+     },
+     "mem_pressure_pct": {
+      "start": 60.0,
+      "end": 59.0,
+      "max": 61.0
+     },
+     "gpu_mem_in_use_gb": {
+      "start": 6.91,
+      "end": 6.79,
+      "max": 7.0
+     }
+    }
+   }
+  ]
+ },
+ "cache": {
+  "1_first_request": {
+   "text": "Keep three copies: the working copy, a local external drive, and one off-site copy, and test a restore once",
+   "thinking_chars": 0,
+   "prompt_tokens_reported": 956,
+   "prompt_eval_tokens": 956,
+   "prompt_ms": 3617.3,
+   "gen_tokens": 24,
+   "gen_ms": 1034.3,
+   "load_ms": null,
+   "tokens_cached": 979,
+   "ttft_ms": 3740.7,
+   "wall_ms": 4775.1,
+   "first_token": null,
+   "first_token_top": null
+  },
+  "2_next_turn_appended": {
+   "text": "It is hungry, not dead, so discard most of it, feed it equal parts flour and water, and wait for",
+   "thinking_chars": 0,
+   "prompt_tokens_reported": 1002,
+   "prompt_eval_tokens": 50,
+   "prompt_ms": 332.4,
+   "gen_tokens": 24,
+   "gen_ms": 1055.0,
+   "load_ms": null,
+   "tokens_cached": 1025,
+   "ttft_ms": 335.5,
+   "wall_ms": 1391.7,
+   "first_token": null,
+   "first_token_top": null
+  },
+  "3_notes_inserted_at_top": {
+   "text": "It is hungry, not dead, so discard most of it, feed it equal weights of flour and water twice a day",
+   "thinking_chars": 0,
+   "prompt_tokens_reported": 1099,
+   "prompt_eval_tokens": 1099,
+   "prompt_ms": 4226.5,
+   "gen_tokens": 24,
+   "gen_ms": 1053.6,
+   "load_ms": null,
+   "tokens_cached": 1122,
+   "ttft_ms": 4254.4,
+   "wall_ms": 5308.4,
+   "first_token": null,
+   "first_token_top": null
+  },
+  "4_notes_inside_last_message": {
+   "text": "Clint smells like nail polish remover because it is hungry, so discard most of it, feed it equal parts flour and",
+   "thinking_chars": 0,
+   "prompt_tokens_reported": 1099,
+   "prompt_eval_tokens": 147,
+   "prompt_ms": 671.7,
+   "gen_tokens": 24,
+   "gen_ms": 1056.3,
+   "load_ms": null,
+   "tokens_cached": 1122,
+   "ttft_ms": 676.3,
+   "wall_ms": 1732.8,
+   "first_token": null,
+   "first_token_top": null
+  },
+  "5_following_turn_notes_moved": {
+   "text": "Start by learning the natural notes on the two lowest strings and use octave shapes to find the same note elsewhere, spending five",
+   "thinking_chars": 0,
+   "prompt_tokens_reported": 1132,
+   "prompt_eval_tokens": 180,
+   "prompt_ms": 793.9,
+   "gen_tokens": 24,
+   "gen_ms": 1054.9,
+   "load_ms": null,
+   "tokens_cached": 1155,
+   "ttft_ms": 798.3,
+   "wall_ms": 1853.4,
+   "first_token": null,
+   "first_token_top": null
+  }
+ },
+ "decisions": {
+  "relevance": {
+   "n": 20,
+   "generated_is_option": 20,
+   "correct_generated": 20,
+   "correct_by_probability": 20,
+   "mean_p_gold": 0.99,
+   "mean_p_options_total": 1.0,
+   "median_wall_ms": 487.4,
+   "mean_wall_ms": 490.1,
+   "power": {
+    "samples": 19,
+    "seconds": 9.85,
+    "sys_w": 45.069,
+    "soc_w": 21.157,
+    "cpu_w": 1.326,
+    "gpu_w": 16.94,
+    "energy_j": 444.0,
+    "cpu_temp_c": {
+     "start": 89.6,
+     "end": 91.0,
+     "max": 92.5
+    },
+    "gpu_temp_c": {
+     "start": 91.4,
+     "end": 95.4,
+     "max": 95.5
+    },
+    "fan_rpm": {
+     "start": 2502.0,
+     "end": 2484.0,
+     "max": 2524.0
+    },
+    "ram_used_gb": {
+     "start": 16.01,
+     "end": 16.75,
+     "max": 16.75
+    },
+    "swap_used_gb": {
+     "start": 2.83,
+     "end": 2.83,
+     "max": 2.83
+    },
+    "mem_pressure_pct": {
+     "start": 64.0,
+     "end": 73.0,
+     "max": 74.0
+    },
+    "gpu_mem_in_use_gb": {
+     "start": 6.79,
+     "end": 6.77,
+     "max": 6.92
+    }
+   },
+   "energy_j_per_decision": 22.2,
+   "rows": [
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9814,
+     "p_options_total": 0.9999,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 96,
+     "prompt_eval_tokens": 96,
+     "prompt_ms": 429.1,
+     "wall_ms": 500.0
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9995,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 85,
+     "prompt_eval_tokens": 85,
+     "prompt_ms": 434.3,
+     "wall_ms": 488.6
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9935,
+     "p_options_total": 1.0,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 83,
+     "prompt_eval_tokens": 83,
+     "prompt_ms": 429.6,
+     "wall_ms": 482.8
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9998,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 82,
+     "prompt_eval_tokens": 82,
+     "prompt_ms": 424.4,
+     "wall_ms": 473.1
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9913,
+     "p_options_total": 1.0,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 84,
+     "prompt_eval_tokens": 84,
+     "prompt_ms": 426.1,
+     "wall_ms": 484.3
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9995,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 78,
+     "prompt_eval_tokens": 78,
+     "prompt_ms": 432.6,
+     "wall_ms": 488.4
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9976,
+     "p_options_total": 1.0,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 87,
+     "prompt_eval_tokens": 87,
+     "prompt_ms": 429.7,
+     "wall_ms": 483.7
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9998,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 85,
+     "prompt_eval_tokens": 85,
+     "prompt_ms": 433.4,
+     "wall_ms": 487.7
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9948,
+     "p_options_total": 1.0,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 85,
+     "prompt_eval_tokens": 85,
+     "prompt_ms": 425.4,
+     "wall_ms": 507.0
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9995,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 80,
+     "prompt_eval_tokens": 80,
+     "prompt_ms": 427.1,
+     "wall_ms": 482.1
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.877,
+     "p_options_total": 0.9998,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 89,
+     "prompt_eval_tokens": 89,
+     "prompt_ms": 438.6,
+     "wall_ms": 493.2
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9994,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 84,
+     "prompt_eval_tokens": 84,
+     "prompt_ms": 431.0,
+     "wall_ms": 486.0
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9981,
+     "p_options_total": 1.0,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 87,
+     "prompt_eval_tokens": 87,
+     "prompt_ms": 427.2,
+     "wall_ms": 496.7
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9987,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 82,
+     "prompt_eval_tokens": 82,
+     "prompt_ms": 425.4,
+     "wall_ms": 480.6
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9882,
+     "p_options_total": 0.9999,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 88,
+     "prompt_eval_tokens": 88,
+     "prompt_ms": 441.6,
+     "wall_ms": 499.6
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9998,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 80,
+     "prompt_eval_tokens": 80,
+     "prompt_ms": 427.3,
+     "wall_ms": 477.1
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9758,
+     "p_options_total": 0.9999,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 83,
+     "prompt_eval_tokens": 83,
+     "prompt_ms": 428.0,
+     "wall_ms": 512.1
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9999,
+     "p_options_total": 0.9999,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 78,
+     "prompt_eval_tokens": 78,
+     "prompt_ms": 423.1,
+     "wall_ms": 472.6
+    },
+    {
+     "gold": "yes",
+     "generated": "yes",
+     "generated_is_option": true,
+     "picked_by_probability": "yes",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.998,
+     "p_options_total": 1.0,
+     "text": "yes",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 87,
+     "prompt_eval_tokens": 87,
+     "prompt_ms": 435.0,
+     "wall_ms": 487.0
+    },
+    {
+     "gold": "no",
+     "generated": "no",
+     "generated_is_option": true,
+     "picked_by_probability": "no",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9995,
+     "p_options_total": 0.9998,
+     "text": "no",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 82,
+     "prompt_eval_tokens": 82,
+     "prompt_ms": 449.7,
+     "wall_ms": 520.3
+    }
+   ]
+  },
+  "label": {
+   "n": 20,
+   "generated_is_option": 20,
+   "correct_generated": 20,
+   "correct_by_probability": 20,
+   "mean_p_gold": 0.992,
+   "mean_p_options_total": 1.0,
+   "median_wall_ms": 594.9,
+   "mean_wall_ms": 597.1,
+   "power": {
+    "samples": 24,
+    "seconds": 12.0,
+    "sys_w": 45.738,
+    "soc_w": 21.703,
+    "cpu_w": 1.055,
+    "gpu_w": 18.06,
+    "energy_j": 549.0,
+    "cpu_temp_c": {
+     "start": 91.0,
+     "end": 93.6,
+     "max": 93.6
+    },
+    "gpu_temp_c": {
+     "start": 95.4,
+     "end": 97.3,
+     "max": 97.3
+    },
+    "fan_rpm": {
+     "start": 2510.0,
+     "end": 2509.0,
+     "max": 2523.0
+    },
+    "ram_used_gb": {
+     "start": 16.77,
+     "end": 16.9,
+     "max": 16.91
+    },
+    "swap_used_gb": {
+     "start": 2.83,
+     "end": 2.82,
+     "max": 2.83
+    },
+    "mem_pressure_pct": {
+     "start": 74.0,
+     "end": 76.0,
+     "max": 77.0
+    },
+    "gpu_mem_in_use_gb": {
+     "start": 6.83,
+     "end": 6.92,
+     "max": 6.95
+    }
+   },
+   "energy_j_per_decision": 27.45,
+   "rows": [
+    {
+     "gold": "a",
+     "generated": "a",
+     "generated_is_option": true,
+     "picked_by_probability": "a",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9936,
+     "p_options_total": 0.9999,
+     "text": "A",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 114,
+     "prompt_eval_tokens": 114,
+     "prompt_ms": 571.3,
+     "wall_ms": 637.8
+    },
+    {
+     "gold": "a",
+     "generated": "a",
+     "generated_is_option": true,
+     "picked_by_probability": "a",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9933,
+     "p_options_total": 0.9999,
+     "text": "A",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 114,
+     "prompt_eval_tokens": 114,
+     "prompt_ms": 543.0,
+     "wall_ms": 592.2
+    },
+    {
+     "gold": "a",
+     "generated": "a",
+     "generated_is_option": true,
+     "picked_by_probability": "a",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9874,
+     "p_options_total": 0.9999,
+     "text": "A",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 114,
+     "prompt_eval_tokens": 114,
+     "prompt_ms": 545.4,
+     "wall_ms": 601.9
+    },
+    {
+     "gold": "a",
+     "generated": "a",
+     "generated_is_option": true,
+     "picked_by_probability": "a",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.994,
+     "p_options_total": 0.9999,
+     "text": "A",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 117,
+     "prompt_eval_tokens": 117,
+     "prompt_ms": 547.8,
+     "wall_ms": 601.0
+    },
+    {
+     "gold": "a",
+     "generated": "a",
+     "generated_is_option": true,
+     "picked_by_probability": "a",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9803,
+     "p_options_total": 0.9999,
+     "text": "A",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 115,
+     "prompt_eval_tokens": 115,
+     "prompt_ms": 541.9,
+     "wall_ms": 590.9
+    },
+    {
+     "gold": "b",
+     "generated": "b",
+     "generated_is_option": true,
+     "picked_by_probability": "b",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9967,
+     "p_options_total": 1.0,
+     "text": "B",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 116,
+     "prompt_eval_tokens": 116,
+     "prompt_ms": 541.5,
+     "wall_ms": 590.4
+    },
+    {
+     "gold": "b",
+     "generated": "b",
+     "generated_is_option": true,
+     "picked_by_probability": "b",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9948,
+     "p_options_total": 0.9999,
+     "text": "B",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 112,
+     "prompt_eval_tokens": 112,
+     "prompt_ms": 540.8,
+     "wall_ms": 589.7
+    },
+    {
+     "gold": "b",
+     "generated": "b",
+     "generated_is_option": true,
+     "picked_by_probability": "b",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9964,
+     "p_options_total": 1.0,
+     "text": "B",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 113,
+     "prompt_eval_tokens": 113,
+     "prompt_ms": 540.6,
+     "wall_ms": 595.2
+    },
+    {
+     "gold": "b",
+     "generated": "b",
+     "generated_is_option": true,
+     "picked_by_probability": "b",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9973,
+     "p_options_total": 0.9999,
+     "text": "B",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 110,
+     "prompt_eval_tokens": 110,
+     "prompt_ms": 545.3,
+     "wall_ms": 599.5
+    },
+    {
+     "gold": "b",
+     "generated": "b",
+     "generated_is_option": true,
+     "picked_by_probability": "b",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9969,
+     "p_options_total": 1.0,
+     "text": "B",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 110,
+     "prompt_eval_tokens": 110,
+     "prompt_ms": 541.5,
+     "wall_ms": 590.6
+    },
+    {
+     "gold": "c",
+     "generated": "c",
+     "generated_is_option": true,
+     "picked_by_probability": "c",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9941,
+     "p_options_total": 1.0,
+     "text": "C",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 115,
+     "prompt_eval_tokens": 115,
+     "prompt_ms": 542.3,
+     "wall_ms": 593.7
+    },
+    {
+     "gold": "c",
+     "generated": "c",
+     "generated_is_option": true,
+     "picked_by_probability": "c",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9971,
+     "p_options_total": 1.0,
+     "text": "C",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 115,
+     "prompt_eval_tokens": 115,
+     "prompt_ms": 540.8,
+     "wall_ms": 589.5
+    },
+    {
+     "gold": "c",
+     "generated": "c",
+     "generated_is_option": true,
+     "picked_by_probability": "c",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9964,
+     "p_options_total": 1.0,
+     "text": "C",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 119,
+     "prompt_eval_tokens": 119,
+     "prompt_ms": 541.9,
+     "wall_ms": 594.5
+    },
+    {
+     "gold": "c",
+     "generated": "c",
+     "generated_is_option": true,
+     "picked_by_probability": "c",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9914,
+     "p_options_total": 1.0,
+     "text": "C",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 114,
+     "prompt_eval_tokens": 114,
+     "prompt_ms": 546.7,
+     "wall_ms": 601.4
+    },
+    {
+     "gold": "c",
+     "generated": "c",
+     "generated_is_option": true,
+     "picked_by_probability": "c",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9931,
+     "p_options_total": 1.0,
+     "text": "C",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 113,
+     "prompt_eval_tokens": 113,
+     "prompt_ms": 547.2,
+     "wall_ms": 596.9
+    },
+    {
+     "gold": "d",
+     "generated": "d",
+     "generated_is_option": true,
+     "picked_by_probability": "d",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9888,
+     "p_options_total": 0.9999,
+     "text": "D",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 112,
+     "prompt_eval_tokens": 112,
+     "prompt_ms": 544.9,
+     "wall_ms": 596.1
+    },
+    {
+     "gold": "d",
+     "generated": "d",
+     "generated_is_option": true,
+     "picked_by_probability": "d",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9899,
+     "p_options_total": 0.9999,
+     "text": "D",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 106,
+     "prompt_eval_tokens": 106,
+     "prompt_ms": 541.1,
+     "wall_ms": 589.8
+    },
+    {
+     "gold": "d",
+     "generated": "d",
+     "generated_is_option": true,
+     "picked_by_probability": "d",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.986,
+     "p_options_total": 0.9999,
+     "text": "D",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 111,
+     "prompt_eval_tokens": 111,
+     "prompt_ms": 541.6,
+     "wall_ms": 594.6
+    },
+    {
+     "gold": "d",
+     "generated": "d",
+     "generated_is_option": true,
+     "picked_by_probability": "d",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9904,
+     "p_options_total": 0.9999,
+     "text": "D",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 106,
+     "prompt_eval_tokens": 106,
+     "prompt_ms": 541.8,
+     "wall_ms": 596.3
+    },
+    {
+     "gold": "d",
+     "generated": "d",
+     "generated_is_option": true,
+     "picked_by_probability": "d",
+     "correct_generated": true,
+     "correct_by_probability": true,
+     "p_gold": 0.9913,
+     "p_options_total": 0.9999,
+     "text": "D",
+     "thinking_chars": 0,
+     "prompt_tokens_reported": 107,
+     "prompt_eval_tokens": 107,
+     "prompt_ms": 547.4,
+     "wall_ms": 600.3
+    }
+   ]
+  }
+ },
+ "power": {
+  "idle": {
+   "samples": 40,
+   "seconds": 20.01,
+   "sys_w": 11.355,
+   "soc_w": 2.294,
+   "cpu_w": 1.414,
+   "gpu_w": 0.413,
+   "energy_j": 227.2,
+   "cpu_temp_c": {
+    "start": 93.6,
+    "end": 75.9,
+    "max": 93.6
+   },
+   "gpu_temp_c": {
+    "start": 97.3,
+    "end": 71.0,
+    "max": 97.3
+   },
+   "fan_rpm": {
+    "start": 2510.0,
+    "end": 2508.0,
+    "max": 2522.0
+   },
+   "ram_used_gb": {
+    "start": 16.92,
+    "end": 17.06,
+    "max": 17.29
+   },
+   "swap_used_gb": {
+    "start": 2.82,
+    "end": 3.23,
+    "max": 3.25
+   },
+   "mem_pressure_pct": {
+    "start": 76.0,
+    "end": 75.0,
+    "max": 80.0
+   },
+   "gpu_mem_in_use_gb": {
+    "start": 6.92,
+    "end": 6.8,
+    "max": 7.64
+   }
+  },
+  "load": {
+   "samples": 226,
+   "seconds": 112.81,
+   "sys_w": 40.3,
+   "soc_w": 22.411,
+   "cpu_w": 0.966,
+   "gpu_w": 13.938,
+   "energy_j": 4546.3,
+   "cpu_temp_c": {
+    "start": 75.9,
+    "end": 91.0,
+    "max": 91.2
+   },
+   "gpu_temp_c": {
+    "start": 71.0,
+    "end": 92.5,
+    "max": 92.5
+   },
+   "fan_rpm": {
+    "start": 2509.0,
+    "end": 2516.0,
+    "max": 2529.0
+   },
+   "ram_used_gb": {
+    "start": 17.23,
+    "end": 17.15,
+    "max": 17.32
+   },
+   "swap_used_gb": {
+    "start": 3.23,
+    "end": 3.66,
+    "max": 3.66
+   },
+   "mem_pressure_pct": {
+    "start": 75.0,
+    "end": 76.0,
+    "max": 81.0
+   },
+   "gpu_mem_in_use_gb": {
+    "start": 6.91,
+    "end": 6.84,
+    "max": 7.66
+   }
+  },
+  "cooldown": {
+   "samples": 90,
+   "seconds": 45.01,
+   "sys_w": 6.958,
+   "soc_w": 1.142,
+   "cpu_w": 0.609,
+   "gpu_w": 0.161,
+   "energy_j": 313.1,
+   "cpu_temp_c": {
+    "start": 91.0,
+    "end": 67.3,
+    "max": 91.0
+   },
+   "gpu_temp_c": {
+    "start": 92.5,
+    "end": 62.7,
+    "max": 92.5
+   },
+   "fan_rpm": {
+    "start": 2537.0,
+    "end": 2912.0,
+    "max": 2924.0
+   },
+   "ram_used_gb": {
+    "start": 16.76,
+    "end": 16.44,
+    "max": 17.22
+   },
+   "swap_used_gb": {
+    "start": 3.66,
+    "end": 3.62,
+    "max": 3.66
+   },
+   "mem_pressure_pct": {
+    "start": 72.0,
+    "end": 71.0,
+    "max": 79.0
+   },
+   "gpu_mem_in_use_gb": {
+    "start": 5.88,
+    "end": 5.79,
+    "max": 7.32
+   }
+  },
+  "runs": 4,
+  "gen_tokens": 2400,
+  "gen_seconds": 110.9,
+  "tokens_per_second_wall": 21.3,
+  "joules_per_token_gross": 1.89,
+  "joules_per_token_above_idle": 1.36
+ }
+}

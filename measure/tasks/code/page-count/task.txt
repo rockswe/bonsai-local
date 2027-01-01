@@ -1,0 +1,1 @@
+page_count in paging.py gives one page too many when the results fill the last page exactly, and one page for no results at all. Fix it. test_paging.py shows what is expected.

@@ -1,0 +1,16 @@
+== shared instructions, short (about 95 shared tokens) ==
+label 1                                    prompt   110 tok | re-read  None | read   470.9 ms | first token   563.3 ms | 'B'
+label 2                                    prompt   115 tok | re-read  None | read   508.6 ms | first token   629.8 ms | 'C'
+label 3                                    prompt   106 tok | re-read  None | read   145.3 ms | first token   246.1 ms | 'D'
+label 4                                    prompt   114 tok | re-read  None | read   145.7 ms | first token   247.2 ms | 'A'
+label 5                                    prompt   110 tok | re-read  None | read   134.7 ms | first token   237.5 ms | 'B'
+== shared instructions, long (about 600 shared tokens) ==
+file 1                                     prompt   641 tok | re-read  None | read  2328.4 ms | first token  2487.3 ms | 'yes'
+file 2                                     prompt   638 tok | re-read  None | read  2351.0 ms | first token  2498.7 ms | 'no'
+file 3                                     prompt   638 tok | re-read  None | read  2390.3 ms | first token  2541.8 ms | 'yes'
+file 4                                     prompt   641 tok | re-read  None | read   245.1 ms | first token   322.7 ms | 'no'
+== decisions between chat turns ==
+turn 1                                     prompt   956 tok | re-read  None | read  3542.8 ms | first token  3719.4 ms | 'Keep three copies of your data (working copy, local external drive, and off-site), test restores monthly, and keep'
+turn 2                                     prompt  1000 tok | re-read  None | read   251.2 ms | first token   391.3 ms | 'It smells like nail polish remover because it is hungry, so discard most of it, feed it fresh flour and water twice'
+turn 3 (3 decisions just before)           prompt  1043 tok | re-read  None | read   261.5 ms | first token   394.2 ms | 'Start by learning the natural notes on the two lowest strings, then find their octaves across the fretboard using a consistent'
+turn 4 (3 decisions just before)           prompt  1086 tok | re-read  None | read   259.5 ms | first token   381.6 ms | 'Check your saddle height first, as incorrect settings are the most common cause of front-of-knee pain when cycling.'

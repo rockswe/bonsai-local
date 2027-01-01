@@ -1,0 +1,33 @@
+{
+ "command": [
+  "python3",
+  "measure/ask_set.py",
+  "--cases",
+  "adapter"
+ ],
+ "ended_by_watchdog": null,
+ "exit_code": 0,
+ "limits": {
+  "max_temp": 88.0,
+  "max_fan": 4500.0,
+  "for_s": 60.0,
+  "max_swap_gb": 4.0,
+  "interval": 5.0,
+  "log": null,
+  "out": "~/.cache/pocket-rlm/step1/ask_set.log"
+ },
+ "minutes": 64.0,
+ "cpu_c_max": 74.6,
+ "gpu_c_max": 78.0,
+ "cpu_c_mean": 64.9,
+ "fan_rpm_max": 2532,
+ "minutes_fans_on": 57.9,
+ "minutes_above_75c": 1.6,
+ "watts_mean": 21.3,
+ "watt_hours": 22.8,
+ "memory_pressure_max": 89,
+ "swap_growth_gb": 1.97,
+ "servers_ended": 0,
+ "meters_ended": 0,
+ "boxes_removed": 0
+}

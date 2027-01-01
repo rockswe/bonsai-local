@@ -1,0 +1,408 @@
+More passages of the invented library, for measure/long_library.py and the long-context test.
+
+Nobody in them exists. They are written by hand, in the shape of
+measure/questions/reading_passages.txt, and belong to the same invented person, Deniz Arman. The
+long library is made of both files and of small talk around them (measure/questions/long_chatter.txt).
+What these add: the places that the questions over many places ask about (football that was
+called off, books lent to a colleague, the first time climbing), a near miss beside some of them,
+and a few mails and notes of the ordinary kind.
+
+A passage may carry one more line, "quiet:", with days (or first..last) on which its chat gets no
+small talk, so that nobody chats about a game on a Sunday when it was called off.
+
+=== climb-invite
+source: WhatsApp
+thread: Maya Lindqvist
+people: Maya Lindqvist, Deniz Arman
+date: 2024-06-11
+---
+[11/06/2024, 19:20:05] Maya Lindqvist: random idea. come bouldering with me on saturday
+[11/06/2024, 19:21:10] Deniz Arman: I have never climbed anything except stairs
+[11/06/2024, 19:21:44] Maya Lindqvist: perfect, no bad habits. Boulderhalle Ostkreuz, 2pm, I'll lend you chalk
+[11/06/2024, 19:22:30] Deniz Arman: fine. if I break something you're explaining it to my mother
+[11/06/2024, 19:22:58] Maya Lindqvist: deal
+
+=== first-climb
+source: WhatsApp
+thread: Maya Lindqvist
+people: Maya Lindqvist, Deniz Arman
+date: 2024-06-15
+---
+[15/06/2024, 16:48:10] Maya Lindqvist: so?? how are the hands
+[15/06/2024, 16:49:02] Deniz Arman: I can't open my water bottle. is that normal
+[15/06/2024, 16:49:31] Maya Lindqvist: completely normal for a first time. you did three routes!!
+[15/06/2024, 16:50:15] Deniz Arman: two and a half. I fell off the yellow one
+[15/06/2024, 16:50:48] Maya Lindqvist: falling counts. so you're coming again?
+[15/06/2024, 16:51:20] Deniz Arman: ...yes. don't tell anyone I enjoyed it
+[15/06/2024, 16:51:44] Maya Lindqvist: welcome to the cult 🧗
+
+=== elif-failed
+source: WhatsApp
+thread: Elif
+people: Elif (my sister), Deniz Arman
+date: 2024-11-14
+---
+[14.11.2024 15:02:41] Elif: kaldım 😭
+[14.11.2024 15:03:05] Elif: direksiyon sınavı. Hoca "bugünlük bu kadar" dedi, o kadar
+[14.11.2024 15:04:12] Deniz Arman: üzülme ya, çoğu kişi ilkinde kalıyor
+[14.11.2024 15:04:50] Elif: sen ilkinde geçmiştin
+[14.11.2024 15:05:22] Deniz Arman: ben istisnayım 😎 bir sonraki ne zaman?
+[14.11.2024 15:06:03] Elif: ocakta yeni hak veriyorlar. O zamana kadar ders alacağım
+
+=== book-lend-first
+source: WhatsApp
+thread: Tomás Rivera
+people: Tomás Rivera, Deniz Arman
+date: 2024-11-22
+---
+[22/11/2024, 08:55:12] Deniz Arman: bringing you the Le Guin today. The Left Hand of Darkness. no excuses
+[22/11/2024, 08:56:03] Tomás Rivera: I asked for something light
+[22/11/2024, 08:56:40] Deniz Arman: it's 300 pages. that is light
+[22/11/2024, 08:57:15] Tomás Rivera: for you maybe. fine, leave it on my desk
+
+=== book-borrowed
+source: WhatsApp
+thread: Tomás Rivera
+people: Tomás Rivera, Deniz Arman
+date: 2025-02-11
+---
+[11/02/2025, 13:05:20] Tomás Rivera: since you keep pushing books on me: I'm lending you Solaris. it's in your pigeonhole
+[11/02/2025, 13:06:02] Deniz Arman: the Lem? I've only seen the film
+[11/02/2025, 13:06:38] Tomás Rivera: both films are wrong. read it
+[11/02/2025, 13:07:10] Deniz Arman: bossy. ok
+
+=== book-lend-second
+source: WhatsApp
+thread: Tomás Rivera
+people: Tomás Rivera, Deniz Arman
+date: 2025-03-31
+---
+[31/03/2025, 09:12:30] Deniz Arman: The Dispossessed is on your desk. no deadline this time
+[31/03/2025, 09:13:05] Tomás Rivera: legend. Left Hand is back on yours, afterword read as ordered
+[31/03/2025, 09:13:40] Deniz Arman: and?
+[31/03/2025, 09:14:22] Tomás Rivera: and I take back "light". see you at lunch
+
+=== book-lend-third
+source: WhatsApp
+thread: Tomás Rivera
+people: Tomás Rivera, Deniz Arman
+date: 2025-06-17
+---
+[17/06/2025, 17:40:08] Tomás Rivera: I need something short for the flight to Madrid on friday
+[17/06/2025, 17:41:15] Deniz Arman: Piranesi. 250 pages, you'll be done before you land
+[17/06/2025, 17:41:50] Tomás Rivera: is it sad
+[17/06/2025, 17:42:33] Deniz Arman: it's strange. in a good way. I'll bring it tomorrow
+[17/06/2025, 17:43:02] Tomás Rivera: you're a library with legs
+
+=== kick-off-snow
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Sven, Deniz Arman
+date: 2024-01-27
+quiet: 2024-01-28
+---
+[27.01.24, 15:20:11] Karim: morgen fällt aus, auf dem Platz liegen 10 cm Schnee
+[27.01.24, 15:21:05] Sven: Schneeballschlacht statt Fußball?
+[27.01.24, 15:22:40] Karim: ohne mich 😄 nächste Woche wieder
+
+=== kick-off-pfingsten
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Okan, Mirela, Deniz Arman
+date: 2024-05-16
+quiet: 2024-05-17..2024-05-19
+---
+[16.05.24, 21:02:30] Karim: Pfingstsonntag ist abgesagt, der Platz ist für ein Jugendturnier vergeben
+[16.05.24, 21:03:44] Okan: ok
+[16.05.24, 21:05:10] Mirela: dann bis zum 26.
+
+=== kick-off-storm
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Jonas, Sven, Deniz Arman
+date: 2024-11-30
+quiet: 2024-12-01
+---
+[30.11.24, 18:40:02] Karim: Sturmwarnung für morgen Vormittag. Wir sagen ab, will keinen unterm Baum liegen haben
+[30.11.24, 18:41:15] Jonas: vernünftig
+[30.11.24, 18:42:03] Deniz Arman: ok. Dann Glühwein statt Kicken?
+[30.11.24, 18:43:20] Sven: bin dabei
+
+=== kick-off-frost
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Jonas, Sven, Deniz Arman
+date: 2025-01-11
+quiet: 2025-01-12
+---
+[11.01.25, 17:05:12] Karim: Leute, morgen fällt aus. Der Platz ist gefroren, der Platzwart lässt keinen drauf
+[11.01.25, 17:06:40] Jonas: schade. Halle wäre eine Idee?
+[11.01.25, 17:07:15] Karim: alles ausgebucht, hab schon gefragt
+[11.01.25, 17:08:02] Sven: dann nächste Woche doppelt so lang
+[11.01.25, 17:08:30] Deniz Arman: ok, bis nächsten Sonntag
+
+=== kick-off-four
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Mirela, Okan, Jonas, Deniz Arman
+date: 2025-02-15
+quiet: 2025-02-16
+---
+[15.02.25, 12:30:05] Karim: Stand für morgen: vier Zusagen. Vier.
+[15.02.25, 12:31:20] Mirela: ich bin krank, sorry
+[15.02.25, 12:33:48] Okan: bin bei meinen Eltern
+[15.02.25, 12:40:11] Karim: dann lassen wir es diesen Sonntag, zu viert macht das keinen Sinn
+[15.02.25, 12:41:02] Jonas: einverstanden
+
+=== kick-off-easter
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Sven, Mirela, Deniz Arman
+date: 2025-04-17
+quiet: 2025-04-18..2025-04-20
+---
+[17.04.25, 18:15:33] Karim: kurze Info: Ostersonntag ist der Sportplatz zu. Also kein Kick am 20.
+[17.04.25, 18:16:50] Sven: bin eh bei der Familie
+[17.04.25, 18:17:25] Mirela: frohe Ostern euch 🐣
+[17.04.25, 18:20:04] Karim: am 27. dann wieder normal, 11 Uhr
+
+=== kick-rain
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Jonas, Karim, Mirela, Deniz Arman
+date: 2025-05-17
+---
+[17.05.25, 19:10:22] Jonas: morgen soll es den ganzen Tag regnen. Absagen?
+[17.05.25, 19:11:40] Karim: nix da. Ist nur Niesel, wir spielen
+[17.05.25, 19:12:15] Mirela: ich komme mit Regenjacke
+[17.05.25, 19:13:02] Deniz Arman: dabei
+[17.05.25, 19:14:30] Jonas: na gut. Aber ich steh nicht im Tor
+
+=== kick-off-tournament
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Jonas, Okan, Deniz Arman
+date: 2025-06-05
+quiet: 2025-06-06..2025-06-08
+---
+[05.06.25, 20:02:10] Karim: Sonntag wird nichts. Der Verein hat das ganze Wochenende Pfingstturnier auf beiden Plätzen
+[05.06.25, 20:03:31] Jonas: können wir nicht einfach danach?
+[05.06.25, 20:04:15] Karim: die spielen bis abends. Hab extra nachgefragt
+[05.06.25, 20:05:40] Okan: dann eben Freibad
+[05.06.25, 20:06:12] Deniz Arman: schade, Sonntag hätte ich Zeit gehabt
+
+=== kick-off-key
+source: WhatsApp
+thread: Sonntagskicker (group)
+people: Karim, Sven, Mirela, Deniz Arman
+date: 2025-08-22
+quiet: 2025-08-23..2025-08-24
+---
+[22.08.25, 16:44:09] Karim: ich bin ab morgen eine Woche in Marseille und der Schlüssel für den Ballraum hängt bei mir
+[22.08.25, 16:45:30] Sven: also kein Fußball am Sonntag?
+[22.08.25, 16:46:02] Karim: genau, diese Woche müsst ihr ohne auskommen. Am 31. bin ich zurück
+[22.08.25, 16:47:18] Mirela: gute Reise!
+
+=== bike-service
+source: Mail
+thread: Ihr Rad ist abholbereit
+people: Radhaus Kreuzberg, Deniz Arman
+date: 2024-04-18
+---
+Von: Radhaus Kreuzberg <werkstatt@radhaus-kreuzberg.example>
+An: Deniz Arman
+Betreff: Ihr Rad ist abholbereit
+
+Hallo Herr Arman, die Frühjahrsinspektion an Ihrem Bianchi ist abgeschlossen: Kette und
+Bremsbeläge sind neu, die Schaltung ist eingestellt. Sie können das Rad ab heute zu unseren
+Öffnungszeiten abholen (Mo bis Fr 10 bis 19 Uhr, Sa 10 bis 16 Uhr). Ihr Radhaus-Team
+
+=== claim-received
+source: Mail
+thread: Eingang Ihrer Schadenmeldung HR-55-20931
+people: Nordlicht Versicherung, Deniz Arman
+date: 2024-10-22
+---
+Von: Nordlicht Versicherung <schaden@nordlicht-versicherung.example>
+An: Deniz Arman
+Betreff: Eingang Ihrer Schadenmeldung HR-55-20931
+
+Sehr geehrter Herr Arman, Ihre Schadenmeldung zum Fahrraddiebstahl vom 19.10.2024 ist bei uns
+eingegangen. Bitte reichen Sie noch den Kaufbeleg und das Aktenzeichen der Polizei nach, falls
+noch nicht geschehen. Wir melden uns innerhalb von 14 Tagen mit dem Ergebnis der Prüfung.
+Mit freundlichen Grüßen, Nordlicht Versicherung, Schadenabteilung
+
+=== gym-renewal
+source: Mail
+thread: Deine Mitgliedschaft verlängert sich
+people: FitHaus, Deniz Arman
+date: 2024-11-04
+---
+Von: FitHaus Mitgliederservice <service@fithaus.example>
+An: Deniz Arman
+Betreff: Deine Mitgliedschaft verlängert sich
+
+Hallo Deniz, deine Mitgliedschaft (Nr. 208-771) verlängert sich zum 1. Februar 2025 automatisch
+um weitere 12 Monate. Der Monatsbeitrag bleibt bei 34,90 € und wird wie bisher am 3. des Monats
+abgebucht. Du musst nichts weiter tun. Sportliche Grüße, dein FitHaus-Team
+
+=== meter-reading
+source: Mail
+thread: Ablesung der Heizkostenverteiler
+people: Hausverwaltung Krüger & Söhne, Deniz Arman
+date: 2024-12-02
+---
+Von: Hausverwaltung Krüger & Söhne <verwaltung@krueger-soehne.example>
+An: Deniz Arman
+Betreff: Ablesung der Heizkostenverteiler
+
+Sehr geehrte Mieterinnen und Mieter der Bergmannstraße 41, die Heizkostenverteiler werden am
+Dienstag, 10. Dezember 2024 zwischen 8 und 12 Uhr abgelesen. Bitte sorgen Sie dafür, dass alle
+Heizkörper zugänglich sind. Sollte niemand zu Hause sein, hinterlegen Sie bitte einen Schlüssel
+bei einer Nachbarin oder einem Nachbarn.
+Mit freundlichen Grüßen, i. A. Sabine Krüger
+
+=== postcards-order
+source: Mail
+thread: Bestellbestätigung 20418
+people: Druckerei Blattwerk, Deniz Arman
+date: 2025-02-24
+---
+Von: Druckerei Blattwerk <bestellung@druckerei-blattwerk.example>
+An: Deniz Arman
+Betreff: Bestellbestätigung 20418
+
+Vielen Dank für Ihre Bestellung 20418: 50 Postkarten, Motiv „Kanal im Nebel“, matt, 24,90 €
+inklusive Versand. Wir drucken in den nächsten zwei Werktagen und versenden mit Gelbpost. Sie
+erhalten eine weitere Nachricht, sobald das Paket unterwegs ist. Ihre Druckerei Blattwerk
+
+=== leave-approved
+source: Mail
+thread: Leave request approved
+people: Fennel Labs People Team, Deniz Arman
+date: 2025-05-30
+---
+From: Fennel Labs People Team <people@fennel-labs.example>
+To: Deniz Arman
+Subject: Leave request approved
+
+Hi Deniz, your leave request has been approved: Friday 18 July to Friday 1 August 2025, 11 working
+days. Your remaining balance for 2025 is 9 days. Please set your out-of-office reply and name a
+stand-in for the Heron checkout screens before you go. Have a good trip. People Team
+
+=== passport-ready
+source: Mail
+thread: Ihr Reisepass liegt zur Abholung bereit
+people: Bürgeramt Kreuzberg, Deniz Arman
+date: 2025-07-03
+---
+Von: Bürgeramt Kreuzberg <termine@buergeramt-kreuzberg.example>
+An: Deniz Arman
+Betreff: Ihr Reisepass liegt zur Abholung bereit
+
+Guten Tag Herr Arman, Ihr neuer Reisepass kann abgeholt werden. Ihr Termin: Freitag, 11. Juli 2025
+um 9:00 Uhr, Bürgeramt Kreuzberg, Wartenummer 5142. Bitte bringen Sie Ihren bisherigen Pass mit.
+Ohne Termin ist eine Abholung nicht möglich.
+
+=== check-in-open
+source: Mail
+thread: Check in now for your flight to Izmir
+people: Anka Air, Deniz Arman
+date: 2025-07-16
+---
+From: Anka Air <bookings@anka-air.example>
+To: Deniz Arman
+Subject: Check in now for your flight to Izmir
+
+Dear Mr Arman, online check-in is now open for flight AK 418 from Berlin Brandenburg (BER) to
+Izmir Adnan Menderes (ADB) on Friday 18 July 2025. Have your booking reference and your passport
+at hand. Cabin bags must fit under the seat or in the overhead locker. We wish you a pleasant
+flight. Anka Air
+
+=== plants-note
+source: Notes
+thread: home/plants.md
+people: Deniz Arman
+date: 2024-04-02
+---
+# Plants
+
+Ficus (living room): water every 10 days, hates the radiator.
+Basil on the windowsill: every second day in summer, dies anyway.
+Balcony tomatoes: Lena's, not mine. Do not prune.
+Fertiliser is under the sink, one cap per watering can, April to September only.
+
+=== putzplan-note
+source: Notes
+thread: home/putzplan.md
+people: Deniz Arman
+date: 2024-01-08
+---
+# Putzplan (WG)
+
+Wechsel jeden Montag: Bad, Küche, Flur. Wer Bad hat, bringt auch das Altglas weg.
+Staubsauger steht im Flurschrank, Beutel sind im Keller (Regal links).
+Fenster putzen zweimal im Jahr, zusammen. Wer vergisst, backt Kuchen.
+
+=== soup-note
+source: Notes
+thread: recipes/mercimek-corbasi.md
+people: Deniz Arman
+date: 2025-02-07
+---
+# Mercimek çorbası (annemin tarifi, telefonda yazdım)
+
+1 su bardağı kırmızı mercimek, 1 soğan, 1 havuç, 1 patates, 6 bardak su.
+Hepsi yumuşayınca blenderdan geçir. Tereyağında pul biber yak, üstüne dök.
+Limon sıkmadan olmaz. Nane istersen.
+
+=== heron-notes
+source: Notes
+thread: work/heron-checkout.md
+people: Deniz Arman
+date: 2025-03-24
+---
+# Heron: checkout screens (my notes)
+
+- Step 2 of 3 loses people: the address form asks for too much. Cut "company" and "second line".
+- Payment: card first, then wallet. Error states need plain words, not codes.
+- Ask Ingrid: do we show the total before or after the delivery choice?
+- The empty basket screen still has the old illustration.
+- Copy for the confirm button: "Pay now" tested better than "Complete order".
+
+=== reading-list
+source: Notes
+thread: lists/books.md
+people: Deniz Arman
+date: 2025-01-05
+---
+# To read
+
+- Kindred (Octavia Butler)
+- The Dawn of Everything, if I ever have three free months
+- Lessons in Chemistry: Lena says it is fun
+- Earthsea again, in the summer
+- Solaris: Tomás keeps going on about it
+
+=== words-note
+source: Notes
+thread: lists/amtsdeutsch.md
+people: Deniz Arman
+date: 2024-02-20
+---
+# Words I keep forgetting
+
+Nebenkostenabrechnung: the yearly statement of utilities. Lohnsteuerbescheinigung: wage tax
+statement, comes from the employer in February. Selbstbeteiligung: the part of a claim I pay
+myself. Dauerauftrag: standing order. Zeitwert: what a thing is worth today, not what I paid.
+
+=== packing-note
+source: Notes
+thread: trips/packing.md
+people: Deniz Arman
+date: 2024-08-01
+---
+# Packing, always
+
+Charger, headphones, earplugs, the small towel. A pen. Copies of the ID card.
+Check the weather the night before, not the week before.

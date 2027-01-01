@@ -1,0 +1,88 @@
+{
+ "when": "20261213-160956",
+ "standin": false,
+ "model": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+ "revision": "5e93a88 with changes not committed",
+ "found": {
+  "first_read_tokens": 2597,
+  "read_tps": 229.97403870276224,
+  "repeats": true,
+  "kept_tokens": 2660,
+  "kept_mb": 256.32078,
+  "keep_s": 0.190752,
+  "restore_s": 0.06015812500845641,
+  "restored_tokens": 2660,
+  "reload_s": 1.0147306250000838,
+  "back_kept_s": 1.4452211250027176,
+  "taken_read_tokens": 46,
+  "probabilities_furthest": 0.0,
+  "back_reread_s": 11.895892790998914,
+  "reread_tokens": 2706,
+  "ahead_read_tokens": 43,
+  "ahead_worth_keeping": true,
+  "back_idle_s": 1.2626962920185179,
+  "idle_read_tokens": 46
+ },
+ "checks": [
+  {
+   "name": "the model writes the same reply twice",
+   "ok": true,
+   "detail": "2,597 tokens read at 230 a second"
+  },
+  {
+   "name": "the slot is written to a file",
+   "ok": true,
+   "detail": "2,660 tokens, 256.3 MB, 0.19 s: 96.4 MB per 1,000 tokens"
+  },
+  {
+   "name": "taken back, the model writes what the slot that was never lost wrote",
+   "ok": true,
+   "detail": "'Ilse Varga appears most often in the log.'"
+  },
+  {
+   "name": "...with the same probabilities",
+   "ok": true,
+   "detail": "the largest difference is 0.00000"
+  },
+  {
+   "name": "...and reads only the new message",
+   "ok": true,
+   "detail": "46 tokens read, 2,660 taken from the file; 46 read by the slot never lost"
+  },
+  {
+   "name": "read again from the text, the model writes the same",
+   "ok": true,
+   "detail": "2,706 tokens read"
+  },
+  {
+   "name": "coming back is faster with the reading kept",
+   "ok": true,
+   "detail": "1.45 s to the first word with it, 11.90 s without"
+  },
+  {
+   "name": "what the next turn reads after taking such a slot back",
+   "ok": null,
+   "detail": "43 tokens: only what is new, so such a slot would be worth keeping too"
+  },
+  {
+   "name": "...and it writes the same",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "the server lets the model go after four idle seconds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "taking the reading back wakes it, and it reads only the new message",
+   "ok": true,
+   "detail": "46 tokens read, 1.26 s to the first word"
+  },
+  {
+   "name": "...and writes the same",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

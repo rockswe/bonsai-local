@@ -1,0 +1,33 @@
+{
+ "command": [
+  "sh",
+  "-c",
+  "python3 measure/speed.py --b chat.keep_reading=on > /tmp/bonsai-probe/speed.txt 2>&1"
+ ],
+ "ended_by_watchdog": null,
+ "exit_code": 0,
+ "limits": {
+  "max_temp": 88.0,
+  "max_fan": 4500.0,
+  "for_s": 60.0,
+  "max_swap_gb": 4.0,
+  "interval": 5.0,
+  "log": null,
+  "out": null
+ },
+ "minutes": 2.2,
+ "cpu_c_max": 79.7,
+ "gpu_c_max": 86.2,
+ "cpu_c_mean": 67.7,
+ "fan_rpm_max": 0,
+ "minutes_fans_on": 0.0,
+ "minutes_above_75c": 0.8,
+ "watts_mean": 29.5,
+ "watt_hours": 1.1,
+ "memory_pressure_max": 63,
+ "memory_level_worst": "normal",
+ "swap_growth_gb": 0.0,
+ "servers_ended": 0,
+ "meters_ended": 0,
+ "boxes_removed": 0
+}

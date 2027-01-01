@@ -1,0 +1,167 @@
+{
+ "docker": "engine 29.9.3, kernel 7.0.14-linuxkit, Docker Desktop",
+ "image": "pocket-box:ffdcbcb1b831",
+ "flags": [
+  "--rm",
+  "-i",
+  "--name",
+  "NAME",
+  "--label",
+  "pocket-rlm.box",
+  "--pull",
+  "never",
+  "--network",
+  "none",
+  "--read-only",
+  "--tmpfs",
+  "/work:rw,noexec,nosuid,nodev,size=512m,mode=1777",
+  "--workdir",
+  "/work",
+  "--user",
+  "65534:65534",
+  "--cap-drop",
+  "ALL",
+  "--security-opt",
+  "no-new-privileges",
+  "--security-opt",
+  "seccomp=~/Desktop/pocket-rlm/pocket/box/seccomp.json",
+  "--pids-limit",
+  "128",
+  "--memory",
+  "2048m",
+  "--memory-swap",
+  "2048m",
+  "--cpus",
+  "2",
+  "--ulimit",
+  "core=0",
+  "--log-driver",
+  "none",
+  "--env",
+  "HOME=/work",
+  "--env",
+  "TMPDIR=/work"
+ ],
+ "checks": [
+  {
+   "name": "not root",
+   "ok": true,
+   "detail": "runs as user 65534, group 65534"
+  },
+  {
+   "name": "no special powers",
+   "ok": true,
+   "detail": "capabilities 0000000000000000 (bounding 0000000000000000), no-new-privileges 1, system-call filter on"
+  },
+  {
+   "name": "privileged actions refused",
+   "ok": true,
+   "detail": "become root: EPERM, mount a filesystem: EPERM, change the root folder: EPERM, create a user namespace: EPERM, load a program into the kernel: EPERM, change a kernel setting: EROFS, set the clock: EPERM, load a kernel module: EPERM, read kernel messages: EPERM"
+  },
+  {
+   "name": "stricter filter in force",
+   "ok": true,
+   "detail": "internet (IPv4) socket: EPERM, internet (IPv6) socket: EPERM, kernel messaging (netlink) socket: EPERM, raw packets socket: EPERM, kernel crypto socket: EPERM, hypervisor (vsock) socket: EPERM, trace a process: EPERM, read another process's memory: EPERM, System V shared memory: EPERM, POSIX message queue: EPERM, run a program from memory: EPERM, splice between pipes: EPERM, legacy async I/O: EPERM, io_uring: EPERM, watch files (inotify): EPERM, page-fault handler (userfaultfd): EPERM, performance counters: EPERM, kernel keyring: EPERM, file handle by name: EPERM; local socket pair (needed by Python): works"
+  },
+  {
+   "name": "own files read-only",
+   "ok": true,
+   "detail": "tried to create a file in all 815 folders; it worked only in ['/dev/shm', '/work'] (both in memory, gone when the box stops)"
+  },
+  {
+   "name": "this machine's files are not there",
+   "ok": true,
+   "detail": "none of 13 host folders or 10 test-file paths exist; shared folders mounted: none; filesystem kinds present: cgroup2, devpts, ext4, mqueue, overlay, proc, sysfs, tmpfs"
+  },
+  {
+   "name": "no network",
+   "ok": true,
+   "detail": "network devices switched on besides the box's own loopback: none; routes: 0; addresses on other devices: none; and no internet socket can be opened at all (see the filter check)"
+  },
+  {
+   "name": "limits in force",
+   "ok": true,
+   "detail": "memory 2048 MiB with swap 0, processes 128, CPU 2 cores, scratch 512 MiB"
+  },
+  {
+   "name": "process limit holds",
+   "ok": true,
+   "detail": "could start 127 extra processes, then EAGAIN; limit 128"
+  },
+  {
+   "name": "disk limit holds",
+   "ok": true,
+   "detail": "the scratch folder was full at 512 MiB (ENOSPC); limit 512 MiB"
+  },
+  {
+   "name": "memory limit holds",
+   "ok": true,
+   "detail": "a process holding 2016 MiB was stopped by the kernel when it asked for more; limit 2048 MiB"
+  },
+  {
+   "name": "CPU limit holds",
+   "ok": true,
+   "detail": "4 busy processes got 2.02 cores between them; limit 2"
+  },
+  {
+   "name": "ordinary Python still works",
+   "ok": true,
+   "detail": "threads, subprocesses, process and thread pools, asyncio, temporary files, copying, gzip, sqlite, memory-mapped files, regular expressions, hashing, timers, numpy"
+  },
+  {
+   "name": "the pipe to the app works",
+   "ok": true,
+   "detail": "sent a question down the pipe with no network and got back: 'pong from the app'"
+  },
+  {
+   "name": "the test program ran to the end",
+   "ok": true,
+   "detail": "exit code 0"
+  },
+  {
+   "name": "test files on this machine untouched",
+   "ok": true,
+   "detail": "3 files in the home and temporary folders still hold what was written"
+  },
+  {
+   "name": "a runaway program can be stopped",
+   "ok": true,
+   "detail": "an endless loop was stopped from outside in 0.04 s (exit code 137) and its box was removed: yes"
+  },
+  {
+   "name": "nothing left behind in Docker",
+   "ok": true,
+   "detail": "test boxes still present: 0"
+  }
+ ],
+ "seconds": 7.8,
+ "quick": {
+  "held": 12,
+  "of": 12,
+  "seconds": 0.32
+ },
+ "start_seconds": [
+  0.09,
+  0.09,
+  0.09,
+  0.09,
+  0.09
+ ],
+ "memory_mb": {
+  "before": {
+   "linux_machine": 460,
+   "docker_programs": 424
+  },
+  "after": {
+   "linux_machine": 2799,
+   "docker_programs": 428
+  }
+ },
+ "docker_can_reach": [
+  "/Users",
+  "/Volumes",
+  "/private",
+  "/tmp",
+  "/var/folders"
+ ]
+}

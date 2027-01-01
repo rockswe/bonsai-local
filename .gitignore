@@ -1,0 +1,17 @@
+# the evaluation harness, cloned beside the project (see docs/training.md)
+harness-cg/
+
+__pycache__/
+*.pyc
+.DS_Store
+# evaluation runs: keep the result tables, not the bulky per-item traces and server logs
+train/results/**/trace_*.json
+train/results/**/server.log
+# runs of this project's own loop on Modal: keep the result files, not bonsai's home folder (transcripts) or the items
+train/results/**/home/
+train/results/**/data/
+
+# the app that app/build.sh builds: made from app/bonsai.swift and gui/icon.svg, for this Mac
+app/build/
+
+cli/target/

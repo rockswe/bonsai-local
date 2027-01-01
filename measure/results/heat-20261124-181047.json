@@ -1,0 +1,31 @@
+{
+ "command": [
+  "python3",
+  "measure/chat_adapter.py"
+ ],
+ "ended_by_watchdog": null,
+ "exit_code": 0,
+ "limits": {
+  "max_temp": 88.0,
+  "max_fan": 4500.0,
+  "for_s": 60.0,
+  "max_swap_gb": 4.0,
+  "interval": 5.0,
+  "log": null,
+  "out": "~/.cache/pocket-rlm/step1/chat.log"
+ },
+ "minutes": 4.9,
+ "cpu_c_max": 64.7,
+ "gpu_c_max": 64.4,
+ "cpu_c_mean": 56.0,
+ "fan_rpm_max": 0,
+ "minutes_fans_on": 0.0,
+ "minutes_above_75c": 0.0,
+ "watts_mean": 19.2,
+ "watt_hours": 1.6,
+ "memory_pressure_max": 79,
+ "swap_growth_gb": 2.51,
+ "servers_ended": 0,
+ "meters_ended": 0,
+ "boxes_removed": 0
+}

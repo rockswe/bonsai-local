@@ -1,0 +1,838 @@
+Small talk for the invented long library (measure/long_library.py).
+
+The passages that questions are asked about are written by hand (reading_passages.txt and
+long_passages.txt). Between them a real chat is mostly this: who buys milk, who is late, how the
+weather is. This file holds short exchanges of that kind for each chat, and long_library.py fills
+the months with them, in an order drawn from a fixed seed.
+
+None of it may touch what a question asks. So nobody here gives a password, a code for a door, a
+price for a flight or a date for a launch; nobody lends a book or calls off a game; nobody goes to
+the hairdresser, and a parcel is never for Deniz.
+
+How it is written (the examples are indented, so they are not read as part of the file):
+
+  == name of the chat          as the passages name it in "thread:"
+  $pool = a | b | c            words to draw from; {pool} in a line takes one, and {pool2} another
+  # title @ conditions         one exchange. Conditions: weight=2, from=2025-01-25, until=2025-01-20,
+                               days=Thu,Fri, months=11,12,1, hours=7-11 (it begins in these hours),
+                               here (not while Deniz is away), often (said all the time: its opening
+                               line may come back within the month)
+  Speaker: text                D is Deniz, O the other person of a chat of two; in a group a first
+                               name, or A, B, C for members who are not Deniz, each a different one
+  ? Speaker: text              a line that is there half of the time
+  {this|that}                  one of these, drawn for every use
+
+Every answer in an exchange has to fit every opening it can follow, since the two are drawn apart.
+
+$kauf = Hafermilch | Tomaten | Brot | Eier | Butter | Zwiebeln | Kaffee | Nudeln | Reis | Joghurt | Äpfel | Bananen | Olivenöl | Käse | Klopapier | Spülmittel | Müllbeutel | Knoblauch | Zitronen | Paprika | Kichererbsen | Tee | Mehl | Hefe | Gurken
+$shop = Edeka | Rewe | Lidl | dem Späti | dem Biomarkt | dm
+$meal = Curry | Lasagne | Linsensuppe | Ofengemüse | Pasta mit Pesto | Chili | Shakshuka | Kartoffelsuppe | Pfannkuchen | Risotto | eine Gemüsepfanne | Kürbissuppe | Flammkuchen
+$wochentag = Montag | Dienstag | Mittwoch | Donnerstag | Freitag | Samstag
+$uhr = 18 Uhr | halb sieben | 19 Uhr | halb acht | 20 Uhr | halb neun
+$stadt = Hamburg | Leipzig | Köln | München | Dresden | Rostock | Bremen | Erfurt
+$ding = den Staubsauger | die Bohrmaschine | den Wäscheständer | das Bügeleisen | die Leiter | die Luftpumpe | das Verlängerungskabel | den Werkzeugkasten
+$betrag = 4,75 | 6,49 | 7,35 | 8,90 | 9,99 | 11,20 | 13,60
+
+== WG Bergmannstraße (group)
+
+# einkaufen @ weight=2 often
+A: Ich geh gleich zu {shop}, braucht jemand was?
+B: {kauf} wäre super
+? D: und {kauf2} bitte
+A: {ok|alles klar|mach ich}
+
+# einkaufen, Deniz @ here often
+D: bin bei {shop}. Fehlt was?
+A: {kauf}, wenn du dran denkst
+D: {hab ich|ist im Korb|ok}
+
+# müll @ often
+A: Morgen ist {Papiermüll|Restmüll|gelbe Tonne|Biomüll} dran, wer stellt raus?
+B: {ich mach das|bin dran, mach ich|kann ich machen}
+? A: danke 🙏
+
+# kochen @ weight=2 hours=15-20 often
+A: Ich koche heute {meal}, wer isst mit?
+B: {ich!|ich bin dabei|ich, wenn was übrig bleibt}
+? D: {ich auch|bin leider erst spät da|heb mir was auf}
+A: Essen gibt es gegen {uhr}
+
+# wäsche
+A: Wessen Wäsche hängt seit {drei Tagen|Sonntag|vorgestern} auf dem Ständer?
+B: {meine, sorry|ups, meine|das bin ich}
+B: {häng ich heute Abend ab|mach ich gleich weg}
+
+# paket für Paul
+Lena: Paul, für dich ist ein Paket gekommen, steht im Flur
+Paul: {danke!|oh, endlich|das sind die Schuhe}
+
+# paket für Lena
+Paul: Lena, dein Paket steht im Flur. {Ganz schön schwer|Schon das dritte diese Woche 👀}
+Lena: {danke dir|das sind Bücher|sag nichts}
+
+# lärm
+A: Hört ihr das auch? Die über uns {bohren schon wieder|stellen wieder Möbel um|feiern}
+B: {seit einer Stunde|ja 🙄|ich hab Kopfhörer auf}
+
+# wlan, der alte Router @ until=2025-02-01
+A: {WLAN ist schon wieder weg|Internet spinnt wieder|das WLAN hängt mal wieder}
+B: {Router aus- und wieder einstecken|ich starte den Router neu|hab ihn gerade neu gestartet}
+? A: {geht wieder|jetzt läuft es|danke, geht}
+
+# wlan, der neue Router @ from=2025-02-10 weight=0.3
+Paul: {Seit dem neuen Router ruckelt nichts mehr|Videocall ohne Abbruch, ich bin begeistert}
+D: {wurde auch Zeit|Lena sei Dank}
+
+# wer ist da @ weight=2 hours=12-19 often
+A: Wer ist heute Abend zu Hause?
+B: {ich|ich nicht, bin beim Sport|bin ab neun da}
+? D: {ich bin da|bin bis spät im Büro|ich bin gegen acht da}
+
+# besuch
+A: Am Wochenende kommt Besuch aus {stadt}, ist das ok für euch?
+B: {klar|na sicher|kein Problem}
+? D: {klar, ich bin eh kaum da|gern}
+
+# heizung @ months=10,11,12,1,2,3
+A: Ist bei euch die Heizung auch {kalt|nur lauwarm}?
+B: {bei mir geht sie|ja, im Bad auch|hab sie gerade entlüftet, probier nochmal}
+
+# kühlschrank
+A: Im Kühlschrank steht {ein Topf|eine Dose|irgendwas in Alufolie} seit {einer Woche|zehn Tagen}. Wem gehört das?
+B: {mir, ich kümmere mich|oh. Meins. Nicht aufmachen|ich wars nicht}
+
+# suchen
+A: Hat jemand {ding} gesehen?
+B: {steht in meinem Zimmer, hol ich|im Keller glaub ich|hinter der Tür im Flur}
+
+# putzplan @ days=Mon,Tue
+A: Erinnerung Putzplan: diese Woche {Lena Bad, Paul Küche, Deniz Flur|Paul Bad, Deniz Küche, Lena Flur|Lena Küche, Paul Flur, Deniz Bad}
+? B: {jaja|schon gesehen|mach ich am Samstag}
+
+# spülmaschine
+A: Spülmaschine ist fertig, kann jemand ausräumen? Ich muss los
+B: {mach ich|bin gleich da|ok}
+
+# verreist
+A: Bin von {Donnerstag|Freitag} bis {Sonntag|Montag} in {stadt}. {Gießt jemand meine Pflanzen?|Bitte Post reinholen 🙏}
+B: {mach ich|klar|wird erledigt}
+
+# wg-kasse
+A: Hab {Putzmittel|Spülmaschinentabs|Klopapier und Küchenrolle|neue Glühbirnen} gekauft, macht {betrag} €. Nehm ich aus der WG-Kasse
+B: {👍|danke|passt}
+
+# bad @ hours=18-23
+A: Brauche das Bad {morgen früh um halb sieben|morgen um sieben|morgen ganz früh}, {hab einen frühen Termin|muss zum Zug}
+B: {ok|kein Ding|ich dusche dann danach}
+
+# abend zusammen
+A: {Filmabend|Tatort|Spieleabend} am {wochentag}?
+B: {ja!|bin dabei|kann erst ab neun}
+? D: {dabei|ich bring Chips mit|diesmal ohne mich}
+
+# schlüssel
+A: Hat jemand meinen {Schlüssel|Regenschirm|Schal} gesehen?
+B: {liegt auf dem Küchentisch|hängt am Haken|nein, sorry}
+
+# aushang
+A: Aushang im Treppenhaus: am {wochentag} {kommt der Schornsteinfeger|werden die Zähler abgelesen|wird das Wasser für zwei Stunden abgestellt}
+B: {ich bin an dem Tag zu Hause|ok, danke für die Info|gut zu wissen}
+
+# balkon @ months=4,5,6,7,8,9
+A: Die {Tomaten|Kräuter|Geranien} auf dem Balkon {sehen traurig aus|brauchen Wasser|haben Blattläuse}
+B: {ich gieße heute Abend|oh nein|ich schau sie mir an}
+
+# reste
+Paul: Es ist noch {meal} von gestern da, bedient euch
+Lena: {lecker, danke|nehm ich mit ins Büro}
+
+# bahn @ hours=16-21
+Lena: {Zug hat 40 Minuten Verspätung|S-Bahn fällt aus|stehe seit einer halben Stunde am Ostkreuz}, {esst ohne mich|komme später}
+Paul: {die Bahn mal wieder|oh nein|wir heben dir was auf}
+
+# laufen
+Paul: {war laufen, bin tot|zehn Kilometer heute, ich spüre jeden}
+Lena: {Respekt|ich bin stolz auf dich}
+
+# knie
+Paul: mein Knie meldet sich wieder
+Lena: {gute Besserung|leg es hoch}
+
+# spät @ days=Mon,Tue,Wed,Thu,Fri hours=16-20 here
+D: {komme heute später, Büro|bin noch im Büro, wartet nicht mit dem Essen|Meeting zieht sich}
+A: {ok|alles klar|schade}
+
+# markt @ days=Thu,Fri
+A: {Samstag Wochenmarkt?|Wer kommt mit zum Markt am Samstag?}
+B: {ja, ich brauche eh Gemüse|bin dabei|ich schlafe aus}
+
+# besprechung
+A: Können wir {am Sonntag|diese Woche|bald} mal kurz über {den Putzplan|die WG-Kasse|den Keller|den Kühlschrank} reden?
+B: {ja, bitte|von mir aus gern|ok}
+? D: {passt|bin dabei}
+
+# leihen @ here
+D: Kann ich mir {ding} leihen?
+A: {klar, steht im Flur|nimm ruhig|liegt im Keller}
+
+# krach
+A: {Sorry für den Krach gestern|War ich gestern zu laut?} {Ich hatte Besuch|Ich hab umgeräumt}
+B: {hab nichts gehört|alles gut|ein bisschen, aber ok}
+
+# post
+A: {Deniz, Post für dich liegt auf der Kommode|Deniz, da ist ein Brief vom Finanzamt für dich|Deniz, ein Brief von der Krankenkasse liegt im Flur}
+D: {danke!|oh je|danke, hole ich gleich}
+
+# fenster @ months=4,5,9,10
+A: {Fensterputzen steht an, wann passt es euch?|Wir wollten noch Fenster putzen}
+B: {Samstag Vormittag?|nächste Woche bitte|ich backe lieber den Kuchen}
+
+# fahrradkeller
+A: Im Fahrradkeller {steht ein fremdes Rad vor unseren|ist das Licht kaputt|hat jemand den Kinderwagen quer gestellt}
+B: {ich sag der Hausverwaltung Bescheid|schon wieder|hab ich auch gesehen}
+
+# gute nacht @ hours=21-23
+A: {Kann jemand die Musik leiser machen?|Bitte Türen leise zumachen, ich muss früh raus}
+B: {sorry!|schon aus|klar}
+
+== Sonntagskicker (group)
+
+# zusagen @ days=Thu,Fri weight=4 often
+Karim: {Wer ist Sonntag dabei?|Sonntag wie immer. Wer kommt?|Zusagen für Sonntag bitte}
+A: {dabei|bin da|ich}
+B: {ich auch|+1|komme}
+? D: {dabei|bin da|diesmal nicht, sorry}
+? C: {ich muss leider passen|weiß ich Samstag|komme etwas später}
+
+# danach @ days=Sun hours=13-20 weight=3 often
+A: {gutes Spiel heute|das war knapp heute|meine Beine sind Pudding|ich spüre meine Waden nicht mehr}
+B: {dein Tor war Zufall|nächstes Mal gewinnen wir|wer hat eigentlich gezählt?}
+? C: {bis nächste Woche|😂|Revanche am Sonntag}
+
+# mitbringen @ days=Fri,Sat often
+Karim: Wer bringt {die Leibchen|die Pumpe|Wasser|die Hütchen} mit?
+A: {ich|hab ich im Auto|kann ich machen}
+
+# platzmiete @ days=Thu,Fri,Sat
+Karim: {Bitte die 6 € passend mitbringen|Platzmiete nicht vergessen, 6 € pro Person|Wer mir noch Platzmiete schuldet: bitte Sonntag mitbringen}
+A: {ja|hab ich|👍}
+
+# verletzt @ days=Wed,Thu,Fri,Sat
+A: {hab mir den Knöchel verdreht|Zerrung im Oberschenkel|bin erkältet|Rücken macht nicht mit}, {bin Sonntag raus|pausiere diese Woche|setze einmal aus}
+B: {gute Besserung|kurier dich aus|oh nein}
+
+# zu spät @ days=Sun hours=9-11
+A: {komme zehn Minuten später|S-Bahn steht, fangt ohne mich an|bin gleich da}
+Karim: {ok|wir wärmen uns schon auf|beeil dich}
+
+# bundesliga @ days=Sat,Sun,Mon
+A: {habt ihr das Spiel gestern gesehen?|Union hat schon wieder verloren|Hertha, ich sag nichts mehr}
+B: {peinlich|ich will nicht drüber reden|der Schiri war blind}
+? C: {nächste Saison wird alles besser|haha}
+
+# gast @ days=Thu,Fri,Sat
+A: {Kann ich Sonntag einen Kollegen mitbringen?|Mein Cousin ist zu Besuch, darf er mitspielen?}
+Karim: {klar, je mehr desto besser|ja, sag ihm 6 €}
+
+# bier @ days=Sat,Sun
+A: {Danach noch ein Bier im Vereinsheim?|Wer kommt danach mit zum Imbiss?}
+B: {immer|kurz|muss direkt weg}
+
+# wetter @ days=Sat
+A: {Soll morgen regnen|Ganz schön kalt morgen|Morgen wird es heiß}
+Karim: {wir spielen bei jedem Wetter|gespielt wird trotzdem|egal, wir spielen}
+
+# leibchen @ days=Sun hours=13-21
+Karim: Wer wäscht diese Woche die Leibchen?
+A: {ich nehm sie mit|ok, ich|bin dran}
+
+# Sven, Schuhe @ weight=0.4
+Sven: hab neue Schuhe, jetzt wird es ernst
+A: {die Schuhe machen es auch nicht|😂}
+
+# Sven, Neffe @ weight=0.4
+Sven: mein Neffe sagt, ich spiele wie ein Kühlschrank
+A: {der Neffe hat recht|😂 kluges Kind}
+
+# Paul @ days=Thu,Fri,Sat weight=0.5
+Paul: {Knie hält, bin Sonntag dabei|bin diesen Sonntag wieder am Start}
+Karim: {sehr gut|endlich|dann sind wir genug}
+
+# tor @ days=Mon,Tue
+A: {Wer hat eigentlich das Tor am Sonntag wieder aufgebaut?|Das Netz am hinteren Tor ist gerissen}
+Karim: {ich sag dem Platzwart Bescheid|kümmere mich|danke fürs Melden}
+
+# foto @ days=Sun,Mon
+A: {Hat jemand das Mannschaftsfoto?|Wer hat die Fotos von Sonntag?}
+B: {schick ich gleich|sind auf meinem alten Handy|ich such sie raus}
+
+== Maya Lindqvist
+
+# coffee @ here weight=2 often
+O: {coffee|lunch|quick walk} {tomorrow|later this week|on friday}?
+D: {yes please|can do after 5|only if there's cake}
+? O: {the usual place|that café on Reichenberger|I'll pick somewhere}
+
+# day @ weight=2 hours=16-22 often
+O: how was {work|the meeting|your day}
+D: {long|fine. boring. fine|don't ask}
+? O: {same|mine was a circus|at least it's almost friday}
+
+# tired
+O: {I'm so tired|I slept four hours|I need a holiday}
+D: {go to bed|same|coffee?}
+
+# alive
+D: {are you alive|you went quiet|did you survive this week}
+O: {barely|yes sorry, deadline|ask me tomorrow}
+
+# series
+O: {watching anything good?|I need a new series}
+D: {that detective thing everyone talks about|rewatching old stuff|nothing, send help}
+? O: {I'll give it two episodes|you have terrible taste but ok}
+
+# rant
+O: my {boss|client|landlord} is {driving me up the wall|being weird again|ignoring my emails}
+D: {what now|again??|tell me everything}
+O: {long story. tomorrow|I'll rant in person}
+
+# cold weather @ months=11,12,1,2,3
+D: {it's so cold|it's dark at four. FOUR}
+O: {berlin|I'm not leaving the house}
+
+# rain
+D: it's raining again
+O: {berlin|welcome to my life|I just bought my third umbrella this year}
+
+# heat @ months=6,7,8
+D: it's 30 degrees in my room
+O: {come to the lake|I'm living in front of the fan}
+
+# bakery @ here
+O: {found a great bakery near me|the ice cream place on my corner reopened|there's a new bookshop on Oranienstraße}
+D: {take me|we're going|say when}
+
+# climbing @ from=2024-06-22 here weight=2 often
+O: {climbing this week?|are we climbing or are we cowards|same time this week?}
+D: {yes|my fingers say no, my heart says yes|only if we do the easy ones first}
+
+# after climbing @ from=2024-06-22
+D: {my arms are noodles|I can't lift my coffee|new blister, very proud}
+O: {that's how it starts|you're hooked|tape it and stop whining}
+
+# favour
+O: {can I borrow your drill|do you have a spare charger|can I borrow your big pot}
+D: {sure|yes, come by|if I get it back this time}
+
+# her plants
+O: can you water my plants next week
+D: {sure|if they survive me}
+
+# gift
+O: what do I get {my dad|my sister|a colleague} for {a birthday|a housewarming}
+D: {a cookbook|socks. always socks|something to eat}
+
+# cooked
+D: {I cooked for once|made way too much soup}
+O: {proud of you|bring me some}
+
+# rice
+D: burned the rice again
+O: {how do you burn rice|again??}
+
+# weekend plans @ days=Wed,Thu,Fri here
+O: {are you going to the thing on friday|coming to Jo's on saturday|flea market at the weekend?}
+D: {maybe|if I wake up|yes, pick me up}
+
+# transport
+O: {I'm on the U8 and someone is playing the accordion|the M41 is late again|I cycled into a headwind the whole way}
+D: {classic|stay strong|pics or it didn't happen}
+
+# thought @ hours=21-23
+D: random thought. {do fish get bored|why is it called a pineapple|who decided on seven days in a week}
+O: {go to sleep|I'm trying to sleep|look it up}
+
+# hobby
+O: {I started running again|I signed up for a pottery class|I bought a sewing machine}
+D: {who are you|respect|for how long this time}
+
+# owe
+O: I owe you {a coffee|lunch|a beer}, remind me
+D: {noted|with interest|I never forget}
+
+# gossip
+O: {guess who I just saw|you won't believe who texted me}
+D: {who|tell me|no}
+O: {later. it's a long one|in person, it's too good}
+
+# news
+D: {did you see the news about the rent cap|the S-Bahn strike is on again|they're closing the pool for renovations}
+O: {of course they are|this city|I saw. ugh}
+
+# morning @ hours=8-10 often
+O: {good morning|morning!}
+D: {morning|is it though|🙃}
+
+# dinner @ hours=16-20 here
+O: {I'm cooking tonight, come over|I have too much lasagne, help}
+D: {on my way|can't tonight, tomorrow?|say no more}
+
+# name of
+D: {what was the name of that film you mentioned|what was that podcast called}
+O: {I'll find it|no idea what you mean|the one with the lighthouse?}
+
+# her bike
+O: {my bike has a flat again|my chain fell off on Skalitzer|I need a new saddle}
+D: {the shop on Mehringdamm is quick|I can fix that|walk like the rest of us}
+
+# feedback
+O: three rounds of feedback and they want the first version
+D: {classic|every time}
+
+# presenting
+O: {presenting tomorrow, send luck|big workshop tomorrow, I'm nervous}
+D: {you'll be great|luck sent}
+
+# call @ often
+O: {call you later?|can I call you}
+D: {after 8|give me ten minutes|yes}
+
+# sick
+D: {I have a cold|I think I'm getting sick}
+O: {tea and bed|ginger. lots|you say that every week}
+
+# sunday @ days=Thu,Fri,Sat
+O: {sunday plans?|doing anything at the weekend}
+D: {football, then nothing|laundry and regret|open to suggestions}
+
+# music
+O: {listen to this|there's a new album from that band you like|this song has been in my head all day}
+D: {on it|ok that's good|you and your sad songs}
+
+# winter @ months=11,12,1,2,3
+O: {I miss summer|is it spring yet|I want to go swimming}
+D: {two more months|the lake is waiting|same}
+
+# summer @ months=5,6,7,8 here
+O: {lake on saturday?|ice cream?|park?}
+D: {yes|obviously|give me an hour}
+
+# packing @ from=2025-08-14
+O: {packing is hell|how do I own this many mugs|sold the sofa!}
+D: {I can take mugs|don't sell the plant, it's mine now|I'll help at the weekend}
+
+# flat
+O: {my neighbour is practising the trumpet again|the heating in my building is broken|they're putting up scaffolding outside my window}
+D: {move in with us|poor you|earplugs}
+
+# photo
+O: {look at this dog I met|look at this sunset from my window}
+D: {I love him|send more|frame it}
+
+# sleep @ hours=22-23
+O: {why am I awake|can't sleep}
+D: {put the phone down|same|count sheep. or routes}
+
+== Tomás Rivera
+
+# lunch @ days=Mon,Tue,Wed,Thu,Fri hours=11-13 here weight=3 often
+O: {lunch?|food?|falafel?}
+D: {12:30|give me ten|already ate, sorry}
+
+# where @ days=Mon,Tue,Wed,Thu,Fri hours=8-10 weight=2 often
+O: {are you in today|office or home today}
+D: {in from ten|home, the plumber is coming|office}
+
+# Ingrid @ days=Mon,Tue,Wed,Thu,Fri
+O: {did you see Ingrid's comment|Ingrid wants changes again}
+D: {reading it now|I saw. it's fair|which one}
+
+# pushed @ days=Mon,Tue,Wed,Thu,Fri often
+D: {the screens are in the folder|pushed the new flows|updated the prototype}
+O: {looking|nice, will check after lunch|🙌}
+
+# broken @ days=Mon,Tue,Wed,Thu,Fri
+O: {the build is broken again|staging is down|the test accounts expired}
+D: {not me|I'll ping the devs|again?}
+
+# office @ days=Mon,Tue,Wed,Thu,Fri
+O: {coffee machine is dead|someone took the last oat milk|the printer is jammed}
+D: {tragedy|this office|I saw nothing}
+
+# cover @ days=Mon,Tue,Wed,Thu
+O: {can you cover the standup tomorrow|can you take notes at the review}
+D: {yes|only if you bring coffee|ok}
+
+# where is @ days=Mon,Tue,Wed,Thu,Fri
+D: {do you have the research deck|where are the interview notes}
+O: {shared drive, Heron folder|sending|in the research channel}
+
+# call @ days=Mon,Tue,Wed,Thu,Fri
+O: {the client call went ok|long call, short result|that meeting could have been an email}
+D: {good|ha|always}
+
+# drinks @ days=Wed,Thu,Fri hours=15-19 here
+O: {drinks after work?|beer on the way home?}
+D: {one|yes|not today}
+
+# kids @ days=Mon,Tue,Wed,Thu,Fri hours=8-10
+O: {my kid has a fever, working from home|school strike, I'm home with the kids}
+D: {hope it passes quickly|good luck}
+
+# decided @ days=Mon,Tue,Wed,Thu,Fri
+O: {remind me what we agreed on the icons|what did we decide about the empty state}
+D: {we said keep it simple|I wrote it in the notes|ask me after lunch}
+
+# late @ days=Mon,Tue,Wed,Thu,Fri hours=8-10 here
+D: {running five minutes late|train is stuck, start without me}
+O: {ok|we'll wait|noted}
+
+# admin @ days=Thu,Fri
+O: {have you done your timesheet|expenses are due friday}
+D: {no|doing it now|thanks for the reminder, I hate it}
+
+# praise @ days=Mon,Tue,Wed,Thu,Fri
+O: {nice work on the flows|Ingrid liked your screens|the devs said your specs were clear, that never happens}
+D: {thanks|she said that?|frame it}
+
+# monday @ days=Mon hours=8-12
+O: {how was the weekend|good weekend?}
+D: {football and sleep. yours?|too short. yours?|quiet. yours?}
+O: {kids' birthday party. I'm broken|family visit. I need a weekend from the weekend|same}
+
+# changes
+O: {a new intern starts monday|we're getting new chairs|they're moving us to the third floor}
+D: {finally|why|interesting}
+
+# room @ days=Mon,Tue,Wed,Thu,Fri
+D: did you book the room for the review
+O: {yes|booked|doing it now}
+
+# deadline @ days=Mon,Tue,Wed,Thu
+O: {slides by tomorrow?|can you send the screens tonight}
+D: {you'll have them by nine|tomorrow morning, promise|sent}
+
+# finance @ days=Mon,Tue,Wed,Thu,Fri
+O: {I'm stuck in a finance meeting|finance wants every receipt}
+D: {courage|of course they do}
+
+# coffee @ days=Mon,Tue,Wed,Thu,Fri hours=9-16 here often
+D: {coffee?|going down for coffee, want one}
+O: {flat white, thanks|yes, two minutes|just had one}
+
+# standup @ days=Mon,Tue,Wed,Thu,Fri hours=8-10
+O: {standup moved to half past|no standup today, half the team is out}
+D: {ok|good, I'm not awake yet}
+
+# friday @ days=Fri hours=14-18
+O: {is it weekend yet|I'm leaving at four, don't tell anyone}
+D: {almost|your secret is safe|take me with you}
+
+# feedback @ days=Mon,Tue,Wed,Thu,Fri
+D: {can you look at the basket screen before I send it|second pair of eyes on the error states?}
+O: {send it over|after this call|yes, now}
+
+== Elif
+
+# ne yapıyorsun @ weight=2 often
+O: abi ne yapıyorsun
+D: {işteyim|yemek yapıyorum|hiç, yatıyorum}
+? O: {tamam, sonra ararım|ben de sıkıldım|iyi iyi}
+
+# annem
+O: {annem seni soruyor|annem aramadın diye trip atıyor}
+D: {akşam ararım|dün konuştuk ya}
+
+# babam selam
+O: babam selam söylüyor
+D: {ben de selam söylüyorum|öp ellerinden}
+
+# hava, yaz @ months=5,6,7,8,9
+D: {orada hava nasıl|İzmir sıcak mı}
+O: {30 derece, eriyoruz|çok sıcak, denize girdim|rüzgar var ama güzel}
+
+# hava, kış @ months=11,12,1,2,3
+D: orada hava nasıl
+O: {yağmur yağıyor|soğuk sayılır, 12 derece|rüzgar var ama güneşli}
+
+# Fıstık @ weight=2 often
+O: {Fıstık bugün terliğimi yedi|Fıstık komşunun kedisini kovaladı|Fıstık kanepeyi kemirmiş|Fıstık yine çöpü devirdi}
+D: {o köpek bir gün evi de yiyecek|foto at|helal Fıstık'a}
+
+# veteriner
+O: Fıstık'ı veterinere götürdüm, aşı günüydü
+D: {ağladı mı|geçmiş olsun Fıstık'a}
+
+# sınavlar bitti @ months=1,6
+O: sınavlar bitti sonunda
+D: {oh be|tebrikler, şimdi dinlen}
+
+# okul @ months=10,11,12,3,4,5
+O: {yarın sunumum var|hoca yine ödev verdi|haftaya vizeler başlıyor}
+D: {kolay gelsin|başarırsın|çalış o zaman}
+
+# direksiyon dersi @ from=2024-09-01 until=2025-01-20
+O: {bugün direksiyon dersi vardı|direksiyon hocası bugün yine bağırdı}
+D: {nasıl geçti|ne yaptın yine}
+? O: {fena değil|sorma|idare eder}
+
+# yarın direksiyon @ from=2024-09-01 until=2025-01-20
+O: yarın direksiyon dersim var
+D: {sakin ol yeter|aynalara bak}
+
+# Doblo @ from=2025-01-25
+O: {bugün Doblo'yla markete gittim|otoparka tek seferde park ettim, alkış}
+D: {aferin|yavaş git}
+
+# Doblo stop etti @ from=2025-01-25
+O: Doblo yine stop etti
+D: {o araba müze eseri|debriyajı yavaş bırak}
+
+# yemek
+O: {canım tatlı çekti|annem yine dolma yapmış|annem börek açtı}
+D: {kıskandım|ben burada makarna yiyorum}
+
+# dizi
+D: dizinin yeni bölümü çıkmış
+O: {izledim bile|söyleme, izlemedim|akşam izlerim}
+
+# borç
+O: {bana biraz borç atar mısın|ay sonu geldi abi}
+D: {ne kadar|yine mi|akşam atarım}
+
+# akrabalar
+O: {teyzem geldi, herkes sana selam söylüyor|kuzenler burada, sen eksiksin}
+D: {herkese selam|özledim sizi}
+
+# ekran
+O: telefonumun ekranı kırıldı
+D: {yine mi|kılıf al artık}
+
+# Berlin
+O: {Berlin'e ne zaman geleyim|beni ne zaman davet ediyorsun}
+D: {vize al gel|odam küçük ama sığarız}
+
+# annemin dizi @ from=2025-06-10
+D: {annemin dizi nasıl|annem nasıl}
+O: {iyi iyi|aynı, şikayet ediyor ama iyi|bugün yürüyüşe çıktı}
+
+# iş
+O: {görüşmeye çağırdılar|staj başvurusu yaptım}
+D: {hayırlısı|nerede}
+? O: {haber veririm|bir ajans, Alsancak'ta}
+
+# günaydın @ hours=9-11 often
+O: günaydın abi
+D: {günaydın|sana da|erken kalkmışsın}
+
+# gece @ hours=22-24
+O: {gece gece ne yapıyorsun|uyumadın mı}
+D: {uyuyamadım|iş vardı|sen niye ayaktasın}
+
+# kargo
+D: {kargon geldi mi|gönderdiğim kitap ulaştı mı}
+O: {geldi, çok teşekkürler|daha gelmedi|gümrükte takılmış}
+
+# balık
+O: babam yine balığa gitti
+D: {tutabildi mi|akşama balık var demek}
+
+# maç
+O: Göztepe yine berabere kaldı
+D: {hiç şaşırmadım|bu sezon da böyle gider}
+
+# hasta
+O: {başım ağrıyor|grip oldum galiba}
+D: {geçmiş olsun|su iç, yat}
+
+# para
+D: {para lazım mı|bir şeye ihtiyacın var mı}
+O: {yok abi sağ ol|idare ediyorum}
+
+# kafe
+O: {yeni bir kafe keşfettim|Kordon'da yürüyüş yaptık bugün}
+D: {beni de götür gelince|güzel}
+
+# bayram @ until=2025-05-20
+O: {bayramda geliyor musun|bayram planın ne}
+D: {iznim yok maalesef|bakacağım|bu sefer zor}
+
+# teşekkürler
+O: Almancada teşekkürler nasıl denir
+D: {danke|danke schön, kibar olacaksan}
+
+# Almanca
+O: Almanca öğret bana
+D: {önce Türkçeni düzelt|kursa yazıl}
+
+# sıkıldım
+O: {çok sıkıldım|bugün hiçbir şey yapmadım}
+D: {kitap oku|Fıstık'ı gezdir|çık yürü biraz}
+
+# arkadaşlar
+O: {kızlarla Alsancak'a çıkıyoruz|akşam arkadaşlar bize geliyor}
+D: {iyi eğlenceler|geç kalma|annemi kızdırma}
+
+# özledim
+O: {seni özledik abi|ev sensiz sessiz}
+D: {ben de sizi|yakında görüşürüz inşallah}
+
+== Anne
+
+# günaydın @ weight=3 hours=7-10 often
+O: günaydın oğlum
+D: {günaydın anne|günaydın annecim}
+
+# günaydın, kahvaltı @ hours=7-10 often
+O: günaydın oğlum, kahvaltı ettin mi
+D: {günaydın anne, ettim|ettim ettim, merak etme}
+
+# günaydın, hava @ hours=7-10 often
+O: günaydın, bugün hava nasıl orada
+D: {soğuk ama güneşli|yağmurlu|gri, her zamanki gibi}
+
+# yemek @ weight=2 hours=12-21 often
+O: yemek yedin mi
+D: {yedim anne|yedim, merak etme|az önce}
+? O: {afiyet olsun|sebze de ye}
+
+# akşam yemeği @ hours=19-22
+O: akşam ne yedin
+D: {makarna|yine makarna}
+O: {makarna yemek değil demiştim|sebze ye biraz}
+
+# baban
+O: {baban selam söylüyor|baban seni soruyor}
+D: {ben de selam söylüyorum|akşam arayacağım}
+
+# pazar
+O: bugün pazara gittim
+D: {ne aldın|iyi yapmışsın}
+? O: {domates çok pahalı olmuş|her şey ateş pahası}
+
+# komşular
+O: bugün komşular geldi
+D: {ne güzel|çay içtiniz mi}
+? O: herkes seni soruyor
+
+# teyze
+O: bugün teyzenle konuştum
+D: {nasılmış|selam söyle}
+? O: {selamı var|iyi, seni soruyor}
+
+# üşütme @ months=10,11,12,1,2,3
+O: {üşütme sakın|sıkı giyin|ince giyinme}
+D: {tamam anne|merak etme|sıkı giyiniyorum}
+
+# aramadın
+O: {ne zaman arayacaksın|bu hafta hiç aramadın}
+D: {akşam ararım|işler yoğundu, pazar ararım}
+
+# tarif
+D: {anne tarhana nasıl yapılıyordu|anne biber dolmasının içine ne koyuyordun}
+O: {ararsan anlatırım|yazıyla olmaz, ara}
+
+# pilav
+D: pilav neden lapa oluyor
+O: {suyu fazla koyuyorsun|pirinci yıkamıyorsun değil mi}
+
+# Elif araba kullanıyor @ from=2025-01-25
+O: {Elif bugün beni pazara götürdü|Elif'le çarşıya çıktık, araba onda}
+D: {ne güzel|araba kullanmayı öğrendi sonunda}
+
+# fizik tedavi günü @ from=2025-06-06 days=Tue,Thu hours=12-22
+O: bugün fizik tedavi vardı, {yoruldum|iyi geldi|hoca yeni hareket verdi}
+D: {geçmiş olsun|doktorun dediğini yap|dinlen biraz}
+
+# diz iyi @ from=2025-06-06
+O: {dizim bugün daha iyi|kremi sürüyorum her akşam, iyi geliyor}
+D: {çok sevindim|aferin, devam}
+
+# diz ağrıyor @ from=2025-06-06
+O: merdivenden inerken dizim yine ağrıdı
+D: {yorma kendini|asansörü kullan anne}
+
+# tansiyon
+O: tansiyonum biraz yüksek çıktı
+D: {tuzu azalt|ilaçlarını unutma|doktora söyle}
+
+# tahlil
+O: {tahlillerim temiz çıktı|doktor her şey yolunda dedi}
+D: {çok şükür|oh, sevindim}
+
+# geliyor musun @ until=2025-05-20
+O: {bayramda gelecek misin|yazın geliyorsun değil mi}
+D: {inşallah|bakıyorum biletlere|gelmeye çalışacağım}
+
+# kargo
+O: {sana zeytinyağı göndereyim mi|reçel yaptım, göndereyim mi}
+D: {gönder tabii|kargo çok pahalı anne|gelince alırım}
+
+# ev işi
+O: {çamaşırlarını yıkıyor musun|evi temizliyor musun}
+D: {evet anne|anne lütfen|her şey tertemiz}
+
+# balık
+O: baban yine balığa gitti
+D: {tutmuş mu bir şey|akşama balık var o zaman}
+
+# bahçe @ months=3,4,5,6
+O: baban bahçeye domates dikti
+D: {eline sağlık|yazın yeriz}
+
+# düğün
+O: {kuzenin nişanlanmış|komşunun kızı evleniyor}
+D: {hayırlı olsun|sıra bana mı geldi diyeceksin}
+? O: {yok bir şey demedim|ben bir şey demiyorum ama}
+
+# rüya
+O: {rüyamda seni gördüm|bugün aklıma düştün}
+D: {hayırdır inşallah|ben de sizi özledim}
+
+# telefon sesi
+O: telefonun sesi gelmiyor yine
+D: {Elif'e sor, baksın|yandaki tuşa bas anne}
+
+# resim
+O: bu WhatsApp'ta resim nasıl gönderiliyor
+D: {ataç işaretine bas|Elif göstersin sana}
+
+# haberler
+O: {haberlerde Berlin'i gösterdi|orada fırtına varmış}
+D: {burada bir şey yok anne|iyiyim, merak etme}
+
+# nasılsınız @ often
+D: {anne iyi misin|nasılsınız}
+O: {iyiyiz çok şükür|baban biraz nezle|iyiyiz, sen nasılsın}
+
+# iyi geceler @ weight=2 hours=21-22 often
+O: {iyi geceler oğlum|Allah rahatlık versin}
+D: {iyi geceler anne|sana da}
+
+# ihtiyaç
+O: bir şeye ihtiyacın var mı
+D: {yok anne, her şey yolunda|yok, sağ ol}
+
+# çorba @ from=2025-02-10
+O: mercimek çorbası yaptın mı yine
+D: {yaptım, güzel oldu|bu hafta yapacağım}
+
+# hafta sonu @ days=Thu,Fri,Sat
+O: {hafta sonu ne yapıyorsun|pazar günü ne yapacaksın}
+D: {maç var|arkadaşlarla buluşacağım|dinleneceğim}
+
+# iş
+O: {işler nasıl|patronun iyi mi}
+D: {yoğun ama iyi|fena değil}
+
+# dua
+O: {Allah'a emanet ol|dualarım seninle}
+D: {sağ ol anne|siz de}
+
+# Fıstık
+O: {Elif'in köpeği yine halıyı kirletti|bu köpek evi başımıza yıkacak}
+D: {Fıstık'a kızma|Elif temizlesin}
+
+# çay
+O: {çay demledim, keşke burada olsan|börek yaptım, kokusu sana gelsin}
+D: {keşke|canım çekti şimdi}

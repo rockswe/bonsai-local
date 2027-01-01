@@ -1,0 +1,469 @@
+{
+ "adapter": "sft-loogle-a-epoch-3-lora-f16.gguf",
+ "model": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+ "context": 49152,
+ "max_turns": 12,
+ "minutes": 15.0,
+ "paced": true,
+ "cooling": {
+  "max_temp": 75,
+  "max_fan_rpm": 3000,
+  "max_hold_seconds": 180,
+  "burst_seconds": 1.0,
+  "rest": 2.0
+ },
+ "docker": "engine 29.9.3, kernel 7.0.14-linuxkit, Docker Desktop",
+ "image": "pocket-box:ffdcbcb1b831",
+ "rows": [
+  {
+   "idx": 1728,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 1.0,
+   "answer": "The correct answer is B",
+   "gold": "B",
+   "stop": "answered",
+   "error": null,
+   "turns": 3,
+   "sub_calls": 1,
+   "blocks_run": 3,
+   "seconds": 465.8,
+   "rested_seconds": 309.0,
+   "heat_holds": 0,
+   "hottest_c": 73.8,
+   "tokens": {
+    "root_in": 6908,
+    "root_out": 3188,
+    "sub_in": 860,
+    "sub_out": 201,
+    "read": 5140,
+    "largest_prompt": 4272
+   },
+   "power": {
+    "system_watts": 21.14,
+    "energy_j": 9857.4,
+    "fan_rpm_max": 2533,
+    "cpu_temp_max": 70.2
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 5,
+    "sub_calls": 2,
+    "seconds": 279.3162496560001,
+    "answer": "The correct answer is B"
+   }
+  },
+  {
+   "idx": 1420,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 0.0,
+   "answer": null,
+   "gold": "C",
+   "stop": "turn limit",
+   "error": null,
+   "turns": 12,
+   "sub_calls": 3,
+   "blocks_run": 12,
+   "seconds": 840.2,
+   "rested_seconds": 557.4,
+   "heat_holds": 0,
+   "hottest_c": 73.1,
+   "tokens": {
+    "root_in": 70394,
+    "root_out": 5822,
+    "sub_in": 2007,
+    "sub_out": 910,
+    "read": 10546,
+    "largest_prompt": 10308
+   },
+   "power": {
+    "system_watts": 21.1,
+    "energy_j": 17737.1,
+    "fan_rpm_max": 2532,
+    "cpu_temp_max": 69.4
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 212.40474665399995,
+    "answer": "The correct answer is C"
+   }
+  },
+  {
+   "idx": 845,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 0.0,
+   "answer": null,
+   "gold": "3",
+   "stop": "model error",
+   "error": "/completion failed with HTTP 400: {\"error\":{\"code\":400,\"message\":\"request (26188 tokens) exceeds the available context size (24576 tokens), try increasing it\",\"type\":\"exceed_context_size_error\",\"n_prompt_tokens\":26188,\"n_ctx\":24576}}",
+   "turns": 7,
+   "sub_calls": 6,
+   "blocks_run": 7,
+   "seconds": 872.3,
+   "rested_seconds": 627.6,
+   "heat_holds": 66,
+   "hottest_c": 77.9,
+   "tokens": {
+    "root_in": 58480,
+    "root_out": 3357,
+    "sub_in": 22141,
+    "sub_out": 732,
+    "read": 42834,
+    "largest_prompt": 21152
+   },
+   "power": {
+    "system_watts": 23.97,
+    "energy_j": 20918.8,
+    "fan_rpm_max": 2535,
+    "cpu_temp_max": 76.6
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 12,
+    "sub_calls": 1,
+    "seconds": 1064.9197820250001,
+    "answer": null
+   }
+  },
+  {
+   "idx": 798,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 0.0,
+   "answer": null,
+   "gold": "2",
+   "stop": "time limit",
+   "error": null,
+   "turns": 5,
+   "sub_calls": 3,
+   "blocks_run": 4,
+   "seconds": 941.0,
+   "rested_seconds": 636.4,
+   "heat_holds": 18,
+   "hottest_c": 77.1,
+   "tokens": {
+    "root_in": 27436,
+    "root_out": 8207,
+    "sub_in": 12053,
+    "sub_out": 228,
+    "read": 20566,
+    "largest_prompt": 8980
+   },
+   "power": {
+    "system_watts": 21.99,
+    "energy_j": 20704.5,
+    "fan_rpm_max": 2530,
+    "cpu_temp_max": 73.7
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 5,
+    "sub_calls": 7,
+    "seconds": 116.52047082799999,
+    "answer": "The correct answer is 2"
+   }
+  },
+  {
+   "idx": 782,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 1.0,
+   "answer": "The correct answer is 1",
+   "gold": "1",
+   "stop": "answered",
+   "error": null,
+   "turns": 5,
+   "sub_calls": 7,
+   "blocks_run": 5,
+   "seconds": 734.3,
+   "rested_seconds": 513.6,
+   "heat_holds": 41,
+   "hottest_c": 77.8,
+   "tokens": {
+    "root_in": 15539,
+    "root_out": 3401,
+    "sub_in": 26637,
+    "sub_out": 731,
+    "read": 32270,
+    "largest_prompt": 6100
+   },
+   "power": {
+    "system_watts": 25.15,
+    "energy_j": 18472.2,
+    "fan_rpm_max": 2531,
+    "cpu_temp_max": 73.5
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 12,
+    "sub_calls": 0,
+    "seconds": 754.8561338720001,
+    "answer": null
+   }
+  },
+  {
+   "idx": 1261,
+   "source": "Game",
+   "task": "Rule Understanding",
+   "reward": 0.0,
+   "answer": "The correct answer is A.",
+   "gold": "C",
+   "stop": "answered",
+   "error": null,
+   "turns": 4,
+   "sub_calls": 1,
+   "blocks_run": 4,
+   "seconds": 129.3,
+   "rested_seconds": 85.3,
+   "heat_holds": 1,
+   "hottest_c": 76.0,
+   "tokens": {
+    "root_in": 8110,
+    "root_out": 760,
+    "sub_in": 545,
+    "sub_out": 88,
+    "read": 2927,
+    "largest_prompt": 2853
+   },
+   "power": {
+    "system_watts": 25.13,
+    "energy_j": 3254.2,
+    "fan_rpm_max": 2532,
+    "cpu_temp_max": 72.5
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 68.62753971999996,
+    "answer": "The correct answer is C."
+   }
+  },
+  {
+   "idx": 1110,
+   "source": "Game",
+   "task": "Environment Understanding",
+   "reward": 1.0,
+   "answer": "The correct answer is D.",
+   "gold": "D",
+   "stop": "answered",
+   "error": null,
+   "turns": 6,
+   "sub_calls": 1,
+   "blocks_run": 6,
+   "seconds": 240.4,
+   "rested_seconds": 160.6,
+   "heat_holds": 2,
+   "hottest_c": 75.6,
+   "tokens": {
+    "root_in": 16663,
+    "root_out": 1191,
+    "sub_in": 2051,
+    "sub_out": 380,
+    "read": 5763,
+    "largest_prompt": 4175
+   },
+   "power": {
+    "system_watts": 25.2,
+    "energy_j": 6065.3,
+    "fan_rpm_max": 2532,
+    "cpu_temp_max": 71.9
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 4,
+    "sub_calls": 1,
+    "seconds": 49.92277342299997,
+    "answer": "The correct answer is D."
+   }
+  },
+  {
+   "idx": 1546,
+   "source": "Code",
+   "task": "Call Graph Analysis",
+   "reward": 0.0,
+   "answer": "The correct answer is A",
+   "gold": "D",
+   "stop": "answered",
+   "error": null,
+   "turns": 3,
+   "sub_calls": 1,
+   "blocks_run": 3,
+   "seconds": 466.2,
+   "rested_seconds": 310.1,
+   "heat_holds": 2,
+   "hottest_c": 76.1,
+   "tokens": {
+    "root_in": 7651,
+    "root_out": 3132,
+    "sub_in": 771,
+    "sub_out": 269,
+    "read": 4977,
+    "largest_prompt": 4681
+   },
+   "power": {
+    "system_watts": 23.58,
+    "energy_j": 11000.8,
+    "fan_rpm_max": 2530,
+    "cpu_temp_max": 71.7
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 0.0,
+    "turns": 3,
+    "sub_calls": 1,
+    "seconds": 216.63549991599996,
+    "answer": "The correct answer is A"
+   }
+  },
+  {
+   "idx": 590,
+   "source": "Finance",
+   "task": "Trend Analysis",
+   "reward": 0.0,
+   "answer": null,
+   "gold": "2021-2022",
+   "stop": "time limit",
+   "error": null,
+   "turns": 7,
+   "sub_calls": 4,
+   "blocks_run": 7,
+   "seconds": 912.9,
+   "rested_seconds": 680.1,
+   "heat_holds": 82,
+   "hottest_c": 79.5,
+   "tokens": {
+    "root_in": 23216,
+    "root_out": 2946,
+    "sub_in": 43047,
+    "sub_out": 212,
+    "read": 48412,
+    "largest_prompt": 10763
+   },
+   "power": {
+    "system_watts": 25.55,
+    "energy_j": 23331.6,
+    "fan_rpm_max": 2531,
+    "cpu_temp_max": 75.5
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 11,
+    "sub_calls": 4,
+    "seconds": 331.982780189,
+    "answer": "The correct answer is 2021-2022"
+   }
+  },
+  {
+   "idx": 797,
+   "source": "Finance",
+   "task": "Cross-Company Comparison",
+   "reward": 0.0,
+   "answer": null,
+   "gold": "2",
+   "stop": "time limit",
+   "error": null,
+   "turns": 7,
+   "sub_calls": 6,
+   "blocks_run": 7,
+   "seconds": 913.2,
+   "rested_seconds": 623.7,
+   "heat_holds": 28,
+   "hottest_c": 78.6,
+   "tokens": {
+    "root_in": 25051,
+    "root_out": 6057,
+    "sub_in": 20997,
+    "sub_out": 413,
+    "read": 27748,
+    "largest_prompt": 7210
+   },
+   "power": {
+    "system_watts": 23.07,
+    "energy_j": 21075.4,
+    "fan_rpm_max": 2535,
+    "cpu_temp_max": 75.7
+   },
+   "box": {
+    "id": "_init",
+    "ok": true,
+    "scratch": "/work",
+    "mem_cap_mb": 1382.0,
+    "python": "3.12.16"
+   },
+   "modal": {
+    "reward": 1.0,
+    "turns": 9,
+    "sub_calls": 6,
+    "seconds": 183.38203239299997,
+    "answer": "The correct answer is 2"
+   }
+  }
+ ]
+}

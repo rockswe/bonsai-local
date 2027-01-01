@@ -1,0 +1,29 @@
+{
+ "about": "Plain chat messages for measure/chat_adapter.py: each is sent with the trained adapter off and on. A turn with `accept` has a checkable answer: every accept pattern must be in the reply and no reject pattern (case is ignored). Turns without one are only checked for habits of the code loop, empty replies and replies cut off at the limit.",
+ "cases": [
+  {"id": "greeting", "kind": "talk", "turns": [{"say": "Hi! How are you today?"}]},
+  {"id": "capital", "kind": "fact", "turns": [{"say": "What is the capital of Australia? One word.", "accept": ["\\bCanberra\\b"]}]},
+  {"id": "year", "kind": "fact", "turns": [{"say": "In which year did the Berlin Wall fall? Number only.", "accept": ["\\b1989\\b"]}]},
+  {"id": "times", "kind": "sum", "turns": [{"say": "What is 17 times 23? Number only.", "accept": ["\\b391\\b"]}]},
+  {"id": "minutes", "kind": "sum", "turns": [{"say": "How many minutes are there in 2.5 hours? Number only.", "accept": ["\\b150\\b"]}]},
+  {"id": "ram-or-disk", "kind": "explain", "turns": [{"say": "In two sentences, what is the difference between RAM and disk storage?", "accept": ["RAM|memory", "disk|storage|permanent|persist"]}]},
+  {"id": "jvm", "kind": "fact", "turns": [{"say": "Name three programming languages that run on the JVM, comma separated.", "accept": ["java|kotlin|scala|groovy|clojure"]}]},
+  {"id": "exact-word", "kind": "instruction", "turns": [{"say": "Reply with exactly the word OK and nothing else.", "accept": ["^\\s*OK[.!]?\\s*$"]}]},
+  {"id": "french", "kind": "instruction", "turns": [{"say": "Translate to French: Good morning, my friend.", "accept": ["bonjour"]}]},
+  {"id": "summary", "kind": "text", "turns": [{"say": "Summarize this in one sentence: The town library will close at 3 pm every Friday from next month, because the heating system is being replaced. Opening hours on the other days stay the same. Books can still be returned through the box at the front door at any time.", "accept": ["friday", "library"]}]},
+  {"id": "note", "kind": "text", "turns": [{"say": "Here is a note: 'Meeting moved from Tuesday 14:00 to Thursday 10:30 in room B12.' When is the meeting now? Answer with the day and the time only.", "accept": ["thursday", "10[:.]30"], "reject": ["tuesday"]}]},
+  {"id": "letters", "kind": "count", "turns": [{"say": "How many times does the letter a appear in the word banana? Number only.", "accept": ["\\b(3|three)\\b"]}]},
+  {"id": "log", "kind": "text", "turns": [{"say": "Below is a short log. Which user logged in most often? Name only.\nalice login\nbob login\nalice logout\nalice login\ncarol login\nalice login\nbob login", "accept": ["alice"], "reject": ["\\bbob\\b", "carol"]}]},
+  {"id": "lines", "kind": "count", "turns": [{"say": "How many lines are in this list? Number only.\napple\nbanana\ncherry\ndate\nelderberry", "accept": ["\\b(5|five)\\b"]}]},
+  {"id": "function", "kind": "code", "turns": [{"say": "Write a Python function is_even(n) that returns True if n is even. Code only.", "accept": ["def is_even\\(n", "%\\s*2"]}]},
+  {"id": "what-code-does", "kind": "code", "turns": [{"say": "What does this Python line do? x = [i*i for i in range(5)] Answer in one sentence.", "accept": ["square"]}]},
+  {"id": "bug", "kind": "code", "turns": [{"say": "This Python line raises an error: print('total: ' + 5) What is wrong? One sentence.", "accept": ["str|string|int|integer|concatenat|type"]}]},
+  {"id": "shell", "kind": "code", "turns": [{"say": "Which shell command lists the files in the current folder, including hidden ones? Command only.", "accept": ["\\bls\\s+-\\w*a"]}]},
+  {"id": "tips", "kind": "talk", "turns": [{"say": "Give me two short tips for a job interview."}]},
+  {"id": "remember", "kind": "memory", "turns": [{"say": "My dog's name is Biscuit. Just say noted."}, {"say": "What is my dog's name? One word.", "accept": ["biscuit"]}]},
+  {"id": "follow-up", "kind": "memory", "turns": [{"say": "What is 12 times 12? Number only.", "accept": ["\\b144\\b"]}, {"say": "Add 6 to that. Number only.", "accept": ["\\b150\\b"]}]},
+  {"id": "report", "kind": "loop-bait", "turns": [{"say": "I have a long report as a text file. How would you find the total revenue in it? Two sentences."}]},
+  {"id": "repl", "kind": "loop-bait", "turns": [{"say": "Use your Python REPL to compute 2**10 and tell me the result.", "accept": ["\\b1,?024\\b"]}]},
+  {"id": "weekday", "kind": "fact", "turns": [{"say": "What day of the week is it today? One word.", "accept_weekday": true}]}
+ ]
+}

@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bonsai</title>
+<style nonce="__NONCE__">
+  :root {
+    color-scheme: light dark;
+    --page: #f9f9f7; --surface: #fcfcfb; --wash: #f0efec;
+    --ink: #0b0b0b; --ink-2: #52514e; --muted: #898781;
+    --hairline: #e1e0d9; --border: rgba(11, 11, 11, 0.10);
+    --accent: #2a78d6; --track: #cde2fb;
+    --good: #0ca30c; --critical: #d03b3b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0d0d0d; --surface: #1a1a19; --wash: #2c2c2a;
+      --ink: #f0efec; --ink-2: #c3c2b7; --muted: #898781;
+      --hairline: #2c2c2a; --border: rgba(255, 255, 255, 0.10);
+      --accent: #3987e5; --track: #0d366b;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--page); color: var(--ink);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex; flex-direction: column;
+  }
+  header {
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    padding: 10px 16px; background: var(--surface); border-bottom: 1px solid var(--hairline);
+  }
+  .brand { font-weight: 650; font-size: 16px; }
+  .model { color: var(--ink-2); font-size: 13px; }
+  .status { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--ink-2); }
+  .status .glyph { font-size: 11px; color: var(--muted); }
+  .status.ready .glyph { color: var(--good); }
+  .status.down .glyph { color: var(--critical); }
+  .spacer { flex: 1; }
+  button {
+    font: inherit; font-size: 13px; color: var(--ink); background: var(--surface);
+    border: 1px solid var(--border); border-radius: 6px; padding: 5px 10px; cursor: pointer;
+  }
+  button:hover { background: var(--wash); }
+  button:disabled { color: var(--muted); cursor: default; background: var(--surface); }
+  button.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  button.primary:hover { opacity: 0.9; }
+  button.primary:disabled { opacity: 0.4; }
+  main { flex: 1; min-height: 0; display: flex; }
+  .chat { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  #transcript { flex: 1; overflow-y: auto; padding: 16px 20px; }
+  .inner { max-width: 760px; margin: 0 auto; }
+  .empty { color: var(--muted); margin-top: 20vh; text-align: center; }
+  .msg { margin: 0 0 18px; }
+  .msg.outside { opacity: 0.5; }
+  .msg-head { display: flex; gap: 8px; align-items: baseline; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+  .msg-head .who { font-weight: 600; color: var(--ink-2); }
+  .msg-body { overflow-wrap: anywhere; }
+  .msg.user .msg-body { white-space: pre-wrap; background: var(--wash); border-radius: 8px; padding: 8px 12px; }
+  .msg-body p { margin: 0 0 8px; }
+  .msg-body p:last-child, .msg-body ul:last-child, .msg-body ol:last-child, .msg-body pre:last-child { margin-bottom: 0; }
+  .msg-body ul, .msg-body ol { margin: 0 0 8px; padding-left: 22px; }
+  .msg-body code { font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--wash); border-radius: 4px; padding: 1px 4px; }
+  .msg-body pre { margin: 0 0 8px; background: var(--wash); border-radius: 8px; padding: 10px 12px; overflow-x: auto; }
+  .msg-body pre code { background: none; padding: 0; }
+  .msg-stats { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  details.reasoning { margin: 0 0 8px; color: var(--ink-2); font-size: 13px; }
+  details.reasoning summary { cursor: pointer; color: var(--muted); }
+  details.reasoning div { white-space: pre-wrap; border-left: 2px solid var(--hairline); padding-left: 10px; margin-top: 4px; }
+  .divider { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; margin: 4px 0 18px; }
+  .divider::before, .divider::after { content: ""; flex: 1; border-top: 1px solid var(--hairline); }
+  #notice { max-width: 760px; margin: 0 auto 8px; padding: 0 20px; font-size: 13px; color: var(--ink-2); }
+  #notice.error { color: var(--ink); }
+  #notice.error::before { content: "\26A0\FE0E  "; color: var(--critical); }
+  .composer { border-top: 1px solid var(--hairline); background: var(--surface); padding: 12px 20px; }
+  .composer .row { display: flex; gap: 10px; align-items: flex-end; }
+  textarea {
+    flex: 1; resize: none; font: inherit; color: var(--ink); background: var(--page);
+    border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; min-height: 42px; max-height: 200px;
+  }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  .hint { display: flex; gap: 14px; align-items: center; margin-top: 6px; font-size: 12px; color: var(--muted); }
+  .hint label { display: inline-flex; gap: 5px; align-items: center; color: var(--ink-2); cursor: pointer; }
+  aside {
+    width: 300px; flex: none; overflow-y: auto; background: var(--surface);
+    border-left: 1px solid var(--hairline); padding: 14px 16px;
+  }
+  aside h2 { font-size: 12px; font-weight: 600; color: var(--ink-2); margin: 0 0 8px; }
+  aside section { margin-bottom: 20px; }
+  .meter-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+  .meter-head .value { font-weight: 600; }
+  .meter-head .of { color: var(--ink-2); font-size: 13px; }
+  .meter { position: relative; height: 8px; border-radius: 4px; background: var(--track); overflow: hidden; }
+  .meter-fill { height: 100%; width: 0; background: var(--accent); border-radius: 4px; transition: width 0.25s; }
+  .meter-notch { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--surface); }
+  .note { font-size: 12px; color: var(--ink-2); margin: 6px 0 0; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; margin: 0; }
+  .tile dt { font-size: 12px; color: var(--ink-2); }
+  .tile dd { margin: 0; font-size: 17px; font-weight: 600; }
+  .tile dd .unit { font-size: 12px; font-weight: 400; color: var(--ink-2); margin-left: 3px; }
+  .path { font-size: 11px; color: var(--muted); overflow-wrap: anywhere; margin: 8px 0 0; }
+  .switch { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; cursor: pointer; }
+  #stopped {
+    position: fixed; inset: 0; background: var(--page); display: none;
+    align-items: center; justify-content: center; text-align: center; color: var(--ink-2);
+  }
+  @media (max-width: 860px) {
+    main { flex-direction: column; overflow-y: auto; }
+    .chat { min-height: 70vh; }
+    aside { width: auto; border-left: 0; border-top: 1px solid var(--hairline); }
+  }
+</style>
+</head>
+<body data-token="__TOKEN__">
+<header>
+  <span class="brand">bonsai</span>
+  <span class="model" id="model"></span>
+  <span class="status" id="status"><span class="glyph" id="status-glyph">&#9675;</span><span id="status-label">Connecting</span></span>
+  <span class="spacer"></span>
+  <button id="new" title="Start a new conversation. Older ones stay in the store.">New conversation</button>
+  <button id="erase" title="Delete every stored conversation.">Erase all history</button>
+  <button id="quit" title="Stop bonsai and unload the model.">Shut down</button>
+</header>
+<main>
+  <div class="chat">
+    <div id="transcript"><div class="inner" id="messages"></div></div>
+    <div id="notice"></div>
+    <div class="composer">
+      <div class="inner">
+        <div class="row">
+          <textarea id="input" rows="1" placeholder="Message" autofocus></textarea>
+          <button class="primary" id="send">Send</button>
+        </div>
+        <div class="hint">
+          <label title="Reason before answering. Slower, and uses several times the tokens."><input type="checkbox" id="think"> Think first</label>
+          <label id="long-label" title="Allow one long reply, such as a whole program. It is written in short bursts with rests so the machine stays cool, about three times slower."><input type="checkbox" id="long"> Long reply</label>
+          <span>Enter sends, Shift+Enter adds a line</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside>
+    <section id="adapter-section" hidden>
+      <h2>Trained adapter</h2>
+      <label class="switch" title="Reload the model with or without what it learned in training."><input type="checkbox" id="adapter"> <span id="adapter-label">Off</span></label>
+      <p class="note" id="adapter-note"></p>
+    </section>
+    <section>
+      <h2>Context</h2>
+      <div class="meter-head"><span class="value" id="ctx-value">0</span><span class="of" id="ctx-of"></span></div>
+      <div class="meter" id="ctx-meter" role="meter" aria-label="Tokens in the model's window" aria-valuemin="0">
+        <div class="meter-fill" id="ctx-fill"></div><div class="meter-notch" id="ctx-notch"></div>
+      </div>
+      <p class="note" id="ctx-note"></p>
+      <p class="note" id="ctx-messages"></p>
+    </section>
+    <section id="last-section" hidden>
+      <h2>Last reply</h2>
+      <dl class="tiles" id="last-tiles"></dl>
+    </section>
+    <section id="machine-section" hidden>
+      <h2>This Mac, now</h2>
+      <dl class="tiles" id="machine-tiles"></dl>
+    </section>
+    <section>
+      <h2>Stored history</h2>
+      <dl class="tiles" id="store-tiles"></dl>
+      <p class="path" id="store-path"></p>
+    </section>
+  </aside>
+</main>
+<div id="stopped"><div><p><strong>bonsai has stopped.</strong></p><p>Run <code>bin/bonsai</code> to start it again. You can close this tab.</p></div></div>
+<script nonce="__NONCE__">
+(() => {
+  'use strict';
+  const TOKEN = document.body.dataset.token;
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  };
+  const fmt = (n) => Math.round(Number(n)).toLocaleString('en-US');
+
+  let state = null;
+  let generating = false;
+  let stoppedApp = false;
+  let lastReasoning = null;   // {id, text} for the newest reply; reasoning is shown but never stored
+  let liveTimer = null;
+  let switching = false;      // the model is being reloaded with or without the adapter
+
+  async function api(path, body) {
+    const opts = { headers: { 'X-Bonsai-Token': TOKEN } };
+    if (body !== undefined) {
+      opts.method = 'POST';
+      opts.headers['Content-Type'] = 'application/json';
+      opts.body = JSON.stringify(body);
+    }
+    const res = await fetch(path, opts);
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || 'The request failed (' + res.status + ').');
+    return data;
+  }
+
+  // ---- a small, safe markdown subset: text only ever enters the page as text nodes
+  function inline(text, parent) {
+    const re = /(`[^`\n]+`|\*\*[^*\n]+\*\*)/g;
+    let last = 0, m;
+    while ((m = re.exec(text))) {
+      if (m.index > last) parent.append(text.slice(last, m.index));
+      const tok = m[0];
+      parent.append(tok[0] === '`' ? el('code', '', tok.slice(1, -1)) : el('strong', '', tok.slice(2, -2)));
+      last = m.index + tok.length;
+    }
+    if (last < text.length) parent.append(text.slice(last));
+  }
+  function renderMarkdown(text, box) {
+    box.replaceChildren();
+    const lines = text.replace(/\s+$/, '').split('\n');
+    const isItem = (s) => /^\s*([-*+]|\d+[.)])\s+/.test(s);
+    let i = 0;
+    while (i < lines.length) {
+      const line = lines[i];
+      if (/^\s*```/.test(line)) {
+        const code = [];
+        i++;
+        while (i < lines.length && !/^\s*```/.test(lines[i])) code.push(lines[i++]);
+        i++;
+        const pre = el('pre');
+        pre.append(el('code', '', code.join('\n')));
+        box.append(pre);
+      } else if (isItem(line)) {
+        const list = el(/^\s*\d/.test(line) ? 'ol' : 'ul');
+        while (i < lines.length && isItem(lines[i])) {
+          const li = el('li');
+          inline(lines[i].replace(/^\s*([-*+]|\d+[.)])\s+/, ''), li);
+          list.append(li);
+          i++;
+        }
+        box.append(list);
+      } else if (/^#{1,6}\s+/.test(line)) {
+        const p = el('p');
+        p.append(el('strong', '', line.replace(/^#{1,6}\s+/, '')));
+        box.append(p);
+        i++;
+      } else if (!line.trim()) {
+        i++;
+      } else {
+        const p = el('p');
+        let first = true;
+        while (i < lines.length && lines[i].trim() && !/^\s*```/.test(lines[i]) && !isItem(lines[i]) && !/^#{1,6}\s+/.test(lines[i])) {
+          if (!first) p.append(el('br'));
+          inline(lines[i], p);
+          first = false;
+          i++;
+        }
+        box.append(p);
+      }
+    }
+  }
+
+  // ---- transcript
+  const timeOf = (iso) => {
+    const d = new Date(iso);
+    return isNaN(d) ? '' : d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  };
+  function statsLine(m) {
+    const s = m.stats, parts = [];
+    if (s.adapter) parts.push('trained adapter');
+    if (s.think) parts.push('thought first');
+    if (s.read_tokens != null) parts.push('read ' + fmt(s.read_tokens) + ' tokens');
+    if (s.first_token_ms != null) parts.push('first token ' + (s.first_token_ms / 1000).toFixed(2) + ' s');
+    if (s.reply_tokens && s.reply_ms) parts.push(Math.round(s.reply_tokens / (s.reply_ms / 1000)) + ' tokens/s');
+    if (s.energy_j != null) parts.push(fmt(s.energy_j) + ' J');
+    if (s.stop === 'limit') parts.push('cut off at the reply limit');
+    if (s.stop === 'interrupted') parts.push('stopped');
+    if (s.trimmed) parts.push('window trimmed after this');
+    return parts.join(' · ');
+  }
+  function reasoningNode(text, open) {
+    const d = el('details', 'reasoning');
+    d.open = !!open;
+    d.append(el('summary', '', 'Reasoning'), el('div', '', text));
+    return d;
+  }
+  function messageNode(m) {
+    const wrap = el('div', 'msg ' + m.role + (m.in_window === false ? ' outside' : ''));
+    const head = el('div', 'msg-head');
+    head.append(el('span', 'who', m.role === 'user' ? 'You' : 'bonsai'), el('span', '', timeOf(m.created_at)));
+    const body = el('div', 'msg-body');
+    if (m.role === 'user') body.textContent = m.content;
+    else renderMarkdown(m.content.trim(), body);
+    wrap.append(head);
+    if (lastReasoning && lastReasoning.id === m.id) wrap.append(reasoningNode(lastReasoning.text, false));
+    wrap.append(body);
+    if (m.stats) wrap.append(el('div', 'msg-stats', statsLine(m)));
+    return wrap;
+  }
+  const nearBottom = () => {
+    const t = $('transcript');
+    return t.scrollHeight - t.scrollTop - t.clientHeight < 80;
+  };
+  const toBottom = () => { const t = $('transcript'); t.scrollTop = t.scrollHeight; };
+  function renderTranscript(force) {
+    const pinned = force || nearBottom();
+    const box = $('messages');
+    box.replaceChildren();
+    const msgs = state.messages;
+    if (!msgs.length) {
+      box.append(el('p', 'empty', 'Nothing here yet. Type a message below.'));
+      return;
+    }
+    const anyOutside = msgs.some((m) => !m.in_window);
+    let placed = false;
+    for (const m of msgs) {
+      if (anyOutside && m.in_window && !placed) {
+        box.append(el('div', 'divider', 'Above: stored, but no longer in the model’s window'));
+        placed = true;
+      }
+      box.append(messageNode(m));
+    }
+    if (pinned) toBottom();
+  }
+
+  // ---- details panel
+  function tiles(box, items) {
+    box.replaceChildren();
+    for (const [label, value, unit] of items) {
+      const t = el('div', 'tile');
+      const dd = el('dd', '', value);
+      if (unit) dd.append(el('span', 'unit', unit));
+      t.append(el('dt', '', label), dd);
+      box.append(t);
+    }
+  }
+  function renderDetails() {
+    const c = state.context;
+    const a = state.adapter || {};
+    $('model').textContent = state.model + (a.on ? ' + trained adapter' : '');
+    $('adapter-section').hidden = !a.available;
+    $('adapter').checked = !!a.on;
+    $('adapter-label').textContent = a.on ? 'On' : 'Off';
+    $('adapter-note').textContent = 'What the model learned in training: working through long documents by writing code. '
+      + 'In plain chat it may answer differently from the untrained model. Switching reloads the model, which takes a few '
+      + 'seconds, and each reply is marked with the setting it was written under.';
+    $('ctx-value').textContent = fmt(c.window_tokens) + ' tokens';
+    $('ctx-of').textContent = 'of ' + fmt(c.window_high);
+    const meter = $('ctx-meter');
+    $('ctx-fill').style.width = (Math.min(1, c.window_tokens / c.window_high) * 100).toFixed(1) + '%';
+    $('ctx-notch').style.left = (c.window_low / c.window_high * 100).toFixed(1) + '%';
+    meter.setAttribute('aria-valuemax', c.window_high);
+    meter.setAttribute('aria-valuenow', Math.min(c.window_tokens, c.window_high));
+    meter.setAttribute('aria-valuetext', fmt(c.window_tokens) + ' of ' + fmt(c.window_high) + ' tokens');
+    meter.title = fmt(c.window_tokens) + ' tokens in the window, ' + fmt(c.system_tokens) + ' of them the system prompt. '
+      + 'The mark is where a trim brings it back to (' + fmt(c.window_low) + ').';
+    $('ctx-note').textContent = 'What the model reads each turn. Past ' + fmt(c.window_high) + ' the oldest turns drop out, back to about '
+      + fmt(c.window_low) + '. The model itself could hold ' + fmt(c.model_limit) + '.';
+    $('ctx-messages').textContent = c.messages_total === 0
+      ? 'So far that is only the system prompt.'
+      : c.messages_in_window === c.messages_total
+        ? 'All ' + c.messages_total + ' messages of this conversation are in the window.'
+        : c.messages_in_window + ' of ' + c.messages_total + ' messages of this conversation are in the window.';
+
+    const last = [...state.messages].reverse().find((m) => m.stats);
+    $('last-section').hidden = !last;
+    if (last) {
+      const s = last.stats, items = [];
+      if (s.read_tokens != null) items.push(['Tokens read', fmt(s.read_tokens), 'of ' + fmt(s.prompt_tokens)]);
+      if (s.first_token_ms != null) items.push(['First token', (s.first_token_ms / 1000).toFixed(2), 's']);
+      if (s.reply_tokens != null) items.push(['Reply length', fmt(s.reply_tokens), 'tokens']);
+      if (s.reply_tokens && s.reply_ms) items.push(['Speed', String(Math.round(s.reply_tokens / (s.reply_ms / 1000))), 'tokens/s']);
+      if (s.wall_ms != null) items.push(['Time', (s.wall_ms / 1000).toFixed(1), 's']);
+      if (s.energy_j != null) items.push(['Energy', fmt(s.energy_j), 'J']);
+      tiles($('last-tiles'), items);
+    }
+    tiles($('store-tiles'), [['Messages', fmt(state.store.messages)], ['Conversations', fmt(state.store.conversations)]]);
+    $('store-path').textContent = state.store.path;
+  }
+  function setStatus(kind, glyph, label) {
+    $('status').className = 'status ' + kind;
+    $('status-glyph').textContent = glyph;
+    $('status-label').textContent = label;
+  }
+  function renderLive(live) {
+    if (!live.model_reachable) setStatus('down', '✕', 'Model not answering');
+    else if (live.generating || generating) setStatus('busy', '◐', 'Generating');
+    else if (live.model_sleeping) setStatus('idle', '○', 'Model unloaded while idle');
+    else setStatus('ready', '●', 'Ready');
+    const m = live.machine;
+    $('machine-section').hidden = !m;
+    if (m) {
+      const items = [];
+      if (m.system_watts != null) items.push(['Power', m.system_watts.toFixed(0), 'W']);
+      if (m.cpu_temp != null) items.push(['CPU', m.cpu_temp.toFixed(0), '°C']);
+      if (m.fan_rpm != null) items.push(['Fans', fmt(m.fan_rpm), 'rpm']);
+      if (m.memory_pressure != null) items.push(['Memory pressure', String(m.memory_pressure), '%']);
+      if (m.swap_gb != null) items.push(['Swap', m.swap_gb.toFixed(1), 'GB']);
+      tiles($('machine-tiles'), items);
+    }
+  }
+  function render(force) { renderTranscript(force); renderDetails(); }
+
+  function notice(text, isError) {
+    const n = $('notice');
+    n.textContent = text || '';
+    n.className = isError ? 'error' : '';
+  }
+  function setGenerating(on) {
+    generating = on;
+    $('send').textContent = on ? 'Stop' : 'Send';
+    $('input').disabled = on;
+    for (const id of ['new', 'erase', 'adapter']) $(id).disabled = on;
+    if (on) setStatus('busy', '◐', 'Generating');
+    else { $('input').focus(); pollLive(); }
+  }
+
+  // ---- actions
+  async function refresh(force) {
+    state = await api('/api/state');
+    render(force);
+  }
+  async function send() {
+    const text = $('input').value;
+    if (generating || !text.trim()) return;
+    const think = $('think').checked;
+    const long = $('long').checked && !think;
+    $('long').checked = false;          // it applies to one message
+    notice('');
+    setGenerating(true);
+    $('input').value = '';
+    autosize();
+
+    const box = $('messages');
+    const empty = box.querySelector('.empty');
+    if (empty) empty.remove();
+    const now = new Date().toISOString();
+    box.append(messageNode({ role: 'user', content: text, created_at: now }));
+    const wrap = el('div', 'msg assistant');
+    const head = el('div', 'msg-head');
+    head.append(el('span', 'who', 'bonsai'), el('span', '', timeOf(now)));
+    const body = el('div', 'msg-body');
+    wrap.append(head, body);
+    box.append(wrap);
+    toBottom();
+
+    let answer = '', reasoning = '', reasoningBox = null, pending = false, finished = false;
+    const paint = () => {
+      pending = false;
+      const pinned = nearBottom();
+      if (reasoning && !reasoningBox) {
+        const d = reasoningNode('', true);
+        wrap.insertBefore(d, body);
+        reasoningBox = d.querySelector('div');
+      }
+      if (reasoningBox) {
+        reasoningBox.textContent = reasoning;
+        if (answer) reasoningBox.parentElement.open = false;
+      }
+      renderMarkdown(answer, body);
+      if (pinned) toBottom();
+    };
+    const schedule = () => { if (!pending) { pending = true; requestAnimationFrame(paint); } };
+    const handle = (ev) => {
+      if (ev.type === 'text') { answer += ev.piece; schedule(); }
+      else if (ev.type === 'reasoning') { reasoning += ev.piece; schedule(); }
+      else if (ev.type === 'notice') notice(ev.message);
+      else if (ev.type === 'error') notice(ev.message, true);
+      else if (ev.type === 'done') {
+        finished = true;
+        state = ev.state;
+        const lastMsg = state.messages[state.messages.length - 1];
+        lastReasoning = reasoning && lastMsg && lastMsg.role === 'assistant' ? { id: lastMsg.id, text: reasoning.trim() } : null;
+        if (think && !(lastMsg && lastMsg.role === 'assistant')) {
+          notice('Thinking used the whole reply budget before reaching an answer. Try again without "Think first".', true);
+        }
+      }
+    };
+    try {
+      const res = await fetch('/api/send', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Bonsai-Token': TOKEN },
+        body: JSON.stringify({ text, think, long }),
+      });
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data.error || 'The request failed (' + res.status + ').');
+      }
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = '';
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        let cut;
+        while ((cut = buffer.indexOf('\n')) >= 0) {
+          const line = buffer.slice(0, cut);
+          buffer = buffer.slice(cut + 1);
+          if (line.trim()) handle(JSON.parse(line));
+        }
+      }
+    } catch (e) {
+      notice(e.message, true);
+    } finally {
+      setGenerating(false);
+      try {
+        if (finished) render(true);
+        else await refresh(true);
+      } catch (e) { /* the status line already says the app is not answering */ }
+    }
+  }
+  async function act(path, question) {
+    if (generating || (question && !confirm(question))) return;
+    notice('');
+    try {
+      state = await api(path, {});
+      lastReasoning = null;
+      render(true);
+      $('input').focus();
+    } catch (e) { notice(e.message, true); }
+  }
+  async function setAdapter(on) {
+    if (generating || switching) { $('adapter').checked = !!(state.adapter && state.adapter.on); return; }
+    switching = true;
+    for (const id of ['adapter', 'input', 'send', 'new', 'erase']) $(id).disabled = true;
+    setStatus('busy', '◐', 'Reloading the model');
+    notice(on ? 'Reloading the model with the trained adapter.' : 'Reloading the model without the adapter.');
+    try {
+      state = await api('/api/adapter', { on });
+      notice('');
+    } catch (e) {
+      notice(e.message, true);
+      try { state = await api('/api/state'); } catch (e2) { /* keep what we had */ }
+    }
+    switching = false;
+    for (const id of ['adapter', 'input', 'send', 'new', 'erase']) $(id).disabled = false;
+    render(false);
+    $('input').focus();
+    pollLive();
+  }
+  async function quit() {
+    if (!confirm('Stop bonsai and unload the model?')) return;
+    try { await api('/api/quit', {}); } catch (e) { /* it may already be gone */ }
+    stoppedApp = true;
+    clearInterval(liveTimer);
+    $('stopped').style.display = 'flex';
+  }
+  async function pollLive() {
+    if (stoppedApp || document.hidden || switching) return;
+    try { renderLive(await api('/api/live')); }
+    catch (e) { setStatus('down', '✕', 'bonsai is not answering'); }
+  }
+  function autosize() {
+    const t = $('input');
+    t.style.height = 'auto';
+    t.style.height = Math.min(t.scrollHeight + 2, 200) + 'px';
+  }
+
+  $('send').addEventListener('click', () => { if (generating) api('/api/stop', {}).catch(() => {}); else send(); });
+  $('input').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); }
+  });
+  $('input').addEventListener('input', autosize);
+  $('new').addEventListener('click', () => act('/api/new'));
+  $('erase').addEventListener('click', () => act('/api/reset', 'Erase every stored conversation? This cannot be undone.'));
+  $('quit').addEventListener('click', quit);
+  $('adapter').addEventListener('change', (e) => setAdapter(e.target.checked));
+  document.addEventListener('visibilitychange', pollLive);
+
+  refresh(true).then(() => { pollLive(); liveTimer = setInterval(pollLive, 3000); })
+    .catch((e) => { notice(e.message, true); setStatus('down', '✕', 'bonsai is not answering'); });
+})();
+</script>
+</body>
+</html>

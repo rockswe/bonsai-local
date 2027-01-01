@@ -1,0 +1,136 @@
+{
+  "about": "bonsai/",
+  "written_for": "bonsai ask bonsai/ \"<question>\"",
+  "questions": [
+    {
+      "id": "box-shell-seconds",
+      "kind": "lookup",
+      "question": "By default, how many seconds may one entry typed at the box's interactive Python prompt run before it is interrupted?",
+      "answer": "30",
+      "accept": ["\\b30(\\.0)?\\b"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/box/shell.py", "pattern": "--seconds.*default=30\\.0"}],
+      "note": "The --seconds option of `bonsai box` (box/shell.py) defaults to 30.0 and is passed as exec_timeout_s; the watchdog is twice that (60), which is a different quantity."
+    },
+    {
+      "id": "fan-resume-fraction",
+      "kind": "lookup",
+      "question": "After the model has been held still because the fans ran too fast, resuming waits until the fan speed drops below what fraction of the limit?",
+      "answer": "0.9 (90%)",
+      "accept": ["\\b0?\\.9\\b|\\b90 ?%"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/throttle.py", "pattern": "RESUME_FAN_FRACTION\\s*=\\s*0\\.9"}],
+      "note": "Throttle.RESUME_FAN_FRACTION = 0.9, used in cool_enough(); the temperature counterpart is a 5 degree margin (RESUME_BELOW_C), not a fraction."
+    },
+    {
+      "id": "energy-keep-seconds",
+      "kind": "lookup",
+      "question": "By default, how many seconds of power and temperature samples does the energy meter remember?",
+      "answer": "3600 (one hour)",
+      "accept": ["\\b3,?600\\b|\\b1 hour\\b|\\bone hour\\b|\\b60 minutes\\b"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/energy.py", "pattern": "keep_seconds: float = 3600\\.0"}],
+      "note": "EnergyMeter.__init__ has keep_seconds=3600.0; older samples are dropped in _read. The interval default (1000 ms) is the sampling period, not the history length."
+    },
+    {
+      "id": "web-max-body",
+      "kind": "lookup",
+      "question": "What is the largest request body, in bytes, that the browser page's local web server accepts?",
+      "answer": "2097152 (2 MB, 2 * 1024 * 1024)",
+      "accept": ["\\b2,?097,?152\\b|\\b2 ?MiB\\b|\\b2 ?MB\\b|2 \\* 1024 \\* 1024"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/web.py", "pattern": "MAX_BODY\\s*=\\s*2 \\* 1024 \\* 1024"}],
+      "note": "web.py MAX_BODY = 2 * 1024 * 1024 and requests with a larger Content-Length are refused with 400."
+    },
+    {
+      "id": "freeze-signal",
+      "kind": "search",
+      "question": "Which signal does the heat-control code send to freeze the model server during its rests?",
+      "answer": "SIGSTOP",
+      "accept": ["\\bSIGSTOP\\b"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/throttle.py", "pattern": "self\\._kill\\(self\\.pid, signal\\.SIGSTOP\\)"}],
+      "note": "Throttle._pause sends signal.SIGSTOP; _resume sends SIGCONT (which would be the wrong answer to 'freeze')."
+    },
+    {
+      "id": "sandbox-user-id",
+      "kind": "search",
+      "question": "Under which numeric user and group id does model-written code run inside the sandbox?",
+      "answer": "65534:65534 (the nobody account)",
+      "accept": ["\\b65534\\b"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/box/lockdown.py", "pattern": "\"--user\", \"65534:65534\""}],
+      "note": "run_args passes --user 65534:65534 (nobody) and REQUIRED_FLAGS checks the same pair."
+    },
+    {
+      "id": "history-search-tokenizer",
+      "kind": "search",
+      "question": "Which text tokenizer settings does the search index over stored chat messages use?",
+      "answer": "porter unicode61 remove_diacritics 2",
+      "accept": ["\\bporter\\b", "\\bunicode61\\b"],
+      "reject": [],
+      "evidence": [{"file": "bonsai/store.py", "pattern": "tokenize='porter unicode61 remove_diacritics 2'"}],
+      "note": "The messages_fts fts5 table in store.py SCHEMA is the only full-text index and declares this tokenizer string."
+    },
+    {
+      "id": "browser-page-port",
+      "kind": "cross-file",
+      "question": "When bonsai is started with no --port option, on which port does its browser page listen?",
+      "answer": "8720",
+      "accept": ["\\b8720\\b"],
+      "reject": ["\\b8719\\b", "\\b8721\\b"],
+      "evidence": [
+        {"file": "bonsai/__main__.py", "pattern": "--port.*default=None"},
+        {"file": "bonsai/web.py", "pattern": "int\\(cfg\\[\"web\"\\]\\[\"port\"\\]\\)"},
+        {"file": "bonsai/config.py", "pattern": "\\[web\\]\\s*\\nport = 8720"}
+      ],
+      "note": "__main__ passes port=None, web.run falls back to cfg['web']['port'], and the [web] default in config.py is 8720 (the model server uses 8719 and the ask server 8721)."
+    },
+    {
+      "id": "socket-family-allowed",
+      "kind": "cross-file",
+      "question": "The box's system-call filter lets a program create sockets of exactly one address family. What is its name and its number?",
+      "answer": "AF_UNIX, 1",
+      "accept": ["AF_UNIX|\\bunix\\b", "\\b1\\b"],
+      "reject": ["AF_INET"],
+      "evidence": [
+        {"file": "bonsai/box/seccomp_build.py", "pattern": "^AF_UNIX = 1"},
+        {"file": "bonsai/box/seccomp.json", "pattern": "\"value\": 1,\\s*\"op\": \"SCMP_CMP_EQ\""}
+      ],
+      "note": "seccomp_build.py defines AF_UNIX = 1 and writes the socket/socketpair rule with args value 1 into seccomp.json."
+    },
+    {
+      "id": "selftest-memory-mb",
+      "kind": "cross-file",
+      "question": "How many megabytes of memory does the guardrail self-test give its container by default?",
+      "answer": "2048",
+      "accept": ["\\b2,?048\\b|\\b2 ?GB\\b|\\b2 ?GiB\\b"],
+      "reject": ["\\b512\\b"],
+      "evidence": [
+        {"file": "bonsai/box/selftest.py", "pattern": "limits: Limits = Limits\\(\\)"},
+        {"file": "bonsai/box/lockdown.py", "pattern": "memory_mb: int = 2048"}
+      ],
+      "note": "selftest.run takes limits=Limits() and lockdown.Limits.memory_mb defaults to 2048 (scratch_mb is 512, which is counted inside it)."
+    },
+    {
+      "id": "terminal-help-commands",
+      "kind": "count",
+      "question": "In the terminal chat's help text, how many lines start with a slash command?",
+      "answer": "8",
+      "accept": ["\\b8\\b|\\beight\\b"],
+      "reject": ["\\b(7|9)\\b"],
+      "evidence": [{"file": "bonsai/terminal.py", "pattern": "/quit\\s+leave"}],
+      "note": "Counted in the HELP string of terminal.py: /new, /think, /long, /adapter (on and off are on one line), /stats, /quiet, /help, /quit = 8. The second line of the /long entry does not start with a command."
+    },
+    {
+      "id": "removed-syscall-groups",
+      "kind": "count",
+      "question": "Into how many named groups is the list of system calls taken away from Docker's default filter divided?",
+      "answer": "9",
+      "accept": ["\\b9\\b|\\bnine\\b"],
+      "reject": ["\\b(8|10)\\b"],
+      "evidence": [{"file": "bonsai/box/seccomp_build.py", "pattern": "^REMOVED = \\{"}],
+      "note": "The REMOVED dict in seccomp_build.py has 9 keys (socketcall, looking into other processes, System V IPC, POSIX queues, splice group, running from memory, watching files, legacy async I/O, listing mounts/clock tuning). Recount with len(REMOVED)."
+    }
+  ]
+}

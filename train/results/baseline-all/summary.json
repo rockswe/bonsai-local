@@ -1,0 +1,154 @@
+{
+  "all": {
+    "n": 206,
+    "reward": 0.1940319817247287,
+    "errors": 0,
+    "median_iterations": 12.0,
+    "median_sub_calls": 3.0,
+    "median_root_observation_chars": 20639.5,
+    "median_sub_input_chars": 457.5,
+    "median_seconds": 157.29102466550006
+  },
+  "by_kind": {
+    "code-cg-cannot": {
+      "n": 30,
+      "reward": 0.0,
+      "errors": 0,
+      "median_iterations": 12.0,
+      "median_sub_calls": 3.5,
+      "median_root_observation_chars": 23719.0,
+      "median_sub_input_chars": 434.5,
+      "median_seconds": 85.39818381049997
+    },
+    "code-cg-pair": {
+      "n": 30,
+      "reward": 0.0,
+      "errors": 0,
+      "median_iterations": 12.0,
+      "median_sub_calls": 3.0,
+      "median_root_observation_chars": 18982.0,
+      "median_sub_input_chars": 517.5,
+      "median_seconds": 91.0166912945001
+    },
+    "code-vc": {
+      "n": 3,
+      "reward": 0.6568627450980392,
+      "errors": 0,
+      "median_iterations": 10,
+      "median_sub_calls": 0,
+      "median_root_observation_chars": 9847,
+      "median_sub_input_chars": 0,
+      "median_seconds": 66.19967340199992
+    },
+    "fin-count": {
+      "n": 13,
+      "reward": 0.07692307692307693,
+      "errors": 0,
+      "median_iterations": 12,
+      "median_sub_calls": 4,
+      "median_root_observation_chars": 20587,
+      "median_sub_input_chars": 940,
+      "median_seconds": 363.1291155209999
+    },
+    "fin-hilo": {
+      "n": 8,
+      "reward": 0.0,
+      "errors": 0,
+      "median_iterations": 12.0,
+      "median_sub_calls": 3.0,
+      "median_root_observation_chars": 23273.5,
+      "median_sub_input_chars": 649.5,
+      "median_seconds": 194.31160591549997
+    },
+    "fin-maxmin": {
+      "n": 12,
+      "reward": 0.0,
+      "errors": 0,
+      "median_iterations": 12.0,
+      "median_sub_calls": 4.5,
+      "median_root_observation_chars": 14999.5,
+      "median_sub_input_chars": 756.5,
+      "median_seconds": 143.65999715049998
+    },
+    "fin-rank": {
+      "n": 12,
+      "reward": 0.3333333333333333,
+      "errors": 0,
+      "median_iterations": 12.0,
+      "median_sub_calls": 3.0,
+      "median_root_observation_chars": 32307.0,
+      "median_sub_input_chars": 11177.0,
+      "median_seconds": 166.5498139985
+    },
+    "fin-stable": {
+      "n": 27,
+      "reward": 0.07407407407407407,
+      "errors": 0,
+      "median_iterations": 12,
+      "median_sub_calls": 0,
+      "median_root_observation_chars": 32816,
+      "median_sub_input_chars": 0,
+      "median_seconds": 155.57647634600005
+    },
+    "fin-trend": {
+      "n": 36,
+      "reward": 0.5277777777777778,
+      "errors": 0,
+      "median_iterations": 10.0,
+      "median_sub_calls": 2.0,
+      "median_root_observation_chars": 15343.0,
+      "median_sub_input_chars": 420.0,
+      "median_seconds": 204.67844725599997
+    },
+    "game-defuse": {
+      "n": 2,
+      "reward": 1.0,
+      "errors": 0,
+      "median_iterations": 6.0,
+      "median_sub_calls": 2.5,
+      "median_root_observation_chars": 3549.5,
+      "median_sub_input_chars": 30252.0,
+      "median_seconds": 105.05148385199999
+    },
+    "game-map": {
+      "n": 21,
+      "reward": 0.2857142857142857,
+      "errors": 0,
+      "median_iterations": 12,
+      "median_sub_calls": 2,
+      "median_root_observation_chars": 21364,
+      "median_sub_input_chars": 457,
+      "median_seconds": 419.871130793
+    },
+    "game-plant": {
+      "n": 6,
+      "reward": 0.5,
+      "errors": 0,
+      "median_iterations": 10.0,
+      "median_sub_calls": 2.5,
+      "median_root_observation_chars": 4775.5,
+      "median_sub_input_chars": 84485.5,
+      "median_seconds": 233.289912027
+    },
+    "game-rule": {
+      "n": 4,
+      "reward": 0.0,
+      "errors": 0,
+      "median_iterations": 12.0,
+      "median_sub_calls": 2.0,
+      "median_root_observation_chars": 10632.0,
+      "median_sub_input_chars": 295.0,
+      "median_seconds": 129.86558666500002
+    },
+    "game-site": {
+      "n": 2,
+      "reward": 0.5,
+      "errors": 0,
+      "median_iterations": 9.5,
+      "median_sub_calls": 1.5,
+      "median_root_observation_chars": 3601.5,
+      "median_sub_input_chars": 75256.0,
+      "median_seconds": 75.90109757199991
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+ "when": "20261213-161348",
+ "standin": false,
+ "a": [],
+ "b": [
+  "chat.keep_reading=on"
+ ],
+ "tree_a": {
+  "path": "~/Desktop/bonsai",
+  "revision": "5e93a88 with changes not committed"
+ },
+ "tree_b": null,
+ "on_mains": true,
+ "sentences": 60,
+ "passes": [
+  {
+   "which": "A",
+   "parts": {
+    "load_s": 1.0309954999975162,
+    "read_tps": 247.12182059031952,
+    "write_tps": 24.701494205147085,
+    "reply_energy_j": 700.9,
+    "turn_first_token_s": 0.3633811670006253,
+    "turn_read_tokens": 44,
+    "back_reload_s": 1.0157139170041773,
+    "back_restore_s": 7.250011549331248e-06,
+    "back_first_token_s": 11.617950624990044,
+    "back_s": 12.63367179200577,
+    "back_read_tokens": 2886
+   },
+   "about": {
+    "settings": [],
+    "temp_start": null,
+    "first_read_tokens": 2597,
+    "first_reply_tokens": 189,
+    "first_stop": "eos",
+    "restored_tokens": null,
+    "temp_end": 76.8,
+    "replies": [
+     "Over seven days, six port workers\u2014Ilse Varga, Tomas Reuel, Maren Oyelaran, Jun Castellane, Petra Ndiaye, and Osk Halloran\u2014managed a complex cycle of transporting essential items across the harbour. Th",
+     "Ilse Varga appears most often in the log.",
+     "Most of the activity happens at the harbour office, which serves as a central hub for receiving and distributing items like ledgers, anchor chains, timetables, and letters."
+    ]
+   }
+  },
+  {
+   "which": "B",
+   "parts": {
+    "load_s": 1.025551708007697,
+    "read_tps": 247.44058115093503,
+    "write_tps": 24.720002652202155,
+    "reply_energy_j": 764.7,
+    "turn_first_token_s": 0.35667787501006387,
+    "turn_read_tokens": 45,
+    "keep_s": 0.11386724999465514,
+    "keep_mb": 369.341436,
+    "back_reload_s": 1.0147312080080155,
+    "back_restore_s": 0.07470958300109487,
+    "back_first_token_s": 0.395839333999902,
+    "back_s": 1.4852801250090124,
+    "back_read_tokens": 45
+   },
+   "about": {
+    "settings": [
+     "chat.keep_reading=on"
+    ],
+    "temp_start": null,
+    "first_read_tokens": 2597,
+    "first_reply_tokens": 214,
+    "first_stop": "eos",
+    "kept_tokens": 2866,
+    "restored_tokens": 2866,
+    "temp_end": 73.3,
+    "replies": [
+     "Over seven days, six port workers\u2014Ilse Varga, Tomas Reuel, Maren Oyelaran, Jun Castellane, Petra Ndiaye, and Osk Halloran\u2014managed a complex cycle of transporting essential items across the harbour. Th",
+     "Ilse Varga appears most often in the log.",
+     "Most of the activity happens at the harbour office, which serves as a central hub for many of the items being transported."
+    ]
+   }
+  },
+  {
+   "which": "A",
+   "parts": {
+    "load_s": 1.0274074579938315,
+    "read_tps": 247.84677743836568,
+    "write_tps": 24.20710833411035,
+    "reply_energy_j": 721.9,
+    "turn_first_token_s": 0.3718722909979988,
+    "turn_read_tokens": 44,
+    "back_reload_s": 1.015999750001356,
+    "back_restore_s": 7.166992872953415e-06,
+    "back_first_token_s": 11.635662166998372,
+    "back_s": 12.651669083992601,
+    "back_read_tokens": 2886
+   },
+   "about": {
+    "settings": [],
+    "temp_start": null,
+    "first_read_tokens": 2597,
+    "first_reply_tokens": 189,
+    "first_stop": "eos",
+    "restored_tokens": null,
+    "temp_end": 86.3,
+    "replies": [
+     "Over seven days, six port workers\u2014Ilse Varga, Tomas Reuel, Maren Oyelaran, Jun Castellane, Petra Ndiaye, and Osk Halloran\u2014managed a complex cycle of transporting essential items across the harbour. Th",
+     "Ilse Varga appears most often in the log.",
+     "Most of the activity happens at the harbour office, which serves as a central hub for many transfers."
+    ]
+   }
+  }
+ ],
+ "compared": {
+  "load_s": {
+   "a": [
+    1.0309954999975162,
+    1.0274074579938315
+   ],
+   "b": [
+    1.025551708007697
+   ],
+   "mean_a": 1.0292014789956738,
+   "mean_b": 1.025551708007697,
+   "noise": 0.003486238678150752,
+   "change": -0.00354621622924441,
+   "verdict": "no difference that can be told",
+   "better": null
+  },
+  "read_tps": {
+   "a": [
+    247.12182059031952,
+    247.84677743836568
+   ],
+   "b": [
+    247.44058115093503
+   ],
+   "mean_a": 247.48429901434258,
+   "mean_b": 247.44058115093503,
+   "noise": 0.0029293044081319603,
+   "change": -0.0001766490382689578,
+   "verdict": "no difference that can be told",
+   "better": null
+  },
+  "write_tps": {
+   "a": [
+    24.701494205147085,
+    24.20710833411035
+   ],
+   "b": [
+    24.720002652202155
+   ],
+   "mean_a": 24.45430126962872,
+   "mean_b": 24.720002652202155,
+   "noise": 0.020216724476636,
+   "change": 0.010865220790561974,
+   "verdict": "no difference that can be told",
+   "better": null
+  },
+  "turn_first_token_s": {
+   "a": [
+    0.3633811670006253,
+    0.3718722909979988
+   ],
+   "b": [
+    0.35667787501006387
+   ],
+   "mean_a": 0.36762672899931204,
+   "mean_b": 0.35667787501006387,
+   "noise": 0.02309713447791604,
+   "change": -0.029782529738931616,
+   "verdict": "no difference that can be told",
+   "better": null
+  },
+  "turn_read_tokens": {
+   "a": [
+    44,
+    44
+   ],
+   "b": [
+    45
+   ],
+   "mean_a": 44,
+   "mean_b": 45,
+   "verdict": "more",
+   "better": false
+  },
+  "keep_s": {
+   "a": [],
+   "b": [
+    0.11386724999465514
+   ],
+   "verdict": "only in B",
+   "better": null
+  },
+  "keep_mb": {
+   "a": [],
+   "b": [
+    369.341436
+   ],
+   "verdict": "only in B",
+   "better": null
+  },
+  "back_s": {
+   "a": [
+    12.63367179200577,
+    12.651669083992601
+   ],
+   "b": [
+    1.4852801250090124
+   ],
+   "mean_a": 12.642670437999186,
+   "mean_b": 1.4852801250090124,
+   "noise": 0.001423535642654841,
+   "change": -0.8825184811790387,
+   "verdict": "faster",
+   "better": true
+  },
+  "back_reload_s": {
+   "a": [
+    1.0157139170041773,
+    1.015999750001356
+   ],
+   "b": [
+    1.0147312080080155
+   ],
+   "mean_a": 1.0158568335027667,
+   "mean_b": 1.0147312080080155,
+   "noise": 0.00028137133870831057,
+   "change": -0.0011080552471846735,
+   "verdict": "no difference that can be told",
+   "better": null
+  },
+  "back_restore_s": {
+   "a": [
+    7.250011549331248e-06,
+    7.166992872953415e-06
+   ],
+   "b": [
+    0.07470958300109487
+   ],
+   "mean_a": 7.208502211142331e-06,
+   "mean_b": 0.07470958300109487,
+   "noise": 0.011516771993148479,
+   "change": 10363.092402665108,
+   "verdict": "no difference that can be told",
+   "better": null
+  },
+  "back_first_token_s": {
+   "a": [
+    11.617950624990044,
+    11.635662166998372
+   ],
+   "b": [
+    0.395839333999902
+   ],
+   "mean_a": 11.626806395994208,
+   "mean_b": 0.395839333999902,
+   "noise": 0.0015233367964594664,
+   "change": -0.9659545948803034,
+   "verdict": "faster",
+   "better": true
+  },
+  "back_read_tokens": {
+   "a": [
+    2886,
+    2886
+   ],
+   "b": [
+    45
+   ],
+   "mean_a": 2886,
+   "mean_b": 45,
+   "verdict": "fewer",
+   "better": true
+  },
+  "reply_energy_j": {
+   "a": [
+    700.9,
+    721.9
+   ],
+   "b": [
+    764.7
+   ],
+   "mean_a": 711.4,
+   "mean_b": 764.7,
+   "noise": 0.029519257801518133,
+   "change": 0.07492268765813898,
+   "verdict": "slower",
+   "better": false
+  }
+ }
+}

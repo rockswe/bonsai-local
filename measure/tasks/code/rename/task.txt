@@ -1,0 +1,1 @@
+Rename the function calc_total to order_total everywhere in the project. The old name must be gone.

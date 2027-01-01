@@ -1,0 +1,1 @@
+{"job": "benchmark_items", "gguf": "Qwen_Qwen3.5-9B-Q4_K_M.gguf", "adapter": "sft-loogle-a-epoch-3-lora-f16.gguf", "answer_at_limit": false, "sub_call_size": "paper", "max_turns": 12, "minutes": 20.0, "context": 49152, "part": "all", "indices": "559,590,629,670,707,750,782,798,845,969,1078,1110,1420,1468,1559,1595,1722,1728", "exit_code": 0, "gpu": "NVIDIA A10G", "total_s": 881}
