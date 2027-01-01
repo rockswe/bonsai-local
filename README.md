@@ -1,7 +1,21 @@
-# bonsai
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/logo-dark.svg">
+    <img src="docs/img/logo-light.svg" width="440" alt="bonsai">
+  </picture>
+</h1>
 
-A local AI assistant for ordinary computers: a 9B model on a laptop with 16 to 32 GB of memory,
-answering questions about text far too long for it to read.
+<p align="center">
+  A local AI assistant for ordinary computers: a 9B model on a laptop with 16 to 32 GB of memory,<br>
+  answering questions about text far too long for it to read.
+</p>
+
+<p align="center">
+  <a href="docs/harness.md">Harness</a> ·
+  <a href="docs/training.md">Training</a> ·
+  <a href="docs/results.md">Results</a> ·
+  <a href="#running-it">Running it</a>
+</p>
 
 Small models do badly on long tasks mostly because their context fills up. It gets slow, it takes
 memory, and answers get worse. bonsai attacks that from two sides:
@@ -40,9 +54,6 @@ The next adapter has to be trained on everyday questions, with that tool in the 
 
 **There is no reinforcement learning here yet.** Everything trained so far is SFT. RL is a later
 step, and [docs/training.md](docs/training.md) says what has to be in place first.
-
-More: [how the harness works](docs/harness.md) · [how the model was trained](docs/training.md) ·
-[all results, and what they do not show](docs/results.md)
 
 ## How a question is answered
 
